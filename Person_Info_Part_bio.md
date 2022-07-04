@@ -12,8 +12,7 @@ L'indicazione del genere è **obbligatoria**. Selezionare:
 
 ## Bio
 
-La biografia in forma discorsiva deve essere completa, asciutta e sintetica.  
-La biografia si inserisce come stringa di testo (max. 6000 caratteri). 
+La biografia si inserisce come stringa di testo, in forma discorsiva (max. 6000 caratteri). Deve concentrarsi sugli elementi e sugli eventi biografici fondamentali della persona, richiamando al bisogno quanto inserito dettagliatamente all'interno delle parti-events. Deve risultare sintetica, chiara e asciutta, e attenersi per quanto possibile a dati oggettivi e verificabili, evitando quindi interpretazioni o ipotesi non confermate. Quando non sia possibile, sarà cura del compilatore formulare e dichiarare le ipotesi come tali.
 
 ## Save
 
