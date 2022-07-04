@@ -1,5 +1,5 @@
 # Person Info Part
-Person Info Part permette di inserire il genere della persona schedata e una breve biografia discorsiva.  
+_Person Info Part_ permette di inserire il genere della persona schedata e una breve biografia discorsiva.  
 Per aggiungere la parte, selezionare **_info_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
 
