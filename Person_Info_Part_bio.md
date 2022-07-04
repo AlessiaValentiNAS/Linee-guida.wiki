@@ -12,7 +12,7 @@ L'indicazione del genere è **obbligatoria**. Selezionare:
 
 ## Bio
 
-La biografia in forma discorsiva deve essere completa, asciutta e sintetica.
-Una volta inserito il genere e la biografia, cliccare sul tasto **_save_** per salvare.
-La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.
-Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
+* La biografia in forma discorsiva deve essere completa, asciutta e sintetica.
+* Una volta inserito il genere e la biografia, cliccare sul tasto **_save_** per salvare.
+* La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.
+* Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
