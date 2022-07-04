@@ -10,10 +10,12 @@ Per aggiungere un'opera, cliccare su _add work_.
 ## Title
 Compilare il campo _title_, **obbligatorio**, con il titolo completo dell'opera nella forma d'autore. 
 Quando non sia possibile inserire un titolo d'autore, inserire un titolo uniforme o quello con cui l'opera è indicata prevalentemente o più autorevolmente dalle fonti e/o nella bibliografia.  
-Nel caso di testi poetici, inserire il primo emistichio, ad esempio: 
-Nel caso di lettere, le prime parole del testo 
-***
-_Frater carissime_.
+
+Nel caso di testi poetici, inserire il primo verso.  
+<sub> Es. _Messer Francesco con Amor sovente_. </sub> 
+ 
+Nel caso di lettere, inserire l'intestazione o, in sua assenza, le prime parole del testo.  
+<sub> Es. _Frater carissime_. </sub>
 
 
 ## EID
