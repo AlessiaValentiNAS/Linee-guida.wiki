@@ -6,9 +6,9 @@ La schermata che si apre permette di inserire il genere della persona schedata a
 ## Sex
 
 L'indicazione del genere è **obbligatoria**. Selezionare:
-> **_maschio_** per le persone di sesso maschile;
-> **_femmina_** per quelli di sesso femminile;
-> **_---_** in tutti gli altri casi (per esempio per i gruppi di persone).
+1. **_maschio_** per le persone di sesso maschile;
+1. **_femmina_** per quelli di sesso femminile;
+1. **_---_** in tutti gli altri casi (per esempio per i gruppi di persone).
 
 ## Bio
 
