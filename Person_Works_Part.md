@@ -41,6 +41,6 @@ Compilare il campo **solo se strettamente necessario**.
 ## Assertion references  
 
 Per aggiungere fonti e voci bibliografiche a sostegno dell'attribuzione inserita, cliccare **_add_** sotto _Assertion references_.  
-Compilare il visual editor come in **_bibliography_**
+Compilare il visual editor come in **_bibliography_**.
 
 
