@@ -1,6 +1,7 @@
 # Metadata 
 
-I metadati inseriti in _**Metadata Part**_ descrivono sinteticamente l'_item_ che si intende compilare. 
+I metadati inseriti in _**Metadata Part**_ descrivono sinteticamente l'_item_ che si intende compilare.  
+I campi vanno compilati diversamente a seconda della tipologia di _item_.
 
 <sub> 
  
@@ -15,11 +16,7 @@ I metadati inseriti in _**Metadata Part**_ descrivono sinteticamente l'_item_ ch
 **Flags**: indicano se l'item è stato completato (_completed_) o revisionato (_revised_). </sub>
 
   
-  
-  
-  
 
-I campi vanno compilati diversamente a seconda della tipologia di _item_.
 
 ***
 
@@ -46,3 +43,36 @@ Selezionare _**Person**_ dal menu a tendina.
 ### Group ID
 
 ~~questa è un’etichetta che possiamo usare o non usare a seconda di cosa riteniamo più utile. L’etichetta serve a raggruppare gli item, in questo caso i corrispondenti, secondo logiche utili alla ricerca. Se per esempio riteniamo utile una divisione geografica (dico a caso) possiamo segnalare corrispondenti “italiani”, francesi e così via. I criteri devono però essere chiari e tenere conto di tutto il corpus.~~ 
+
+
+## _Metadata_ dell'_Item Text_  
+
+
+### Title
+
+
+### Description
+  
+
+### Facet
+
+Selezionare _**Text**_ dal menu a tendina.
+
+### Group ID
+
+
+## _Metadata_ dell'_Item Manuscript_
+
+
+
+### Title
+
+
+### Description
+  
+
+### Facet
+
+Selezionare _**Manuscript**_ dal menu a tendina.
+
+### Group ID
