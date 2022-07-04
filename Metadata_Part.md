@@ -4,13 +4,15 @@ I metadati inseriti in _**Metadata Part**_ descrivono sinteticamente l'_item_ ch
 
 <sub> 
  
-**Title**: il nome dell'_item_.
+**Title**: indica il nome dell'_item_.
 
-**Description**: una breve descrizione dell'_item_, che ne costituisce l'anteprima di visualizzazione nella schermata di riepilogo.
+**Description**: è una breve descrizione dell'_item_, che ne costituisce l'anteprima di visualizzazione nella schermata di riepilogo.
 
-**Facet**: la tipologia dell'_item_ - _Person_, _Text_ o _Manuscript_.  
+**Facet**: indica la tipologia dell'_item_ - _Person_, _Text_ o _Manuscript_.  
 
-**Group ID**: le eventuali etichette dell'_item_, che permettono di inserirlo in _sottocorpora_ di _item_ coerenti. </sub>
+**Group ID**: raccoglie le eventuali etichette dell'_item_, che permettono di inserirlo in _sottocorpora_ di _item_ coerenti. 
+
+**Flags**: indicano se l'item è stato completato (_completed_) o revisionato (_revised_). </sub>
 
   
   
