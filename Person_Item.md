@@ -1,4 +1,4 @@
-L’__**item Person**__ è pensato per l’inserimento dei dati relativi alle **persone**, quale che sia il loro ruolo. 
+L’__**item Person**__ è pensato per l’inserimento dei dati relativi alle **persone**, quale che ne sia il ruolo e lo statuto. 
 
 Per aggiungere un item Person:  
 1. dopo aver effettuato l'accesso, selezionare _Items_ nel menu in alto a sinistra;  
