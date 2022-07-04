@@ -12,8 +12,8 @@ L'indicazione del genere è **obbligatoria**. Selezionare:
 
 ## Bio
 
-La biografia si inserisce come **stringa di testo**, in forma discorsiva (max. 6000 caratteri).  
-Deve concentrarsi ** sugli elementi e sugli eventi biografici fondamentali della persona**, richiamando al bisogno quanto descritto nel dettaglio all'interno delle parti-events.  
+La biografia si inserisce come stringa di testo, in forma discorsiva (max. 6000 caratteri).  
+Deve concentrarsi **sugli elementi e sugli eventi biografici fondamentali della persona**, richiamando al bisogno quanto descritto nel dettaglio all'interno delle parti-events.  
 La biografia deve risultare sintetica, chiara e asciutta, e attenersi per quanto possibile a **dati oggettivi e verificabili**, evitando quindi di riportare interpretazioni o ipotesi non confermate come fatti certi. Sarà cura del compilatore formulare e dichiarare le ipotesi come tali.
 
 ## Save
