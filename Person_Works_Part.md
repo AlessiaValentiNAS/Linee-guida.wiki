@@ -23,11 +23,12 @@ Inserire **2** quando l'attribuzione è incerta ma inverosimile o poco probabile
 
 # Note  
 
-Compilare il campo con una breve stringa di testo esplicativo solo se strettamente necessario.  
+Il campo _note_ permette di inserire una breve stringa di testo esplicativo, utili nei casi più complessi e quando il rimando alle voci bibliografiche e alle fonti non siano sufficienti.  
+Compilare il campo **solo se strettamente necessario**.  
 
 # Assertion references  
 
-Per aggiungere fonti e voci bibliografiche a sostegno dell'attribuzione inserita, cliccare su **_ + add_** sotto _assertion references_
+Per aggiungere fonti e voci bibliografiche a sostegno dell'attribuzione inserita, cliccare su **_add_** sotto _Assertion references_
 Compilare il visual editor come in **_bibliography_**
 
 
