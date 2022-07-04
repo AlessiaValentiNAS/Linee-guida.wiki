@@ -1,5 +1,5 @@
 # Person Info Part bio
-Selezionare **_info_** dal menu a tendina, quindi cliccare su **_add part_**. 
+Selezionare **_info_** dal menu a tendina, quindi cliccare su **_add part_**. >
 La schermata che si apre permette di inserire il genere della persona schedata attraverso la selezione di una voce da thesaurus e una breve biografia discorsiva (max 6000 caratteri).
 ## Sex
 L'indicazione del genere è **obbligatoria**.
