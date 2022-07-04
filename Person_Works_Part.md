@@ -6,7 +6,7 @@ Per aggiungere la parte, selezionare **_works_** dal menu a tendina, quindi clic
 # Work
 
 Per aggiungere un'opera, cliccare su _add work_.  
-Compilare il campo _title_, **obbligatorio**, con il titolo completo dell'opera nella forma d'autore.
+Compilare il campo _title_, **obbligatorio**, con il titolo completo dell'opera nella forma d'autore.  
 L'_EID_ è l'identificativo dell'opera quando questa si trovi descritta all'interno della banca dati Itinera.
 **Consultare il repository interno** a disposizione dei compilatori per verificare se l'opera sia descritta nel database come item autonomo. In caso positivo, compilare il campo con la stringa indicata nel repository.
 
