@@ -11,8 +11,21 @@ Per aggiungere la parte, selezionare **_info_** dal menu a tendina, quindi clicc
 Permette di indicare l'autore del testo. 
 Questo campo deve essere utilizzato soltanto nei casi in cui la paternità del testo risulti certa. Questi casi comprendono anche quelli in cui l'autore del testo non sia identificato storicamente (vedi "story" Niccolino Braschi1).
 Nei casi di autorialità dubbia o contesa, invece, il compilatore dovrà aprire la [[Person Works Part|Person_Works_Part]] dell'autore o degli autori cui il testo è dubitosamente attribuito e inserire l'id dell'opera con un rank superiore a 1.
-
 (vedi "story" Niccolino Braschi1)
+
+<html>
+<body>
+<!--StartFragment-->
+
+:warning:
+--
+
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
+
 
 L'indicazione del genere è **obbligatoria**. Selezionare:  
 - **_maschio_** per le persone di sesso maschile;  
