@@ -1,7 +1,7 @@
 # Referenced Text Part
 _Referenced Text Part_ permette di inserire e descrivere alcune relazioni del testo schedato con altri testi, in particolare:  
 
-- il testo al quale il testo schedato risponde - per i testi di corrispondenza poetica e per le corrispondenza in prosa;  
+- il testo al quale il testo schedato risponde - per le tenzoni e per le corrispondenze in prosa;  
 
 - i testi citati nel testo schedato.
 
