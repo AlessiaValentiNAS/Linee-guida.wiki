@@ -17,6 +17,6 @@ Se il manoscritto che si intende inserire non risulta già presente nella banca 
 Inserire la carta o l'intervallo di carte del manoscritto che trasmettono il testo indicato, specificando se si tratta di carte recto o verso, secondo le convenzioni indicate **dove**?
 
 `Esempi:`  
-`34r-38v` 
-`77r-v`  
-`8v`
+`34r-38v`     
+`77r-v`       
+`8v`   
