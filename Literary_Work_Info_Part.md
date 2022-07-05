@@ -13,17 +13,11 @@ Questo campo deve essere utilizzato soltanto nei casi in cui la paternità del t
 Nei casi di autorialità dubbia o contesa, invece, il compilatore dovrà aprire la [[Person Works Part|Person_Works_Part]] dell'autore o degli autori cui il testo è dubitosamente attribuito e inserire l'id dell'opera con un rank superiore a 1.
 (vedi "story" Niccolino Braschi1)
 
-<html>
-<body>
-<!--StartFragment-->
+### Title
+Permette di indicare il titolo del testo. La compilazione del campo è **obbligatoria**.
+Se un testo è noto sotto più titolazioni, è possibile indicarle tutte. 🚧  secondo quale criterio? 🚧  
 
-:warning:
---
-
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
+:in_pr
 
 
 
