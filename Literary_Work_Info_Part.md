@@ -16,23 +16,19 @@ Nei casi di autorialità dubbia o contesa, invece, il compilatore dovrà aprire 
 ### Title
 Permette di indicare il titolo del testo. La compilazione del campo è **obbligatoria**.
 Se un testo è noto sotto più titolazioni, è possibile indicarle tutte. 🚧  secondo quale criterio? 🚧  
+Per ciascun titolo è possibile indicare:
+* la lingua in cui il titolo è espresso (obbligatorio);
+* il titolo (obbligatorio);
+* una [[Assertion|Assertion_Brick]] (facoltativa) per precisare il grado di attendibilità e le fonti del titolo.
 
-:in_pr
+### Is Lost
+Viene spuntato quando l'item corrisponde a un testo perduto.
 
-
-
-L'indicazione del genere è **obbligatoria**. Selezionare:  
-- **_maschio_** per le persone di sesso maschile;  
-- **_femmina_** per le persone di sesso femminile;  
-- **_---_** in tutti gli altri casi (per esempio per i gruppi di persone).  
-
+### Note
+Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli. 
 
 
 ## lang./note
-
-La biografia si inserisce come stringa di testo, in forma discorsiva (max. 6000 caratteri).  
-Deve concentrarsi **sugli elementi e sugli eventi biografici fondamentali della persona**, richiamando al bisogno quanto descritto nel dettaglio all'interno delle parti-events.  
-La biografia deve risultare sintetica, chiara e asciutta, e attenersi per quanto possibile a **dati oggettivi e verificabili**, evitando quindi di riportare interpretazioni o ipotesi non confermate come fatti certi. Sarà cura del compilatore o della compilatrice formulare e dichiarare le ipotesi come tali.
 
 ## Poetry
 
