@@ -1,9 +1,6 @@
 # Names Part
 
 Questa parte raccoglie il nome e le forme alternative del nome della persona schedata.  
-
-
-# Compilare e aggiungere una Names Part
 Per aggiungere una **_Names Part_**, selezionare **_names_** dal menu a tendina della scheda di riepilogo dell'item, quindi cliccare sul tasto **_add part_**.  
 Per aggiungere un nome, una volta creata la parte, cliccare su **_add names_**, quindi su **piece**.
 
