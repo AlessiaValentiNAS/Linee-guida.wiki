@@ -11,3 +11,9 @@ Permette di registrare, in forma di testo libero, l’intestazione della lettera
 
 ## Text date
 Permette di registrare, in forma di testo libero, la data della lettera, nella forma attestata dall’edizione critica o dal manoscritto.
+
+
+## Save ⚠️ 
+Cliccare sul tasto **_save_** per salvare.  
+La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
+Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
