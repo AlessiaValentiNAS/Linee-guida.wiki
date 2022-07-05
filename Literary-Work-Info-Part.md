@@ -11,7 +11,7 @@ Per aggiungere la parte, selezionare **_info_** dal menu a tendina, quindi clicc
 Permette di indicare l'autore del testo. 
 Questo campo deve essere utilizzato soltanto nei casi in cui la paternità del testo risulti certa. Questi casi comprendono anche quelli in cui l'autore del testo non sia identificato storicamente 
 (vedi "story" Niccolino Braschi1)
-Nei casi di autorialità dubbia o contesa, il compilatore dovrà aprire la [[Person Works Part|Person Works Part]]
+Nei casi di autorialità dubbia o contesa, il compilatore dovrà aprire la [[Person Works Part|Person_Works_Part]]
 
 (vedi "story" Niccolino Braschi1)
 
