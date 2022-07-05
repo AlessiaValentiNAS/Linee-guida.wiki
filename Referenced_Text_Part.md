@@ -1,5 +1,10 @@
 # Referenced Text Part
-_Referenced Text Part_ permette di indicare i collegamenti intertestuali dell'item in oggetto. Per i testi di corrispondenza, si registra in questa parte il testo di cui l'item costituisce una risposta.
+_Referenced Text Part_ permette di inserire e descrivere alcune relazioni del testo schedato con altri testi.  
+Si raccolgono, in particolare:  
+
+- il testo al quale il testo schedato risponde - per i testi di corrispondenza poetica e per le corrispondenza in prosa;  
+
+- i testi citati nel testo schedato.
 
 Per aggiungere la parte, selezionare **_ref-texts_** dal menu a tendina, quindi cliccare su **_add part_**. 
 
