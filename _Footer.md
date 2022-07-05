@@ -1,1 +1,1 @@
-[Come salva](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Save)
+[Come salvare](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Save)
