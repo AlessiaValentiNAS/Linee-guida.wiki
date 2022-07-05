@@ -3,7 +3,7 @@
 Nel caso in cui l'opera sia **dubbia o attribuita**, spuntare il **flag _assertion_**.
 L'_assertion_ si riferisce ad una singola attribuzione, quella sotto cui compare. Permette di inserire un rank di affidabilità, eventuali fonti e note.
 
-🚧 ATTENZIONE: L'ASSERTION È ANCHE PER IL NOME
+`🚧 ATTENZIONE: L'ASSERTION È ANCHE PER IL NOME`
 
 ## Rank 
 
