@@ -22,7 +22,7 @@ Giovanni Boccaccio
 Sennuccio Del Bene </sub>
 
 ***
-Quando è opportuno o necessario, è possibile **richiamare fonti o voci bibliografiche specifiche*** per un singolo nome inserito.  
+Quando è opportuno o necessario, è possibile **richiamare fonti o voci bibliografiche specifiche** per un singolo nome inserito.  
 Cliccare sul tasto _assertion references_ e seguire le istruzioni di [Compilare un'assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Modificare-o-eliminare-singoli-elementi-o-parti) :trollface: 
 
 
