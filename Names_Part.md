@@ -2,7 +2,7 @@
 
 Questa parte raccoglie il nome e le forme alternative del nome della persona schedata.  
 Per aggiungere una **_Names Part_**, selezionare **_names_** dal menu a tendina della scheda di riepilogo dell'item, quindi cliccare sul tasto **_add part_**.  
-Una volta creata la parte, cliccare su **_add names_** per aggiungere uno o più nomi, quindi su **piece**.
+Per aggiungere un nome, una volta creata la parte, cliccare su **_add names_**, quindi su **piece**.
 
 ### language
 Selezionare dal _thesaurus_ la lingua del nome inserito. :trollface: 
