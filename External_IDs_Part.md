@@ -5,7 +5,7 @@ Questa parte raccoglie gli identificativi dell'item in risorse esterne, permette
 È possibile inserire più identificativi per ogni item. 
 
 ### external ID
-È l'ID della persona nella risorsa esterna.
+Inserire l'ID assegnato alla persona, al testo o al manoscritto nella risorsa esterna.
 ### scope
 Indicare il nome della risorsa esterna.
 ### tag
