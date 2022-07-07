@@ -17,4 +17,34 @@ Compilare ??? con
 
 ## Item Manuscript
 
-:trollface: 
+Per gli **Item Manuscript** è possibile indicare la modalità di esame e la tipologia del manoscritto.
+
+### Modalità di esame del manoscritto
+
+Selezionare _**modalità di esame ms**_ dal _thesaurus_ in _type_.
+Compilare il campo _name_ con un trattino singolo ("-").
+Compilare il campo _value_ con una delle seguenti opzioni:
+* _autoptica_;
+* _da riproduzione_;
+* _da catalogo_;
+* _da RDP_;
+* _da LIO_.
+
+
+### Tipologia manoscritto
+
+Selezionare _**tipologia ms**_ dal _thesaurus_ in _type_.
+Compilare il campo _name_ con un trattino singolo ("-").
+Compilare il campo _value_ con una delle seguenti opzioni:
+* _unitario_;
+* _composito_;
+* _fattizio_ (quando l'assemblaggio delle unità codicologiche non risale al progetto originario del manoscritto).
+
+
+## Save ⚠️ 
+
+Per ogni elemento _metadatum_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
+Cliccare sul tasto **_save_** per salvare la parte.  
+La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
+Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
