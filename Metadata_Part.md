@@ -2,6 +2,8 @@
 
 La **_Metadata Part_** permette di inserire alcuni dati generali sugli _item_.
 
+Per aggiungere un metadato cliccare su _add metadatum_.
+
 ## Item Text
 
 Per gli **Item Text** l'unico metadato da inserire riguarda la _**tipologia di testo**__.   
@@ -42,8 +44,6 @@ Compilare il campo _value_ con una delle seguenti opzioni:
 
 
 ## Save ⚠️ 
-
-Per ogni elemento _metadatum_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 Cliccare sul tasto **_save_** per salvare la parte.  
 La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
