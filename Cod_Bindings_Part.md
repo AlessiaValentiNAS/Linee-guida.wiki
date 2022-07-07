@@ -15,7 +15,7 @@ Permette di indicare se l'elemento aggiunto corrisponde alla legatura attuale, a
 La compilazione del campo è facoltativa. Se non specificato la segnatura inserita sarà interpretata come quella attuale.
 
 ### Cover
-Permette di indicare il materiale della coperta. Dal thesaurus è possibile selezionare:
+Permette di indicare il materiale di copertura. Dal thesaurus è possibile selezionare:
 * _---_ (selezionare sempre in caso di legatura con _tag_ = _assente_);
 * _pelle_;
 * _cuoio_;
@@ -28,7 +28,7 @@ Permette di indicare il materiale della coperta. Dal thesaurus è possibile sele
 La compilazione del campo è obbligatoria.
 
 ### Board
-Permette di indicare il materiale delle assi. Dal thesaurus è possibile selezionare:
+Permette di indicare il materiale del supporto. Dal thesaurus è possibile selezionare:
 * _---_ (selezionare sempre in caso di legatura con _tag_ = _assente_);
 * _legno_;
 * _cartone_;
@@ -44,7 +44,10 @@ Compilare i campi _height_ (altezza), _width_ (larghezza), _depth_ (spessore) se
 La compilazione del campo è facoltativa.
 
 ### Description
-Permette di fornire una sommaria descrizione della legatura.
+Permette di fornire una sommaria descrizione della legatura. 
+
+🚧 È possibile segnalare la tipologia della decorazione e la presenza del titolo o di altre indicazioni (manoscritte o a stampa) impresse sul materiale di copertura. Indicare il materiale e la datazione approssimativa di guardie e risguardie. In caso di restauro, si indica in maniera generica la tipologia dell’intervento (ex. legatura di restauro con reimpiego della coperta in marocchino) e l’anno dello stesso, rimandando alla sezione Storia del codice per una descrizione più dettagliata.
+🚧 altre info su Assunti
 
 La compilazione del campo è facoltativa.
 
