@@ -53,12 +53,14 @@ Permette di indicare lo stato di conservazione del manoscritto o dell'unità cod
 La compilazione del campo è obbligatoria.
 
 ### Range
-Permette di indicare l'intervallo di carte di ciascuna unità codicologica. Nel caso di manoscritto unitario si indicano la prima e l'ultima carta del codice (escluse le carte di guardia).
+Permette di indicare l'intervallo di carte di ciascuna unità codicologica secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
+
+Nel caso di manoscritto unitario si indicano la prima e l'ultima carta del codice (escluse le carte di guardia).
 
 La compilazione del campo è obbligatoria.
 
 ### Chronotopes
-Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica, mediante il modello [[Asserted Chronotope|Asserted_Chronotope_Brick]].
+Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
 ### Note
 Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli.
