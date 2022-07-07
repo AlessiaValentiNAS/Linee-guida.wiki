@@ -19,11 +19,11 @@ Permette di inserire un'etichetta descrittiva utile ai fini della ricerca.
 La compilazione del campo è facoltativa.
 
 ### Material
-Permette di indicare il materiale del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
+Permette di indicare la materia scrittoria del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
 * _membr._: per manoscritti membranacei o unità codicologiche membranacee;
 * _cart._: per manoscritti cartacei o unità codicologiche cartacee;
 * _misto_: per per manoscritti o unità codicologiche in cui si riscontra la presenza sia di fogli cartacei che membranacei;
- 
+
 La compilazione del campo è obbligatoria.
 
 ### NoGregory
@@ -69,7 +69,7 @@ Permette di indicare la data e il luogo di produzione del manoscritto o dell'uni
 La compilazione del campo è obbligatoria.
 
 ### Note
-Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli.
+Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli. In questo campo è possibile segnalare l’eventuale presenza di carte danneggiate (con indicazione della posizione e della tipologia del danneggiamento) e di eventuali carte sciolte.
 
 La compilazione del campo è facoltativa.
 
@@ -78,7 +78,7 @@ Per ogni elemento _unit_ inserito è necessario salvare cliccando sul tasto di s
 
 
 ## Palimpsests
-Per ogni palinsesto o, eventualmente, per gruppi di carte palinseste è creato un elemento _palimpsest_ mediante [[editor|Editor_Brick]].
+Per ogni palinsesto o, eventualmente, per gruppi di carte palinseste (di comune provenienza) è creato un elemento _palimpsest_ mediante [[editor|Editor_Brick]].
 
 ### Range
 Permette di indicare la collocazione della carta palinsesta o del gruppo di carte palinseste secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
@@ -91,7 +91,7 @@ Permette di indicare i dati cronologici relativi alla _scriptio inferior_ second
 La compilazione del campo è obbligatoria.
 
 ### Note
-Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli. È possibile fornire una breve caratterizzazione della _scriptio inferior_, specificando il tipo di documento e le caratteristiche generali della scrittura.
+Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli. In questo campo è possibile fornire una breve caratterizzazione della _scriptio inferior_, specificando il tipo di documento e le caratteristiche generali della scrittura.
 
 La compilazione del campo è facoltativa.
 
