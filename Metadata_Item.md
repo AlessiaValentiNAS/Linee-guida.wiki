@@ -66,13 +66,14 @@ Selezionare _**Text**_ dal menu a tendina.
 
 
 ### Title
-
+Inserire la segnatura breve del codice (solo Città, Bibl. [con sigla], fondo e collocazione, non preceduti dall’indicazione “ms.” o “cod.”; es.: Firenze, BML, Pluteo 42.1)
 
 ### Description
-  
+Breve descrizione di alcuni dati essenziali (dato cronico, seguito da eventuale dato topico: es.: 1384, Firenze)  
 
 ### Facet
 
 Selezionare _**Manuscript**_ dal menu a tendina.
 
 ### Group ID
+🚧 
