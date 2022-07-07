@@ -62,25 +62,35 @@ La compilazione del campo è obbligatoria.
 ### Chronotopes
 Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
+La compilazione del campo è obbligatoria.
+
 ### Note
 Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli.
 
-
-
+La compilazione del campo è facoltativa.
 
 ### ⚠️ Save
 Per ogni elemento _unit_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 
 ## Palimpsests
+Per ogni palinsesto o, eventualmente, per gruppi di carte palinseste è creato un elemento _palimpsest_ mediante [[editor|Editor_Brick]].
 
-Per ogni palinsesto è creato un elemento _palimpsest_ mediante [[editor|Editor_Brick]].
+### Range
+Permette di indicare la collocazione della carta palinsesta o del gruppo di carte palinseste secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
+La compilazione del campo è obbligatoria.
 
-palimpsests (CodPalimpsest[]):
-range* (CodLocationRange)
-chronotope (AssertedChronotope) T:chronotope-tags, T:assertion-tags, T:doc-reference-types, T:doc-reference-tags
-note (string)
+### Chronotopes
+Permette di indicare i dati cronologici relativi alla _scriptio inferior_ secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
+
+La compilazione del campo è obbligatoria.
+
+### Note
+Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli.
+
+La compilazione del campo è facoltativa.
+
 
 ### ⚠️ Save
 Per ogni elemento _palimpsest_ inserito è necessario salvare cliccando sul tasto di spunta blu.
