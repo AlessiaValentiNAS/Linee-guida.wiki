@@ -12,18 +12,46 @@ Permette di indicare se l'elemento aggiunto corrisponde alla legatura attuale, a
 * _precedente_;
 * _assente_.
 
+La compilazione del campo è facoltativa. Se non specificato la segnatura inserita sarà interpretata come quella attuale.
+
 ### Cover
+Permette di indicare il materiale della coperta. Dal thesaurus è possibile selezionare:
+* _---_ (selezionare sempre in caso di legatura con _tag_ = _assente_);
+* _pelle_;
+* _cuoio_;
+* _membrana_;
+* _velluto_;
+* _tessuto_;
+* _carta_;
+* _altro_.
+
+La compilazione del campo è obbligatoria.
 
 ### Board
+Permette di indicare il materiale delle assi. Dal thesaurus è possibile selezionare:
+* _---_ (selezionare sempre in caso di legatura con _tag_ = _assente_);
+* _legno_;
+* _cartone_;
+* _altro_.
 
-tag (string) T:cod-binding-tags
-coverMaterial* (string) T:cod-binding-cover-materials
-boardMaterial* (string) T:cod-binding-board-materials
-chronotope* (AssertedChronotope) T:chronotope-tags, T:assertion-tags, T:doc-reference-types, T:doc-reference-tags
-size (PhysicalSize) T:physical-size-tags, T:physical-size-dim-tags, T:physical-size-units
-description (string)
+La compilazione del campo è obbligatoria.
+
+### HasSize
+Spuntare la casella per inserire le dimensioni della legatura. 
+
+Compilare i campi _height_ (altezza), _width_ (larghezza), _depth_ (spessore) selezionando sempre come unità di misura nel campo _unit_ la voce _mm_ (millimetri).
 
 La compilazione del campo è facoltativa.
+
+### Description
+Permette di fornire una sommaria descrizione della legatura.
+
+La compilazione del campo è facoltativa.
+
+### Chronotope
+Permette di indicare la data e il luogo della legatura secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
+
+La compilazione del campo è obbligatoria.
 
 ## Save ⚠️ 
 
