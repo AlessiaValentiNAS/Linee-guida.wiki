@@ -23,7 +23,7 @@ Permette di indicare il materiale del manoscritto o dell'unità codicologica. Un
 * _membr._: per manoscritti membranacei o unità codicologiche membranacee;
 * _cart._: per manoscritti cartacei o unità codicologiche cartacee;
 * _misto_: per per manoscritti o unità codicologiche in cui si riscontra la presenza sia di fogli cartacei che membranacei;
-
+ 
 La compilazione del campo è obbligatoria.
 
 ### NoGregory
@@ -34,21 +34,21 @@ La compilazione del campo è riservata ai manoscritti membranacei.
 ### Format
 Permette di indicare, nel caso sia cartaceo, il formato del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
 * _---_ (per i manoscritti membranacei);
-*_in-folio_;
-*_in-4°_;
-*_in-8°_;
-*_in-16°_;
-*_altro_.
+* _in-folio_;
+* _in-4°_;
+* _in-8°_;
+* _in-16°_;
+* _altro_.
 
 La compilazione del campo è obbligatoria.
 
 ### State
 Permette di indicare lo stato di conservazione del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
-*_ottimo_;
-*_buono_;
-*_discreto_;
-*_precario_;
-*_pessimo_.
+* _ottimo_;
+* _buono_;
+* _discreto_;
+* _precario_;
+* _pessimo_.
 
 La compilazione del campo è obbligatoria.
 
@@ -58,7 +58,7 @@ Permette di indicare l'intervallo di carte di ciascuna unità codicologica. Nel 
 La compilazione del campo è obbligatoria.
 
 ### Chronotopes
-Permette di indicare la datazione e il l
+Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica, mediante il modello [[Asserted Chronotope|Asserted_Chronotope_Brick]].
 
 ### Note
 Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli.
