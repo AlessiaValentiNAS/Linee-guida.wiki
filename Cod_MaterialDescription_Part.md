@@ -1,0 +1,90 @@
+# Cod Material Description Part
+_Cod Material Description Part_ permette di inserire alcune informazioni relative agli aspetti materiali del manoscritto o, se composito o fattizio, delle singole unità codicologiche. La parte è deputata anche alla descrizione degli elementi palinsesti. 
+
+Per aggiungere la parte, selezionare **_material_** dal menu a tendina, quindi cliccare su **_add part_**.  
+
+
+## Units
+Per ogni unità codicologica è creato un elemento _unit_ mediante [[editor|Editor_Brick]].
+Se il manoscritto è unitario, è creato un unico elemento _unit_.
+
+### Eid
+Rappresenta l'identificativo dell'unità codicologica, che può essere richiamato come riferimento interno in altre sezioni descrittive (_parts_) dell' _item_ descritto. È possibile utilizzare formulazioni convenzionali (es. "u.c. 1", "sez. 1").
+
+La compilazione del campo è facoltativa.
+
+### Tag
+Permette di inserire un'etichetta descrittiva utile ai fini della ricerca.
+
+La compilazione del campo è facoltativa.
+
+### Material
+Permette di indicare il materiale del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
+* _membr._: per manoscritti membranacei o unità codicologiche membranacee;
+* _cart._: per manoscritti cartacei o unità codicologiche cartacee;
+* _misto_: per per manoscritti o unità codicologiche in cui si riscontra la presenza sia di fogli cartacei che membranacei;
+
+La compilazione del campo è obbligatoria.
+
+### NoGregory
+Il flag viene spuntato nel caso in cui la regola di Gregory non sia rispettata.
+
+La compilazione del campo è riservata ai manoscritti membranacei.
+
+### Format
+Permette di indicare, nel caso sia cartaceo, il formato del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
+* _---_ (per i manoscritti membranacei);
+*_in-folio_;
+*_in-4°_;
+*_in-8°_;
+*_in-16°_;
+*_altro_.
+
+La compilazione del campo è obbligatoria.
+
+### State
+Permette di indicare lo stato di conservazione del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
+*_ottimo_;
+*_buono_;
+*_discreto_;
+*_precario_;
+*_pessimo_.
+
+La compilazione del campo è obbligatoria.
+
+### Range
+Permette di indicare l'intervallo di carte di ciascuna unità codicologica. Nel caso di manoscritto unitario si indicano la prima e l'ultima carta del codice (escluse le carte di guardia).
+
+La compilazione del campo è obbligatoria.
+
+### Chronotopes
+Permette di indicare la datazione e il l
+
+### Note
+Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli.
+
+
+
+
+### ⚠️ Save
+Per ogni elemento _unit_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
+
+## Palimpsests
+
+Per ogni palinsesto è creato un elemento _palimpsest_ mediante [[editor|Editor_Brick]].
+
+
+palimpsests (CodPalimpsest[]):
+range* (CodLocationRange)
+chronotope (AssertedChronotope) T:chronotope-tags, T:assertion-tags, T:doc-reference-types, T:doc-reference-tags
+note (string)
+
+### ⚠️ Save
+Per ogni elemento _palimpsest_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
+
+## ⚠️ Save
+Cliccare sul tasto **_save_** per salvare la parte.
+La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
+Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
