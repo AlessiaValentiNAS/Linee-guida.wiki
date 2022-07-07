@@ -9,7 +9,7 @@ Per aggiungere la parte, selezionare **_ref-texts_** dal menu a tendina, quindi 
 
 
 ## Text
-Per ogni testo collegato è creato un elemento _text_ mediante l'[[editor|Editor_Brick]].
+Per ogni testo collegato è creato un elemento _text_ mediante un [[editor|Editor_Brick]].
 
 ⚠️ Per quanto riguarda i testi di corrispondenza, si registrano in questa parte i soli testi collegati come antecedenti nella catena di corrispondenza rispetto al testo schedato. Non si registrano dunque eventuali risposte al testo schedato. L'intera catena di corrispondenza è ricostruita a posteriori sul grafo semantico grazie all'incrocio dei dati.
 
