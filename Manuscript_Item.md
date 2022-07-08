@@ -8,7 +8,7 @@ Per aggiungere un _item Manuscript_:
 
 L' _item Manuscript_ si compone delle seguenti parti (nella compilazione si consiglia di procedere secondo l'ordine qui definito):
 
-* [[CodShelfmarks Part|Cod_Shelfmarks_Part]]
+* [[Cod Shelfmarks Part|Cod_Shelfmarks_Part]]
 * [[External IDs Part|External_IDs_Part]]
 * [[Metadata Part|Metadata_Part]]
 * [[Cod Sheet Labels Part|Cod_SheetLabels_Part]]
