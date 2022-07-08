@@ -1,6 +1,8 @@
 # Cod Contents Part
 _Cod Contents Part_ permette di fornire la descrizione interna, elencando le opere nella successione attestata dal manoscritto. 
 
+La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codcontentspart]].
+
 Per aggiungere la parte, selezionare **_contents_** dal menu a tendina, quindi cliccare su **_add part_**. 
 
 ## Content 
