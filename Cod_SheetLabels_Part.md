@@ -60,7 +60,7 @@ Per la creazione e la compilazione della tabella è auspicabile seguire una proc
 La prima operazione consiste nella creazione delle righe della tabella. Le righe della tabella corrispondono al doppio delle carte reali del codice (una riga per il recto e una per il verso di ciascuna carta), che includono le carte del corpo del testo (_body_) e le guardie (_front endleaf_ e _back endleaf_).
 L'inserimento delle carte reali si effettua attraverso l' _adder_ nelle modalità descritte sopra.
 
-#### Quire
+#### Quire SONO QUI
 Si consiglia di creare per prima la colonna relativa ai fascicoli: il calcolo dei fascicoli permette infatti di controllare la correttezza del conteggio delle carte del corpo del testo.
 
 🚧 per ogni elemento.
