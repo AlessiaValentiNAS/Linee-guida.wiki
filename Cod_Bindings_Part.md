@@ -1,6 +1,8 @@
 # Cod Bindings Part
 _Cod Bindings Part_ permette di descrivere la legatura corrente del manoscritto. La parte consente, inoltre, di registrare eventuali legature precedenti, quando note, o di indicare l'assenza di legatura.
 
+La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codbindingspart]].
+
 Per aggiungere la parte, selezionare **_bindings_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
 ## Binding
