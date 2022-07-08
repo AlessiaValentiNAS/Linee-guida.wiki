@@ -11,37 +11,21 @@ L' _item Manuscript_ si compone delle seguenti parti (nella compilazione si cons
 * [[CodShelfmarks Part|Cod_Shelfmarks_Part]]
 * [[External IDs Part|External_IDs_Part]]
 * [[Metadata Part|Metadata_Part]]
-* [[Cod Sheet Labels Part|Cod_SheetLabels_Part]
-
-
-
-
-
-
-[CodMaterialDscPart](https://github.com/vedph/cadmus-codicology#codmaterialdscpart)
-[CodWatermarksPart](https://github.com/vedph/cadmus-codicology#codwatermarkspart)
-[CodLayoutsPart](https://github.com/vedph/cadmus-codicology#codlayoutspart)
-[CodBindingsPart](https://github.com/vedph/cadmus-codicology#codbindingspart)
-
-
-
-[CodHandsPart](https://github.com/vedph/cadmus-codicology#codhandspart)
-[CodEditsPart](https://github.com/vedph/cadmus-codicology#codeditspart)
-[CodDecorationsPart](https://github.com/vedph/cadmus-codicology#coddecorationspart)
-
-[CodContentsPart](https://github.com/vedph/cadmus-codicology#codcontentspart)
-[CodLociPart](https://github.com/vedph/cadmus-itinera#codlocipart)
-[CodPoemRangesPart](https://github.com/vedph/cadmus-itinera#codpoemrangespart)
-
-
-[HistoricalEventsPart](https://github.com/vedph/cadmus-general#historicaleventspart)
-
-
-[NotePart](https://github.com/vedph/cadmus-general#notepart) (role=history): free text about a manuscript's history.
-
-[NotePart](https://github.com/vedph/cadmus-general#notepart)
-
-[ExtBibliographyPart](https://github.com/vedph/cadmus-general#extbibliographypart)
+* [[Cod Sheet Labels Part|Cod_SheetLabels_Part]]
+* [[Cod Material Description Part|Cod_MaterialDescription_Part]]
+* [[Cod Watermarks Part|Cod_Watermarks_Part]]
+* [[Cod Layouts Part|Cod_Layouts_Part]]
+* [[Cod Hands Part|Cod_Hands_Part]]
+* [[Cod Edits Part|Cod_Edits_Part]]
+* [[Cod Decorations Part|Cod_Decorations_Part]]
+* [[Cod Bindings Part|Cod_Bindings_Part]]
+* [[Cod Contents Part|Cod_Contents_Part]]
+* [[Cod Loci Part|Cod_Loci_Part]]
+* [[Cod Poem Ranges Part|Cod_PoemRanges_Part]]
+* [[Historical Events Part|HistoricalEvents_Part]]
+* [[History Part|History_Part]]
+* [[Note Part|Note_Part]]
+* [[External Bibliography Part|ExtBibliography_Part]]
 
 
 
