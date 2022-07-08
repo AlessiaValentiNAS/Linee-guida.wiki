@@ -10,10 +10,12 @@ Per ogni filigrana è creato un elemento _watermark_ mediante un [[editor|Editor
 La compilazione del campo è obbligatoria.
 
 ### SampleRange
+Permette di indicare la carta sulla quale si effetua l'identificazione e la misurazione della filigrana secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
 La compilazione del campo è obbligatoria.
 
 ### Ranges
+Permette di indicare l'intervallo di carta sulle quali si riscontra la filigrana secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -22,11 +24,14 @@ La compilazione del campo è facoltativa.
 La compilazione del campo è facoltativa.
 
 ### Size
+Per esprimere le dimensioni della filigrana spuntare la casella _has size_.
 
+Le dimensioni di altezza, larghezza e spessore sono inserite in millimetri attraverso [[il modello Physical Size|PhysicalSize_Brick]].
 
 La compilazione del campo è facoltativa.
 
 ### Chronotope 
+Permette di indicare i dati cronologici relativi alla filigrana secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
 La compilazione del campo è facoltativa.
 
