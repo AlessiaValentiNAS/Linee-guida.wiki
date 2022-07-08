@@ -9,6 +9,9 @@ Per aggiungere un _item Manuscript_:
 L' _item Manuscript_ si compone delle seguenti parti (nella compilazione si consiglia di procedere secondo l'ordine qui definito):
 
 * [[CodShelfmarksPart|Cod_Shelfmarks_Part]]
+* [[
+* [[MetadataPart|Metadata_Part]]
+
 
 
 [CodBindingsPart](https://github.com/vedph/cadmus-codicology#codbindingspart)
@@ -24,9 +27,12 @@ L' _item Manuscript_ si compone delle seguenti parti (nella compilazione si cons
 [CodLociPart](https://github.com/vedph/cadmus-itinera#codlocipart)
 [CodPoemRangesPart](https://github.com/vedph/cadmus-itinera#codpoemrangespart)
 [HistoricalEventsPart](https://github.com/vedph/cadmus-general#historicaleventspart)
-[MetadataPart](https://github.com/vedph/cadmus-general#metadatapart)
+
+
 [NotePart](https://github.com/vedph/cadmus-general#notepart) (role=history): free text about a manuscript's history.
+
 [NotePart](https://github.com/vedph/cadmus-general#notepart)
+
 [ExtBibliographyPart](https://github.com/vedph/cadmus-general#extbibliographypart)
 
 
