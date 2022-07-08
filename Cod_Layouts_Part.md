@@ -1,15 +1,13 @@
 # Cod Layouts Part
 
-_Cod Layouts Part_ permette di inserire ___.  
+_Cod Layouts Part_ permette di inserire la descrizione dell'impaginazione.  
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codlayoutspart]].
 
-Per aggiungere la parte, selezionare **_info_** dal menu a tendina, quindi cliccare su **_add part_**.  
+Per aggiungere la parte, selezionare **_layouts_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
-
-______________________
-
-Per ogni testo collegato è creato un elemento _text_ mediante un [[editor|Editor_Brick]].
+## Layout
+Per ogni impaginazione è creato un elemento _layout_ mediante un [[editor|Editor_Brick]].
 
 Permette di indicare la collocazione di ___ secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
@@ -19,7 +17,7 @@ La compilazione del campo è facoltativa.
 
 ## Save ⚠️ 
 
-Per ogni elemento _text_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+Per ogni elemento _layout_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 Cliccare sul tasto **_save_** per salvare la parte.
 La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
