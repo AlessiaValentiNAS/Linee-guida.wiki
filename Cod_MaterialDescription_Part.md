@@ -8,6 +8,10 @@ Per aggiungere la parte, selezionare **_material_** dal menu a tendina, quindi c
 Per ogni unità codicologica è creato un elemento _unit_ mediante [[editor|Editor_Brick]].
 Se il manoscritto è unitario, è creato un unico elemento _unit_.
 
+⚠️ 🚧 ⚠️ ⚠️ 🚧 ⚠️⚠️ 🚧 ⚠️
+Non abbiamo previsto di misurare le dimensioni del codice (non della legatura): andrà subordinata alla unit ed espressa con [[il modello Physical Size|PhysicalSize_Brick]].
+⚠️ 🚧 ⚠️⚠️ 🚧 ⚠️⚠️ 🚧 ⚠️
+
 ### Eid
 Rappresenta l'identificativo dell'unità codicologica, che può essere richiamato come riferimento interno in altre sezioni descrittive (_parts_) dell' _item_ descritto. È possibile utilizzare formulazioni convenzionali (es. "u.c. 1", "sez. 1").
 
