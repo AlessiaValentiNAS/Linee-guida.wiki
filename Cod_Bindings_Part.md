@@ -36,8 +36,9 @@ Permette di indicare il materiale del supporto. Dal thesaurus è possibile selez
 
 La compilazione del campo è obbligatoria.
 
-### HasSize
-Spuntare la casella per inserire le dimensioni della legatura. 
+### Size
+Per esprimere le dimensioni della legatura spuntare la casella _has size_.
+
 Le dimensioni di altezza, larghezza e spessore sono inserite in millimetri attraverso [[il modello Physical Size|PhysicalSize_Brick]].
 
 La compilazione del campo è facoltativa.
