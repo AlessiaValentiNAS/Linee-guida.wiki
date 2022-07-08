@@ -1,5 +1,5 @@
-# Cod Content Part
-_Cod Content Part_ permette di fornire la descrizione interna, elencando le opere nella successione attestata dal manoscritto. 
+# Cod Contents Part
+_Cod Contents Part_ permette di fornire la descrizione interna, elencando le opere nella successione attestata dal manoscritto. 
 
 Per aggiungere la parte, selezionare **_contents_** dal menu a tendina, quindi cliccare su **_add part_**. 
 
