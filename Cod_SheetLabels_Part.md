@@ -1,13 +1,58 @@
 # Cod Sheet Labels Part
-_Cod Sheet Labels Part_ permette di inserire il genere della persona schedata e una breve biografia discorsiva.  
+_Cod Sheet Labels Part_ permette di descrivere la consistenza del codice, le carte di guardia, la numerazione, la struttura fascicolare, i richiami e i sistemi di segnatura (fascicolare e a registro).  
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codsheetlabelspart]].
 
 Per aggiungere la parte, selezionare **_sheet labels_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
-Per ogni testo collegato è creato un elemento _text_ mediante un [[editor|Editor_Brick]].
+## Labels
+La sezione permette di descrivere e rappresentare su una tabella le carte del codice e i relativi sistemi di numerazione e segnatura, nonché la loro struttura fascicolare.
+
+L'interfaccia presenta due operatori: _action_ e _adder_. Questi operatori permettono di creare e modificare una tabella. Nella tabella le righe rappresentano le carte reali del manoscritto; le colonne rappresentano i sistemi di etichettatura delle carte reali (numerazione e segnature) e la loro struttura fascicolare.
+
+### Adder
+Permette di aggiungere righe e colonne alla tabella. Il campo _type_ permette di selezionare il tipo di elemento da aggiungere; il campo _count_, utilizzabile solo con gli elementi _rows_ permette di indicare il numero di righe da aggiungere per ogni elemento.
+
+Per la creazione e la compilazione della tabella è auspicabile seguire una procedura standardizzata, verificando ad ogni passaggio la correttezza delle informazioni inserite. 
+
+La prima operazione consiste nella creazione delle righe della tabella. Le righe della tabella corrispondono alle carte reali del codice, che includono le carte del corpo del testo (_body_) e le guardie (_front endleaf_ e _back endleaf_).
+
+Successivamente è possibile procedere alla creazione delle colonne. 
+
+Si consiglia di creare per prima la colonna relativa ai fascicoli (_quire_): il calcolo dei fascicoli permette infatti di controllare la correttezza del conteggio delle carte del corpo del testo.
+
+In seguito si consiglia di creare la colonna relativa alla numerazione principale (_numbering_), e solo in seguito di aggiungere le colonne relative alle eventuali numerazioni secondarie, alle parole di richiamo (_catchword_), alle segnature fascicolari (_signature_) e alle segnature a registro (_register_).
+
+
+
+#### Body
+Permette di inserire il numero di carte reali del manoscritto. 
+
+Selezionando il _type_ _body_ e inserendo in _count_ il numero complessivo delle carte, ogni facciata delle carte inserite sarà rappresentata come una riga nella tabella. La tabella sarà dunque costituita da un numero di righe doppio rispetto al numero inserito in _count_.
+
+#### Front endleaf e Back endleaf
+
+#### Quire
+
+#### Numbering
+
+#### Catchword
+
+#### Signature
+
+#### Register
+
+
 
 💀 ☠️ 👿 
+
+## Endleaves
+La sezione permette di elencare e descrivere le carte di guardia.
+
+
+## Help
+Offre una pagina di aiuto con le istruzioni per la compilazioni della sezione label.
+
 
 ## Save ⚠️ 
 
