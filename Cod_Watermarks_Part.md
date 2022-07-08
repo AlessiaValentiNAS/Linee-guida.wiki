@@ -21,8 +21,10 @@ Permette di indicare l'intervallo di carta sulle quali si riscontra la filigrana
 
 La compilazione del campo è facoltativa.
 
-### Ids 🚧 
-Permette di identificare la filigrana con una o più modelli presenti nei repertori, secondo il modello [[External Ids|ExternalIds_brick]].
+### Identifiers 🚧 
+Permette di identificare la filigrana con una o più modelli presenti nei repertori, secondo il modello [[External Ids|External_IDs_Part]].
+Per ogni modello è creato un elemento _ID_ mediante un [[editor|Editor_Brick]]. Il primo modello dell'elenco è considerato il modello di riferimento, da cui si desumono i dati inseriti nei campi _name_ e _chronotopes_.
+
 * _External id_: indicare il nome del repertorio ("Briquet" o "Piccard") seguito dal numero d’ordine del modello su repertorio
 corrispondente del repertorio utilizzato nella sua versione online.
 * _Scope_: indicare l'indirizzo web del repertorio / la pagina web del sito del repertorio in cui è schedato il modello.
@@ -42,7 +44,7 @@ Le dimensioni di altezza, larghezza e spessore sono inserite in millimetri attra
 La compilazione del campo è facoltativa.
 
 ### Chronotope 
-Permette di indicare data e luogo della filigrana secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. I dati inseriti devono coincidere con quelli indicati nel modello di riferimento
+Permette di indicare data e luogo della filigrana secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. I dati inseriti devono coincidere con quelli indicati nel modello di riferimento.
 
 La compilazione del campo è facoltativa.
 
