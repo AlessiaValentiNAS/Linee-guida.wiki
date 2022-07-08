@@ -24,13 +24,18 @@ Si consiglia di creare per prima la colonna relativa ai fascicoli (_quire_): il 
 In seguito si consiglia di creare la colonna relativa alla numerazione principale (_numbering_), e solo in seguito di aggiungere le colonne relative alle eventuali numerazioni secondarie, alle parole di richiamo (_catchword_), alle segnature fascicolari (_signature_) e alle segnature a registro (_register_).
 
 
-
 #### Body
-Permette di inserire il numero di carte reali del manoscritto. 
+Permette di inserire le carte reali del manoscritto. 
 
 Selezionando il _type_ _body_ e inserendo in _count_ il numero complessivo delle carte, ogni facciata delle carte inserite sarà rappresentata come una riga nella tabella. La tabella sarà dunque costituita da un numero di righe doppio rispetto al numero inserito in _count_.
 
 #### Front endleaf e Back endleaf
+Permettono di inserire le carte di guardia rispettivamente anteriori e posteriori.
+
+Selezionando il _type_ _front endleaf_ o _back endleaf_, e inserendo in _count_ il numero complessivo delle carte di guardia anteriori o posteriori, ogni facciata delle carte inserite sarà rappresentata come una riga nella tabella. Le righe relative alle carte di guardia anteriori saranno inserite prima della prima carta del corpo del codice; le righe relative alle carte di guardia posteriori saranno inserite dopo l'ultima carta del corpo del codice.
+
+Ulteriori informazioni relative alle carte di guardia potranno essere inserite nella sezione Endleaves. 
+
 
 #### Quire
 
