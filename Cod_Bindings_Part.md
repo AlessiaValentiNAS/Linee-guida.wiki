@@ -38,8 +38,7 @@ La compilazione del campo è obbligatoria.
 
 ### HasSize
 Spuntare la casella per inserire le dimensioni della legatura. 
-
-Compilare i campi _height_ (altezza), _width_ (larghezza), _depth_ (spessore) selezionando sempre come unità di misura nel campo _unit_ la voce _mm_ (millimetri).
+Le dimensioni di altezza, larghezza e spessore sono inserite in millimetri attraverso [[il modello Physical Dimension|Physical_DimensionBrick]].
 
 La compilazione del campo è facoltativa.
 
