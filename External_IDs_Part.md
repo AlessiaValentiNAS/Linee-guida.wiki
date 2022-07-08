@@ -1,6 +1,8 @@
 # External IDs Part
 
-Questa parte raccoglie gli identificativi dell'item in risorse esterne, permettendo così di incrociare, in fase di pubblicazione, i dati inseriti nel database di Itinera con quelli presenti altrove
+Questa parte raccoglie gli identificativi dell'item in risorse esterne, permettendo così di incrociare, in fase di pubblicazione, i dati inseriti nel database di Itinera con quelli presenti altrove.
+
+La descrizione del modello è disponibile su [[Github|www. ???]].
 
 È possibile inserire più identificativi per ogni item. 
 
