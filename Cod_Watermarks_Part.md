@@ -23,6 +23,7 @@ La compilazione del campo è facoltativa.
 
 ### Size
 
+
 La compilazione del campo è facoltativa.
 
 ### Chronotope 
