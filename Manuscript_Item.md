@@ -8,24 +8,32 @@ Per aggiungere un _item Manuscript_:
 
 L' _item Manuscript_ si compone delle seguenti parti (nella compilazione si consiglia di procedere secondo l'ordine qui definito):
 
-* [[CodShelfmarksPart|Cod_Shelfmarks_Part]]
-* [[
-* [[MetadataPart|Metadata_Part]]
+* [[CodShelfmarks Part|Cod_Shelfmarks_Part]]
+* [[External IDs Part|External_IDs_Part]]
+* [[Metadata Part|Metadata_Part]]
+* [[Cod Sheet Labels Part|Cod_SheetLabels_Part]
 
 
 
-[CodBindingsPart](https://github.com/vedph/cadmus-codicology#codbindingspart)
-[CodContentsPart](https://github.com/vedph/cadmus-codicology#codcontentspart)
-[CodDecorationsPart](https://github.com/vedph/cadmus-codicology#coddecorationspart)
-[CodEditsPart](https://github.com/vedph/cadmus-codicology#codeditspart)
-[CodHandsPart](https://github.com/vedph/cadmus-codicology#codhandspart)
-[CodLayoutsPart](https://github.com/vedph/cadmus-codicology#codlayoutspart)
+
+
+
 [CodMaterialDscPart](https://github.com/vedph/cadmus-codicology#codmaterialdscpart)
-[CodSheetLabelsPart](https://github.com/vedph/cadmus-codicology#codsheetlabelspart)
-[CodShelfmarksPart](https://github.com/vedph/cadmus-codicology#codshelfmarkspart)
 [CodWatermarksPart](https://github.com/vedph/cadmus-codicology#codwatermarkspart)
+[CodLayoutsPart](https://github.com/vedph/cadmus-codicology#codlayoutspart)
+[CodBindingsPart](https://github.com/vedph/cadmus-codicology#codbindingspart)
+
+
+
+[CodHandsPart](https://github.com/vedph/cadmus-codicology#codhandspart)
+[CodEditsPart](https://github.com/vedph/cadmus-codicology#codeditspart)
+[CodDecorationsPart](https://github.com/vedph/cadmus-codicology#coddecorationspart)
+
+[CodContentsPart](https://github.com/vedph/cadmus-codicology#codcontentspart)
 [CodLociPart](https://github.com/vedph/cadmus-itinera#codlocipart)
 [CodPoemRangesPart](https://github.com/vedph/cadmus-itinera#codpoemrangespart)
+
+
 [HistoricalEventsPart](https://github.com/vedph/cadmus-general#historicaleventspart)
 
 
