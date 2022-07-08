@@ -10,6 +10,8 @@ La sezione permette di descrivere e rappresentare su una tabella le carte del co
 
 L'interfaccia presenta due operatori: _action_ e _adder_. Questi operatori permettono di creare e modificare una tabella. Nella tabella le righe rappresentano le carte reali del manoscritto; le colonne rappresentano i sistemi di etichettatura delle carte reali (numerazione e segnature) e la loro struttura fascicolare.
 
+Nei due capitoli seguenti sono descritte le modalità di funzionamento degli operatori; nel terzo capitolo è illustrata la procedura da seguire per la compilazione della tabella e per la descrizione di numerazione, fascicolatura, richiami, segnature.
+
 ### Adder
 Permette di aggiungere righe e colonne alla tabella. 
 Il campo _type_ permette di selezionare il tipo di elemento da aggiungere. Gli elementi si suddividono in:
@@ -42,23 +44,46 @@ Inserendo un elemento di tipo _columns_ si aggiungono colonne alla tabella. Per 
 
 
 ### Action
+Permette, selezionando una colonna, sia di inserire/modificare le etichette attribuite ad essa nella tabella sia di fornire una descrizione dell'elemento rappresentato dalla colonna.
+
+È costituito da tre operatori:
+
+* _column_: permette di selezionare la colonna su cui si vuole intervenire; 
+* _edit the selected column definition_: apre un editor che permette di fornire una descrizione dell'elemento prescelto. L'editor è utilizzabile per i soli elementi di tipo _numbering_, _catchword_, _signature_, _register_;
+* _action_: è deputato all'inserimento di una formula che consente la compilazione rapida delle celle della colonna. L'editor è utilizzabile per i soli elementi di tipo _quire_, _numbering_, _signature_, _register_. Alternativamente, è possibile modificare direttamente il valore di una cella cliccando sul bottone _edit value_. Per ogni casella  è possibile anche aggiungere una nota cliccando sul bottone _edit note_.
 
 
 ### Procedura
-⚠️ Per la creazione e la compilazione della tabella è auspicabile seguire una procedura standardizzata, verificando ad ogni passaggio la correttezza delle informazioni inserite. 
+Per la creazione e la compilazione della tabella è auspicabile seguire una procedura standardizzata, verificando ad ogni passaggio la correttezza delle informazioni inserite. 
 
-     La prima operazione consiste nella creazione delle righe della tabella. Le righe della tabella corrispondono alle carte reali del codice, che includono le carte del corpo del testo (_body_) e le guardie (_front endleaf_ e _back endleaf_).
-     Successivamente è possibile procedere alla creazione delle colonne. 
-     Si consiglia di creare per prima la colonna relativa ai fascicoli (_quire_): il calcolo dei fascicoli permette infatti di controllare la correttezza del conteggio delle carte del corpo del testo.
-     In seguito si consiglia di creare la colonna relativa alla numerazione principale (_numbering_), e solo in seguito di aggiungere le colonne relative alle eventuali numerazioni secondarie, alle parole di richiamo (_catchword_), alle segnature fascicolari (_signature_) e alle segnature a registro (_register_) 
-
-#### Body
-
-#### Front endleaf e Back endleaf
+#### Body, Front endleaf e Back endleaf
+La prima operazione consiste nella creazione delle righe della tabella. Le righe della tabella corrispondono al doppio delle carte reali del codice (una riga per il recto e una per il verso di ciascuna carta), che includono le carte del corpo del testo (_body_) e le guardie (_front endleaf_ e _back endleaf_).
+L'inserimento delle carte reali si effettua attraverso l' _adder_ nelle modalità descritte sopra.
 
 #### Quire
+Si consiglia di creare per prima la colonna relativa ai fascicoli: il calcolo dei fascicoli permette infatti di controllare la correttezza del conteggio delle carte del corpo del testo.
+
+🚧 per ogni elemento.
+A) La colonna relativa alla fascicolazione è creata attraverso l'aggiunta di un elemento _quire_ attraverso l' _adder_, secondo le modalità descritte sopra.
+
+B) Dopo aver creato la colonna dedicata a _quire_ è possibile selezionarla nella casella _action_, utilizzando l'operatore _column_ e selezionando la sigla _q_ (o la sigla seguita da punto e dall'etichetta arbitraria attribuita con _name_ al momento dell'inserimento con _adder_).
+
+C) Una volta selezionata la colonna è possibile compilarla attraverso l'inserimento di una formula nel campo _column_. Per i fascicoli la formula deve rispettare la seguente sintassi (inserisci punti 1-4 sopra, qui solo distinzioni tra applicazione quires e numberings):
+A formula consists of these parts:
+1 N=sheet number;
+2 r/v=recto/verso (always r for quires);
+3 *=sheet or %=page;
+4 N=count of sheet/page labels to add;
+5 value=value of the label(s) to add. Include in double quotes when it's a literal constant. Else, it can be an Arabic number, a Roman number, or a Latin/Greek letter, either uppercase or lowercase. In all these cases, the labels will be generated automatically: e.g. 1r*3=xi = assign labels xi, xii, and xiii to sheets 1r, 2r, and 3r. Quires have a special numbering, with form qN/M where N=sheet number and M=count of sheets in that quire. For instance, 1x2=q1/4 generates 16 labels like 1.1/4 for 1r and 1v, 1.2/4 for 2r and 2v, etc. where the initial number followed by dot is the quire ordinal number, while others correspond to N and M.
+
+D) Alternativamente, è possibile modificare direttamente il valore di una cella cliccando sul bottone _edit value_. Per ogni casella  è possibile anche aggiungere una nota cliccando sul bottone _edit note_.
+
+E) _edit the selected column definition_: apre un editor che permette di fornire una descrizione dell'elemento prescelto. L'editor è utilizzabile per i soli elementi di tipo _numbering_, _catchword_, _signature_, _register_;
+I seguenti campi: (copia anche da vecchie linee guida).
+
 
 #### Numbering
+Si consiglia di creare prima la colonna relativa alla numerazione principale, e solo in seguito di aggiungere le colonne relative alle eventuali numerazioni secondarie.
 
 #### Catchword
 
@@ -67,8 +92,6 @@ Inserendo un elemento di tipo _columns_ si aggiungono colonne alla tabella. Per 
 #### Register
 
 
-
-💀 ☠️ 👿 
 
 ## Endleaves
 La sezione permette di elencare e descrivere le carte di guardia.
