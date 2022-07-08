@@ -31,3 +31,11 @@ Dopo aver attivato il tool, nella parte sinistra della schermata compare l'edito
 Digitando nella barra di ricerca VIAF il nome della persona, compare un menu a tendina con i suggerimenti. Selezionando il nome della persona desiderata, il sistema ne copia in automatico l'identificativo. Incollare l'identificativo nel capo _external ID_   
 
 <img width="604" alt="Schermata 2022-07-05 alle 17 41 21" src="https://user-images.githubusercontent.com/102725489/177365916-67a2a868-a1eb-4721-a34f-81eef7c03ef3.png">
+
+# Manoscritto
+Per i manoscritti si inseriscono gli identificativi dei progetti:
+Mirabile
+RDP
+...
+
+
