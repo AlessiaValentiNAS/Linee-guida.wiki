@@ -38,7 +38,7 @@ La compilazione del campo è obbligatoria.
 
 ### HasSize
 Spuntare la casella per inserire le dimensioni della legatura. 
-Le dimensioni di altezza, larghezza e spessore sono inserite in millimetri attraverso [[il modello Physical Dimension|Physical_DimensionBrick]].
+Le dimensioni di altezza, larghezza e spessore sono inserite in millimetri attraverso [[il modello Physical Dimension|PhysicalDimension_Brick]].
 
 La compilazione del campo è facoltativa.
 
