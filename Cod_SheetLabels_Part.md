@@ -204,10 +204,10 @@ L'editor prevede i seguenti campi:
 ## Endleaves
 La sezione permette di elencare e descrivere le carte di guardia. Per descrivere le carte di guardia aggiungere un elemento _endleaf_ mediante [[editor|Editor_Brick]].
 Per ogni elemento _endleaf_ è possibile indicare:
-* _location_: la posizione, secondo il modello CodLocationRange; sarà possibile selezionare le carte di guardia inserite in tabella nella sezione _label_;
+* _location_: la posizione, secondo il modello [[CodLocationRange|Cod_LocationRanges_Brick]]; sarà possibile selezionare le carte di guardia inserite in tabella nella sezione _label_;
 * _material_: selezionare da thesaurus tra: "membr." e "cart."
 * _tag_: etichetta utile ai fine della ricerca;
-* _chronotope_: indicare data e luogo della carta secondo il modello [[Asserted Chronotope|AssertedChronotope_Brick]].
+* _chronotope_: indicare data e luogo della carta secondo il modello [[Asserted Chronotope|AssertedChronotopes_Brick]].
 
 
 ## Help
