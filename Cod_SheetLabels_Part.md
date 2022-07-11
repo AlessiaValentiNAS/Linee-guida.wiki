@@ -159,7 +159,7 @@ d) Il bottone _edit the selected column definition_, in _adder_, dà accesso a u
 L'editor prevede i seguenti campi:
 * _rank_: lasciare vuoto;
 * _position_: posizione dei richiami sulla carta; selezionare un’opzione dal menu a tendina tra: _marg. inf. est, _marg. inf. cen._, _marg. inf. int_, _altro_;
-* _vertical_: spuntare se i richiami sono verticali;
+* _vertical_: spuntare se i richiami sono verticali (il sistema seleziona automaticamente l’opzione più comune, ovvero la disposizione orizzontale);
 * _decoration_: descrizione di eventuali motivi decorativi relativi ai richiam;
 * _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali irregolarità nell'uso dei richiami.
 
