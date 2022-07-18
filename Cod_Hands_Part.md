@@ -136,24 +136,15 @@ La compilazione del campo è facoltativa.
 #### Signs
 Permette di descrivere analiticamente singoli segni grafici. Per ogni segno sono disponibili i seguenti campi:
 * _type_: permette di indicare la tipologia di segno descritto, selezionando da _thesaurus_ tra:
- * _lettera_;
- * _interpunzione_;
- * _abbreviazione_;
- * _nesso_;
- * _legamento_;
- * _altro_;
-* __:;
-* __:;
-* __:;
-
-              },
-              {
-                "id": "ligature",
-                "value": "legamento"
-              },
-              {
-                "id": "other",
-                "value": "altro"
+   * _lettera_;
+   * _interpunzione_;
+   * _abbreviazione_;
+   * _nesso_;
+   * _legamento_;
+   * _altro_;
+* _EID_: un identificativo convenzionale, definito secondo le linee guida per la descrizione dei segni (es. "d onciale");
+* _location_: la collocazione nel codice del segno descritto, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]], avendo cura di indicare anche la riga e la parola in cui è testimoniato il segno descritto;
+* _description_: una descrizione discorsiva del segno.
 
 La compilazione del campo è facoltativa.
 
@@ -163,23 +154,50 @@ L'elemento è replicabile.
 
 
 ### Subscriptions
-permette di elencare e descrivere le eventuali sottoscrizioni della mano in oggetto;
+Permette di elencare e descrivere le eventuali sottoscrizioni della mano in oggetto. L'appartenenza della sottoscrizione a una determinata _instances_ è stabilita automaticamente attraverso l'incrocio dei dati relativi a _CodLocation_.
 
-### References
- permette di registrare l'eventuale bibliografia relativa alla mano in oggetto.   
+L'elemento è replicabile per ogni singola sottoscrizione. 
 
+⚠️ Per ogni elemento _subscription_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
+#### Location
+Permette di indicare le carte su cui è posta la sottoscrizione, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
+La compilazione del campo è obbligatoria.
 
-Permette di indicare la collocazione di ___ secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
+#### Language
+Permette di indicare la lingua in cui è espressa la sottoscrizione, selezionando da _thesaurus_ tra:
 
-Permette di indicare i dati cronologici relativi a ___ secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
+* _italiano_;
+* _latino_;
+* _greco_;
+* _latino-volgare_;
+* _altro_.
+
+La compilazione del campo è obbligatoria.
+
+#### Text
+Permette di riportare il testo integrale della sottoscrizione. La sottoscrizione può anche comparire in forma di sigla, crittografia, nota di possesso, motto e va in ogni caso trascritta.
+
+La compilazione del campo è 🚧 obbligatoria.
+
+#### Note
+Permette di aggiungere informazioni non raccolte negli altri campi del modello.
 
 La compilazione del campo è facoltativa.
 
-## Save ⚠️ 
+### References
+Permette di registrare l'eventuale bibliografia relativa alla mano in oggetto.   
 
-Per ogni elemento _hand_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+L'elemento è replicabile per ogni voce bibliografica. 
+
+⚠️ Per ogni elemento _reference_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
+La sezione è compilata secondo le norme definite per [[bibliography|bibliography]].
+
+
+
+## Save ⚠️ 
 
 Cliccare sul tasto **_save_** per salvare la parte.
 La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
