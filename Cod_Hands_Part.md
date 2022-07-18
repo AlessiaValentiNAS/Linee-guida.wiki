@@ -27,15 +27,88 @@ Ciascuna di queste sezioni permette la creazione di elementi replicabili (ad es.
      In ogni caso, la creazione di _instances_ rimane a discrezione del compilatore, dipendendo, da un lato, dalla presenza di segni che permettono di distinguere i singoli atti scrittori, dall'altro dal grado di approfondimento con cui si vuole descrivere la mano.
 
 Ad ogni _instance_ corrisponde almeno una _description_. Se nella sezione _instances_ si precisa la localizzazione sul codice dell'intervento scrittori e si presentano alcune informazioni di carattere generale (tipologia grafico, tipo di intervento scrittorio, colore dell'inchiostro, dati cronotopici dell'atto di copia), nella sezione _description_ è possibile fornire una descrizione più approfondita, fino al livello dei singoli segni. 
+
       Una _instance_ andrà collegata necessariamente a una _description_. 
       È possibile comunque riferirsi ad un'unica _description_ per più _instances_, quando queste non presentino evidenti divergenze formali (o quando la _description_ sia abbastanza generica da comprenderle tutte).
      
+### Instances
+Permette di indicare la localizzazione sul manoscritto dei singoli interventi scrittori e di offrirne una descrizione generale. 
 
-     
+L'elemento è replicabile per ogni singolo intervento scrittorio.
+
+#### Script
+Permette di indicare la tipologia grafica dell'intervento scrittorio. Un _thesurus_ permette di selezionare tra:
+
+* _gotica_;
+* _semigotica_;
+* _minuscola cancelleresca_;
+* _mercantesca antica_;
+* _corsiva umanistica_;
+* _antiqua_;
+* _altro_.
+
+La compilazione del campo è obbligatoria.
+
+#### Rank
+Permette di esprimere il grado di attendibilità con cui l'intervento scrittorio è riferibile alla mano in oggetto. Nei casi dubbi il rank sarà maggiore di 0. 🚧 Se incerto viene ripetuto per ogni mano?
+
+La compilazione del campo è facoltativa. Se non è indicato nessun _rank_ questo sarà interpretato come "0", ovvero "massima affidabilità".
+
+#### Location
+Permette di indicare la localizzazione sul codice dell'intervento sul codice, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
+
+La compilazione del campo è obbligatoria.
+
+#### Typologies
+Permette di indicare la tipologia dell'intervento scrittorio sul codice. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _testo_;
+* _postille_;
+* _commento_;
+* _correzioni_;
+* _integrazione_;
+* _rubriche_;
+* _segni paragrafematici_;
+* _titoli correnti_;
+* _segni di attenzione_;
+* _indici_;
+* _altro_.
+
+La compilazione del campo è 🚧 obbligatoria.
+
+#### Colors
+Permette di indicare il colore dell'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _bruno scuro_;
+* _bruno chiaro_;
+* _rosso_;
+* _blu_;
+* _altro_.
+
+La compilazione del campo è 🚧 obbligatoria.
+
+#### Chronotopes
+Permette di indicare i dati cronologici relativi all'intervento scrittorio, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
+Se la datazione è deriva da una sottoscrizione (registrata nella sezione _subscriptions_), nel _tag_ relativo a _place_ e/o a _date_ si indica "sottoscrizione".
+
+La compilazione del campo è 🚧 obbligatoria (anche solo indicando una data al secolo).
+
+#### Images
+Permette di allegare immagini dell'intervento scrittorio, attraverso il modello ?.
+
+
+### Descriptions
+
+ospita la descrizione dettagliata dei singoli interventi scrittori;
+
+### Subscriptions
+permette di elencare e descrivere le eventuali sottoscrizioni della mano in oggetto;
+
+### References
+ permette di registrare l'eventuale bibliografia relativa alla mano in oggetto.   
 
 
 
-L'elemento _hand_ è creato per ogni mano individuabile nel codice; se la mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.
 
 Permette di indicare la collocazione di ___ secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
