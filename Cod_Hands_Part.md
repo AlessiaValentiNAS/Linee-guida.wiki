@@ -67,7 +67,7 @@ La compilazione del campo è obbligatoria.
 Permette di attribuire una chiave alla _instance_ che permette il collegamento con una _description_. Per collegare una _instance_ a una _description_ è necessario compilare il campo _key_ della sezione _description_ con la stessa chiave attribuita alla _instance_.
 
 #### Typologies
-Permette di indicare la tipologia dell'intervento scrittorio sul codice. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare la tipologia dell'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
 
 * _testo_;
 * _postille_;
@@ -84,7 +84,7 @@ Permette di indicare la tipologia dell'intervento scrittorio sul codice. Un _the
 La compilazione del campo è 🚧 obbligatoria.
 
 #### Colors
-Permette di indicare il colore dell'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare il colore dell'inchiostro utilizzato per l'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
 
 * _bruno scuro_;
 * _bruno chiaro_;
