@@ -105,8 +105,62 @@ Permette di allegare immagini dell'intervento scrittorio, attraverso il modello 
 
 
 ### Descriptions
+Ospita la descrizione dettagliata di uno o più interventi scrittori.
 
-ospita la descrizione dettagliata dei singoli interventi scrittori;
+L'elemento è replicabile.
+
+⚠️ Per ogni elemento _description_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
+#### Key
+Permette di indicare la _instance_ a cui la descrizione si riferisce. Cliccando sul campo comparirà la lista delle _descriptionKeys_ inserite nelle _instances_ precedentemente create. Attraverso una selezione multipla, è possibile riferire la descrizione a più _instances_.
+
+La compilazione del campo è 🚧 obbligatoria.
+
+#### Description
+Permette di inserire, in forma di stringa di testo libero, una descrizione discorsiva delle caratteristiche della mano (limitatamente agli interventi scrittori indicati nel campo _key_).
+
+La compilazione del campo è obbligatoria.
+
+🚧 Si descrivono l’aspetto generale della scrittura e lettere ed elementi grafici caratterizzanti; si segnala la presenza di note in margine di mano del copista [già indicato in instances: typologies]; si segnala l’eventuale uso di scritture diverse rispetto a quelle del testo ad uso distintivo. Si segnalano segni di paragrafatura o segni di attenzione (maniculae, schemi, ecc.), appartenenti a tutti gli effetti del progetto di copia, specificando (se ritenuto opportuno) in quali punti del testo si trovano e che funzione hanno.
+
+#### Notes
+Permette di selezionare dal menù a tendina la tipologia di intervento da descrivere, scegliendo tra iniziali, correzioni, interpunzione, abbreviazioni e compilando il relativo campo libero:
+
+* _initials_: si specifica l’eventuale uso di iniziali al tratto con funzione significativa, con eventuali esempi ritenuti particolarmente caratterizzanti
+* _corrections_: si descrive la tipologia del sistema correttivo, con eventuali esempi ritenuti particolarmente caratterizzanti.
+* _punctuation_: si descrive la tipologia del sistema interpuntivo, con eventuali esempi ritenuti particolarmente caratterizzanti.
+* _abbreviations: si descrive la tipologia del sistema abbreviativo, con eventuali esempi ritenuti particolarmente caratterizzanti.
+
+La compilazione del campo è facoltativa.
+
+#### Signs
+Permette di descrivere analiticamente singoli segni grafici. Per ogni segno sono disponibili i seguenti campi:
+* _type_: permette di indicare la tipologia di segno descritto, selezionando da _thesaurus_ tra:
+ * _lettera_;
+ * _interpunzione_;
+ * _abbreviazione_;
+ * _nesso_;
+ * _legamento_;
+ * _altro_;
+* __:;
+* __:;
+* __:;
+
+              },
+              {
+                "id": "ligature",
+                "value": "legamento"
+              },
+              {
+                "id": "other",
+                "value": "altro"
+
+La compilazione del campo è facoltativa.
+
+L'elemento è replicabile.
+
+⚠️ Per ogni elemento _sign_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
 
 ### Subscriptions
 permette di elencare e descrivere le eventuali sottoscrizioni della mano in oggetto;
