@@ -9,6 +9,8 @@ Per aggiungere la parte, selezionare **_hands_** dal menu a tendina, quindi clic
 
 Per ogni mano è creato un elemento _hand_ mediante un [[editor|Editor_Brick]]. L'elemento _hand_ è creato per ogni mano individuabile nel codice; se la mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.
 
+⚠️ Per ogni elemento _hand_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
 Creando un elemento _hand_ si accede a una schermata introduttiva dove è possibile in primo luogo assegnare un'identificativo univoco e un nome alla mano attraverso, rispettivamente, i campi _eid_ e _name_.
 🚧 La scelta dell'identificativo deve tenere conto delle regole generali di composizione degli EID (questo è eid, quindi unico? o unico nella parte?); il name è arbitrario e human friendly. In ogni caso si usano nomi convenzionali "mano 1", "copista a", o nome di copista quando noto (in questo caso l'EID permetterà il collegamento con l'eventuale Item Person collegato).
 
@@ -34,7 +36,9 @@ Ad ogni _instance_ corrisponde almeno una _description_. Se nella sezione _insta
 ### Instances
 Permette di indicare la localizzazione sul manoscritto dei singoli interventi scrittori e di offrirne una descrizione generale. 
 
-L'elemento è replicabile per ogni singolo intervento scrittorio.
+L'elemento è replicabile per ogni singolo intervento scrittorio. 
+
+⚠️ Per ogni elemento _instance_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 #### Script
 Permette di indicare la tipologia grafica dell'intervento scrittorio. Un _thesurus_ permette di selezionare tra:
@@ -58,6 +62,9 @@ La compilazione del campo è facoltativa. Se non è indicato nessun _rank_ quest
 Permette di indicare la localizzazione sul codice dell'intervento sul codice, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
 La compilazione del campo è obbligatoria.
+
+#### Description key
+Permette di attribuire una chiave alla _instance_ che permette il collegamento con una _description_. Per collegare una _instance_ a una _description_ è necessario compilare il campo _key_ della sezione _description_ con la stessa chiave attribuita alla _instance_.
 
 #### Typologies
 Permette di indicare la tipologia dell'intervento scrittorio sul codice. Un _thesurus_ permette di selezionare uno o più valori tra:
