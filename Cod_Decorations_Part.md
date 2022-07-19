@@ -85,10 +85,16 @@ Si suddivide a sua volta in tre sezioni: general, typologies, description. I cam
 Il campo _type_ permette di selezionare tra:
 
 * _pagina incipitaria_;
+* _illustrazione_;
+* _ornamentazione_;
+* _iniziali-semplici_;
+* _iniziali-filigranate_;
+* _iniziali-ornate_;
 * __;
 * __;
 * __;
 * __;
+
  scegliendo tra: pagina incipitaria, pagina decorata, illustrazione, ornamentazione, iniziali-semplici, iniziali-filigranate, iniziali-ornate, iniziali-con figura, paragrafematici, spazi bianchi, immagini estemporanee.
 
 🚧 Ogni _element_ è provvisto dei campo _key_ e un campo _parentKey_. L'attribuzione di una _key_ permette di richiamare l'elemento prescelto. Sopra abbiamo visto che può essere richiamata nella sezione _artist_ per indicare che la responsabilità di un determinato realizzatore nell'esecuzione di un particolare elemento decorativo. Inoltre, attraverso il campo _parentKey_, è possibile indicare se un elemento già descritto costituisca il contenitori di un elemento di ordine minore.
