@@ -81,7 +81,15 @@ L'elemento è replicabile.
 ### Elements
 Questa sezione permette di descrivere singole tipologie di elementi decorativi.
 
-Si suddivide a sua volta in tre sezioni: general, typologies, description, i cui campi variano in base alla tipologia di elemento decorativo selezionata dal menù a tendina nel campo _type_ della sottosezione _general_, scegliendo tra: pagina incipitaria, pagina decorata, illustrazione, ornamentazione, iniziali-semplici, iniziali-filigranate, iniziali-ornate, iniziali-con figura, paragrafematici, spazi bianchi, immagini estemporanee.
+Si suddivide a sua volta in tre sezioni: general, typologies, description. I campi presenti in queste sezioni variano in base alla tipologia di elemento decorativo selezionata dal menù a tendina nel campo _type_ della sottosezione _general_. 
+Il campo _type_ permette di selezionare tra:
+
+* _pagina incipitaria_;
+* __;
+* __;
+* __;
+* __;
+ scegliendo tra: pagina incipitaria, pagina decorata, illustrazione, ornamentazione, iniziali-semplici, iniziali-filigranate, iniziali-ornate, iniziali-con figura, paragrafematici, spazi bianchi, immagini estemporanee.
 
 🚧 Ogni _element_ è provvisto dei campo _key_ e un campo _parentKey_. L'attribuzione di una _key_ permette di richiamare l'elemento prescelto. Sopra abbiamo visto che può essere richiamata nella sezione _artist_ per indicare che la responsabilità di un determinato realizzatore nell'esecuzione di un particolare elemento decorativo. Inoltre, attraverso il campo _parentKey_, è possibile indicare se un elemento già descritto costituisca il contenitori di un elemento di ordine minore.
      Ad es., una pagina incipitaria contenente un ornamentazione è normalmente descritta attraverso due elementi distinti: uno dedicato alla pagina incipitaria nel suo complesso, uno dedicato all'ornamentazione. Per indicare che l'ornamentazione fa parte del complesso decorativo della pagina incipitraria, nel campo _parentKey_ della decorazione è indicata la _key_ della pagina incipitaria.
@@ -90,24 +98,373 @@ L'elemento è replicabile.
 
 ⚠️ Per ogni elemento _element_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
-# SONO QUI
+
 #### Pagina incipitaria
 
 ##### General
 ###### Type
 ###### Location
+
 ###### Features
+Permette di indicare alcune caratteristiche dell'elemento decorativo [SPECIFICA]. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _spazi bianchi_;
+* _bozza_;
+* _illustrazione_;
+* _ornamentazione_;
+* _iniziali_;
+* __;
+* __;
+* __;
+* __;
+* __;
+* __;
+* __;
+      {
+            "id": "cod-decoration-element-flags@en",
+            "entries": [
+              {
+                "id": "pag-inc.blank",
+                "value": "spazi bianchi"
+              },
+              {
+                "id": "pag-inc.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "pag-inc.ill",
+                "value": "illustrazione"
+              },
+              {
+                "id": "pag-inc.orn",
+                "value": "ornamentazione"
+              },
+              {
+                "id": "pag-inc.ini",
+                "value": "iniziali"
+              },
+              {
+                "id": "ill.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ill.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "orn.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "orn.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-pla.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-pla.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-pla.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "ini-wat.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-wat.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-wat.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "ini-orn.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-orn.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-orn.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "ini-fig.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-fig.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-fig.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "par.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "par.sketch",
+                "value": "bozza"
+              }
+            ]
+
+La compilazione del campo è facoltativa.
+NB: SPAZI BIANCHI
+
 ##### Key e parentKey
 
 #### Typologies
+
+##### Typologies
+Permette di indicare la tipologia dell'elemento decorativo MODIFICA. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+"id": "cod-decoration-element-typologies@en",
+              "entries": [
+                {
+                  "id": "ill.miniature",
+                  "value": "miniatura"
+                },
+                {
+                  "id": "ill.drawing",
+                  "value": "disegno"
+                },
+                {
+                  "id": "ill.tabular",
+                  "value": "tabellare"
+                },
+                {
+                  "id": "ill.papyrus",
+                  "value": "papyrus style"
+                },
+                {
+                  "id": "orn.frieze-fig",
+                  "value": "fregio con figura"
+                },
+                {
+                  "id": "orn.frieze-orn",
+                  "value": "fregio ornato"
+                },
+                {
+                  "id": "orn.coat",
+                  "value": "stemma"
+                },
+                {
+                  "id": "orn.tab",
+                  "value": "tabula ansata"
+                },
+                {
+                  "id": "orn.other",
+                  "value": "altro"
+                },
+                {
+                  "id": "ini-orn.zoomrp",
+                  "value": "zoomorfa"
+                },
+                {
+                  "id": "ini-orn.phytomrp",
+                  "value": "fitomorfa"
+                },
+                {
+                  "id": "ini-orn.anthropomrp",
+                  "value": "antropomorfa"
+                },
+                {
+                  "id": "ini-orn.prism",
+                  "value": "prismatica"
+                },
+                {
+                  "id": "ini-orn.tendrils",
+                  "value": "bianchi girari"
+                },
+                {
+                  "id": "ini-orn.kaleidoscopic",
+                  "value": "caleidoscopica"
+                },
+                {
+                  "id": "ini-orn.geometric",
+                  "value": "geometrica"
+                },
+                {
+                  "id": "ini-orn.other",
+                  "value": "altro"
+                },
+                {
+                  "id": "par.run-heads",
+                  "value": "titoli correnti"
+                },
+                {
+                  "id": "par.rubrication",
+                  "value": "rubricatura"
+                },
+                {
+                  "id": "par.paragraph",
+                  "value": "segni di paragrafo"
+                },
+                {
+                  "id": "par.cartulation",
+                  "value": "cartulazione"
+                },
+                {
+                  "id": "par.other",
+                  "value": "altro"
+                }
+              ]
+
+La compilazione del campo è facoltativa.
 ###### Line height
 ###### Text relation
 ###### Subject
+
 ###### Techniques
+Permette di indicare la tecnica con la quale è realizzato l'elemento decorativo. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _acquerello_;
+* _tempera_;
+* _inchiostro_;
+* _altro_.
+
+La compilazione del campo è facoltativa.
+
 ###### Tools
+Permette di indicare lo strumento con il quale è realizzato l'elemento decorativo. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _penna_;
+* _pennello_;
+* _altro_.
+
+La compilazione del campo è facoltativa.
+
+
 ###### Colors
+Permette di indicare il colore. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _blu_;
+* _rosso_;
+* _verde_;
+* _giallo_;
+* _bianco_;
+* _viola_;
+* _turchese_;
+* _altro_.
+
+La compilazione del campo è facoltativa.
+
 ###### Gildings
+Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _foglia_;
+* _polvere_.
+
+La compilazione del campo è facoltativa.
+
+
 ###### Positions
+Permette di indicare la posizione dell'elemento decorativo [SPECIFICA]. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+ {
+              "id": "cod-decoration-element-positions@en",
+              "entries": [
+                {
+                  "id": "ill.full-page",
+                  "value": "a piena pagina"
+                },
+                {
+                  "id": "ill.interpol",
+                  "value": "intercalata"
+                },
+                {
+                  "id": "ill.intercol",
+                  "value": "intercolumnio"
+                },
+                {
+                  "id": "ill.margin-e",
+                  "value": "margine est."
+                },
+                {
+                  "id": "ill.margin-i",
+                  "value": "margine int."
+                },
+                {
+                  "id": "ill.margin-t",
+                  "value": "margine sup."
+                },
+                {
+                  "id": "ill.foot",
+                  "value": "margine inf."
+                },
+                {
+                  "id": "ill.other",
+                  "value": "altro"
+                },
+                {
+                  "id": "ini-pla.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-pla.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "ini-pla.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-wat.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-wat.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-wat.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "ini-orn.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-orn.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-orn.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "ini-fig.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-fig.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-fig.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "orn.-",
+                  "value": ""
+                },
+                {
+                  "id": "par.-",
+                  "value": ""
+                }
+              ]
+            },
+
+La compilazione del campo è facoltativa.
 
 ##### Description
 ###### Description
@@ -115,10 +472,416 @@ L'elemento è replicabile.
 ###### Note
 
 
-
+***********************************************************************
 
 
 #### Illustrazione
+#### Pagina incipitaria
+
+##### General
+###### Type
+###### Location
+
+###### Features
+Permette di indicare alcune caratteristiche dell'elemento decorativo [SPECIFICA]. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _spazi bianchi_;
+* _bozza_;
+* _illustrazione_;
+* _ornamentazione_;
+* _iniziali_;
+* __;
+* __;
+* __;
+* __;
+* __;
+* __;
+* __;
+      {
+            "id": "cod-decoration-element-flags@en",
+            "entries": [
+              {
+                "id": "pag-inc.blank",
+                "value": "spazi bianchi"
+              },
+              {
+                "id": "pag-inc.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "pag-inc.ill",
+                "value": "illustrazione"
+              },
+              {
+                "id": "pag-inc.orn",
+                "value": "ornamentazione"
+              },
+              {
+                "id": "pag-inc.ini",
+                "value": "iniziali"
+              },
+              {
+                "id": "ill.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ill.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "orn.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "orn.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-pla.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-pla.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-pla.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "ini-wat.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-wat.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-wat.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "ini-orn.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-orn.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-orn.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "ini-fig.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "ini-fig.sketch",
+                "value": "bozza"
+              },
+              {
+                "id": "ini-fig.guide",
+                "value": "lettere guida"
+              },
+              {
+                "id": "par.blank",
+                "value": "spazio bianco"
+              },
+              {
+                "id": "par.sketch",
+                "value": "bozza"
+              }
+            ]
+
+La compilazione del campo è facoltativa.
+NB: SPAZI BIANCHI
+
+##### Key e parentKey
+
+#### Typologies
+
+##### Typologies
+Permette di indicare la tipologia dell'elemento decorativo MODIFICA. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+"id": "cod-decoration-element-typologies@en",
+              "entries": [
+                {
+                  "id": "ill.miniature",
+                  "value": "miniatura"
+                },
+                {
+                  "id": "ill.drawing",
+                  "value": "disegno"
+                },
+                {
+                  "id": "ill.tabular",
+                  "value": "tabellare"
+                },
+                {
+                  "id": "ill.papyrus",
+                  "value": "papyrus style"
+                },
+                {
+                  "id": "orn.frieze-fig",
+                  "value": "fregio con figura"
+                },
+                {
+                  "id": "orn.frieze-orn",
+                  "value": "fregio ornato"
+                },
+                {
+                  "id": "orn.coat",
+                  "value": "stemma"
+                },
+                {
+                  "id": "orn.tab",
+                  "value": "tabula ansata"
+                },
+                {
+                  "id": "orn.other",
+                  "value": "altro"
+                },
+                {
+                  "id": "ini-orn.zoomrp",
+                  "value": "zoomorfa"
+                },
+                {
+                  "id": "ini-orn.phytomrp",
+                  "value": "fitomorfa"
+                },
+                {
+                  "id": "ini-orn.anthropomrp",
+                  "value": "antropomorfa"
+                },
+                {
+                  "id": "ini-orn.prism",
+                  "value": "prismatica"
+                },
+                {
+                  "id": "ini-orn.tendrils",
+                  "value": "bianchi girari"
+                },
+                {
+                  "id": "ini-orn.kaleidoscopic",
+                  "value": "caleidoscopica"
+                },
+                {
+                  "id": "ini-orn.geometric",
+                  "value": "geometrica"
+                },
+                {
+                  "id": "ini-orn.other",
+                  "value": "altro"
+                },
+                {
+                  "id": "par.run-heads",
+                  "value": "titoli correnti"
+                },
+                {
+                  "id": "par.rubrication",
+                  "value": "rubricatura"
+                },
+                {
+                  "id": "par.paragraph",
+                  "value": "segni di paragrafo"
+                },
+                {
+                  "id": "par.cartulation",
+                  "value": "cartulazione"
+                },
+                {
+                  "id": "par.other",
+                  "value": "altro"
+                }
+              ]
+
+La compilazione del campo è facoltativa.
+###### Line height
+###### Text relation
+###### Subject
+
+###### Techniques
+Permette di indicare la tecnica con la quale è realizzato l'elemento decorativo. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _acquerello_;
+* _tempera_;
+* _inchiostro_;
+* _altro_.
+
+La compilazione del campo è facoltativa.
+
+###### Tools
+Permette di indicare lo strumento con il quale è realizzato l'elemento decorativo. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _penna_;
+* _pennello_;
+* _altro_.
+
+La compilazione del campo è facoltativa.
+
+
+###### Colors
+Permette di indicare il colore. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _blu_;
+* _rosso_;
+* _verde_;
+* _giallo_;
+* _bianco_;
+* _viola_;
+* _turchese_;
+* _altro_.
+
+La compilazione del campo è facoltativa.
+
+###### Gildings
+Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+* _foglia_;
+* _polvere_.
+
+La compilazione del campo è facoltativa.
+
+
+###### Positions
+Permette di indicare la posizione dell'elemento decorativo [SPECIFICA]. Un _thesurus_ permette di selezionare uno o più valori tra:
+
+ {
+              "id": "cod-decoration-element-positions@en",
+              "entries": [
+                {
+                  "id": "ill.full-page",
+                  "value": "a piena pagina"
+                },
+                {
+                  "id": "ill.interpol",
+                  "value": "intercalata"
+                },
+                {
+                  "id": "ill.intercol",
+                  "value": "intercolumnio"
+                },
+                {
+                  "id": "ill.margin-e",
+                  "value": "margine est."
+                },
+                {
+                  "id": "ill.margin-i",
+                  "value": "margine int."
+                },
+                {
+                  "id": "ill.margin-t",
+                  "value": "margine sup."
+                },
+                {
+                  "id": "ill.foot",
+                  "value": "margine inf."
+                },
+                {
+                  "id": "ill.other",
+                  "value": "altro"
+                },
+                {
+                  "id": "ini-pla.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-pla.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "ini-pla.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-wat.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-wat.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-wat.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "ini-orn.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-orn.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-orn.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "ini-fig.aligned",
+                  "value": "allineata"
+                },
+                {
+                  "id": "ini-fig.hanging",
+                  "value": "sporgente"
+                },
+                {
+                  "id": "ini-fig.inside",
+                  "value": "annegata"
+                },
+                {
+                  "id": "orn.-",
+                  "value": ""
+                },
+                {
+                  "id": "par.-",
+                  "value": ""
+                }
+              ]
+            },
+
+La compilazione del campo è facoltativa.
+
+##### Description
+###### Description
+###### Image
+###### Note
+
+
+***********************************************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+****************************************++
 
 #### Ornamentazione
 
