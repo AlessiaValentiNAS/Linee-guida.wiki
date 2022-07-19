@@ -315,6 +315,8 @@ Permette di indicare la posizione dell'illustrazione sulla pagina. Un _thesaurus
 
 La compilazione del campo è facoltativa.
 
+##### Description
+
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
 
@@ -420,6 +422,8 @@ Permette di indicare la posizione dell'ornamentazione attraverso un campo a test
  
 La compilazione del campo è facoltativa.
 
+##### Description
+
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
 
@@ -523,6 +527,8 @@ Permette di indicare la posizione delle iniziali rispetto al testo. Un _thesauru
 
 La compilazione del campo è facoltativa.
 
+##### Description
+
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
 
@@ -625,6 +631,8 @@ Permette di indicare la posizione delle iniziali rispetto al testo. Un _thesauru
 * _sporgente_.
 
 La compilazione del campo è facoltativa.
+
+##### Description
 
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
@@ -749,6 +757,8 @@ Permette di indicare la posizione delle iniziali rispetto al testo. Un _thesauru
 
 La compilazione del campo è facoltativa.
 
+##### Description
+
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
 
@@ -863,6 +873,8 @@ Permette di indicare la posizione delle iniziali rispetto al testo. Un _thesauru
 
 La compilazione del campo è facoltativa.
 
+##### Description
+
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
 
@@ -969,6 +981,8 @@ Permette di indicare la posizione dei paragrafematici attraverso un campo a test
 
 La compilazione del campo è facoltativa.
 
+##### Description
+
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
 
@@ -1011,6 +1025,7 @@ La compilazione del campo è facoltativa.
 ###### Positions
 🚧  Non in hidden, ma neanche campo libero da thesaurus
 
+##### Description
 
 ###### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
