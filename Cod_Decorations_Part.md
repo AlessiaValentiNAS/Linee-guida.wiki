@@ -132,10 +132,10 @@ Permette di indicare alcune caratteristiche della pagina incipitaria. Un _thesau
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
-#### Typologies
+##### Typologies
 
 ###### Text relation
 Permette di descrivere in forma di testo libero l’eventuale relazione tra testo e immagini presenti sulla pagina incipitaria.
@@ -231,14 +231,14 @@ Permette di indicare alcune caratteristiche dell'elemento decorativo [SPECIFICA]
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
 
-#### Typologies
-
 ##### Typologies
+
+###### Typologies
 Permette di indicare la tipologia di illustrazione. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _miniatura_;
@@ -356,14 +356,14 @@ Permette di indicare alcune caratteristiche dell'ornamentazione. Un _thesaurus_ 
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
 
-#### Typologies
-
 ##### Typologies
+
+###### Typologies
 Permette di indicare la tipologia dell'ornamentazione. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _fregio con figura_;
@@ -462,12 +462,12 @@ Permette di indicare alcune caratteristiche delle iniziali. Un _thesaurus_ perme
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
 
-#### Typologies
+##### Typologies
 
 ###### Line height
 Permette di indicare l’altezza delle iniziali in numero di righe.
@@ -565,12 +565,12 @@ Permette di indicare alcune caratteristiche delle iniziali. Un _thesaurus_ perme
      
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
 
-#### Typologies
+##### Typologies
 
 ###### Line height
 Permette di indicare l’altezza delle iniziali in numero di righe.
@@ -668,14 +668,14 @@ Permette di indicare alcune caratteristiche delle iniziali. Un _thesaurus_ perme
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
 
-#### Typologies
-
 ##### Typologies
+
+###### Typologies
 Permette di indicare la tipologia dell'ornamentazione. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _zoomorfa_;
@@ -792,12 +792,12 @@ Permette di indicare alcune caratteristiche delle iniziali. Un _thesaurus_ perme
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
 
-#### Typologies
+##### Typologies
 
 ###### Line height
 Permette di indicare l’altezza delle iniziali in numero di righe.
@@ -904,14 +904,14 @@ Permette di indicare alcune caratteristiche dei paragrafematici . Un _thesaurus_
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
 
-#### Typologies
-
 ##### Typologies
+
+###### Typologies
 Permette di indicare la tipologia dei paragrafematici. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _titoli correnti_;
@@ -1002,12 +1002,10 @@ Permette di indicare la collocazione degli spazi bianchi secondo il modello [[Co
 
 La compilazione del campo è obbligatoria.
 
-##### Key e parentKey
+###### Key e parentKey
 Vedi sopra.
 
 La compilazione del campo è facoltativa.
-
-#### Typologies
 
 
 ###### Positions
