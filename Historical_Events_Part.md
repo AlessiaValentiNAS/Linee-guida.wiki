@@ -1,0 +1,1 @@
+In pancia ai testi tutti gli eventi di invio, ricezione, consegna degli item text :trollface: 
