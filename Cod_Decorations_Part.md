@@ -291,9 +291,6 @@ Permette di indicare la posizione dell'illustrazione sulla pagina. Un _thesurus_
 * _margine inf._;
 * _altro_.
 
-   
-
-
 La compilazione del campo è facoltativa.
 
 ###### Description
@@ -306,75 +303,25 @@ Permette di allegare una o più immagini dell'elemento decorativo, secondo il mo
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
 
 
-***********************************************************************
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-****************************************++
-
 #### Ornamentazione
-
-#### Illustrazione
 
 ##### General
 
 ###### Type
-Nel _thesaurus_ è selezionata la voce _illustrazione_.
+Nel _thesaurus_ è selezionata la voce _ornamentazione_.
 
 ###### Count
-Permette di indicare il numero di elementi decorativi dello stesso tipo che sono descritti nell' _element_. Per l'illustrazione il campo è normalmente lasciato vuoto, dal momento che ciascuna è, di norma, descritta singolarmente.
+Permette di indicare il numero di elementi decorativi dello stesso tipo che sono descritti nell' _element_. 
 
 ###### Location
-Permette di indicare la collocazione dell'illustrazione secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
+Permette di indicare la collocazione dell'ornamentazione secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
 
 ###### Features
-Permette di indicare alcune caratteristiche dell'elemento decorativo [SPECIFICA]. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare alcune caratteristiche dell'ornamentazione. Un _thesurus_ permette di selezionare uno o più valori tra:
 
 * _spazi bianchi_: la pagina incipitaria contiene sezioni lasciate bianco;
 * _bozza_: la pagina incipitaria o una sua parte è a un livello di elaborazione incompleto;
-* __;
-* __;
-* __;
-* __;
-* __;
-* __;
-* __;
 
-              {
-                "id": "orn.blank",
-                "value": "spazio bianco"
-              },
-              {
-                "id": "orn.sketch",
-                "value": "bozza"
               },
               {
                 "id": "ini-pla.blank",
@@ -435,19 +382,18 @@ Permette di indicare alcune caratteristiche dell'elemento decorativo [SPECIFICA]
             ]
 
 La compilazione del campo è facoltativa.
-NB: SPAZI BIANCHI
 
 ##### Key e parentKey
+Vedi sopra.
 
 #### Typologies
 
 ##### Typologies
-Permette di indicare la tipologia dell'elemento decorativo MODIFICA. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare la tipologia dell'ornamentazione. Un _thesurus_ permette di selezionare uno o più valori tra:
 
-* _miniatura_;
-* _disegno_;
-* _tabellare_;
-* _papyrus style_;
+* _fregio con figura_;
+* _fregio ornato_;
+* _stemma_;
 * __;
 * __;
 * __;
@@ -660,6 +606,8 @@ Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non �
 
 
 ***********************************************************************
+
+
 
 #### Iniziali semplici
 
