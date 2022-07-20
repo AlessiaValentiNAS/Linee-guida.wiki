@@ -15,7 +15,7 @@ Selezionare dal _thesaurus_ la lingua del nome da inserire.
 
 ### Tag
 Il **tag** è **obbligatorio**. Inserire:  
-- _principale_: per la forma principale del nome, che deve coincidere con il nome indicato nel **repository Itinera** dei nomi di persona.
+- _principale_: per la forma principale del nome, che deve coincidere con il nome indicato nel **repository Itinera dei nomi di persona**.
 - _alternativo_: per le forme alternative del nome.
 
 ### Type
