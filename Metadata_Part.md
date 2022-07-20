@@ -6,7 +6,7 @@ Per aggiungere un metadato cliccare su _add metadatum_.
 
 ## Item Text
 
-Per gli **Item Text** l'unico metadato da inserire riguarda la _**tipologia di testo**__.   
+Per gli **Item Text** l'unico metadato da inserire riguarda la _**tipologia di testo**_.   
  
 Selezionare _**tipologia di testo**_ dal _thesaurus_ in _type_.
 Compilare ??? con   
