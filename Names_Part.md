@@ -28,8 +28,9 @@ Giovanni Boccaccio
 Sennuccio Del Bene </sub>
 
 ***
-Quando è opportuno o necessario, è possibile **richiamare fonti o voci bibliografiche specifiche** per un singolo nome inserito.  
-Cliccare sul tasto _assertion references_ e seguire le istruzioni su come [compilare un'assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick) :trollface: 
+Quando è opportuno o necessario, è possibile **richiamare fonti o voci bibliografiche specifiche** per un singolo nome inserito.     
+ 
+Cliccare sul tasto **assertion references** e seguire le istruzioni su come [compilare un'assertion]      (https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick) :trollface: 
 
 
 ***
