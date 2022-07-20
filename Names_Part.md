@@ -30,7 +30,7 @@ Sennuccio Del Bene </sub>
 ***
 Quando è opportuno o necessario, è possibile **richiamare fonti o voci bibliografiche specifiche** per un singolo nome inserito.     
  
-Cliccare sul tasto **assertion references** e [compilare l'assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick) 
+Cliccare sul tasto **assertion references** e [compilare l'assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick). 
 ***
 
 Vedi anche [Modificare o eliminare singoli elementi o parti](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Modificare-o-eliminare-parti-e-singoli-elementi). 
