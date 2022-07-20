@@ -1,42 +1,69 @@
 # Person Work Part
 
-_Person Work Part_ permette di inserire la lista delle opere di cui la persona schedata è autore, comprese quelle attribuite.  
-Per aggiungere la parte, selezionare **_works_** dal menu a tendina, quindi cliccare su **_add part_**.
+La **Person Work Part** permette di inserire le opere di un autore, siano esse letterie o non letterarie, autentiche, dubbie o attribuite.   
 
-# Work
+La descrizione del modello è disponibile su [Github](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/www.???).
 
-Per aggiungere un'opera, cliccare su _add work_.  
 
-## Title
-Compilare il campo _title_, **obbligatorio**, con il titolo completo dell'opera nella forma d'autore. 
-Quando non sia possibile inserire un titolo d'autore, inserire un titolo uniforme o quello con cui l'opera è indicata prevalentemente o più autorevolmente dalle fonti e/o nella bibliografia.  
+***
 
-Nel caso di testi poetici, inserire il primo verso.  
-<sub> Es. _Messer Francesco con Amor sovente_. </sub> 
+Per aggiungere la **Person Work Part**, selezionare **works** dal menu a tendina, quindi cliccare su **add part**.  
+
+Per aggiungere un'opera o un testo, cliccare su **add work**. 
+
+
+*** 
+
+##  Work
+
+###  Title
+Il campo **title** è **obbligatorio**.  
+
+Inserire il titolo completo dell'opera **nella forma d'autore**.  
+
+Quando non sia possibile inserire un titolo d'autore, inserire un **titolo uniforme** o quello con cui l'opera è indicata più frequentemente o più autorevolmente dalle fonti e/o nella bibliografia. 
+
+Nel caso di **raccolte d'autore**, si inserisce soltanto la raccolta, **mai** i testi singolarmente.  
+<sub> Ad esempio, nell'item Francesco Petrarca, non si inserisce mai _Rvf 1_, ma soltanto _Rerum vulgarium fragmenta_. Allo stesso modo, si inserisce _Res Seniles_ e mai _Sen. V 1_. </sub>     
+
+
+
+  
+Nel caso di **testi poetici** sciolti e senza titolo, inserire il **primo verso**.  
+<sub> Es. [Giacomo Colonna] _Se le parti del corpo mio distrutte_. </sub>     
+
+
+
+Nel caso di **lettere** non raccolte, inserire l'intestazione o, in sua assenza, le prime parole del testo.   
+<sub> Es. [Barbato da Sulmona] _Frater carissime_. </sub>      
+
  
-Nel caso di lettere, inserire l'intestazione o, in sua assenza, le prime parole del testo.  
-<sub> Es. _Frater carissime_. </sub>
+
+NICOLA DOMANDA PER NOI: COME CI COMPORTIAMO RISPETTO A LETTERE E RIME DISPERSE? LE INSERIAMO UNA PER UNA OPPURE COME CORPUS NON D'AUTORE? E PER I CASI COME BOCCACCIO, AUTORE DI LETTERE E RIME NON RACCOLTE MA PUBBLICATE IN EDIZIONI DI CUI E' INVALSA LA NUMERAZIONE? 
 
 
-## EID
-L'_EID_ è l'identificativo dell'opera quando questa si trovi descritta all'interno della banca dati Itinera.
-**Consultare il repository interno** a disposizione dei compilatori per verificare se l'opera sia descritta nel database come item autonomo. In caso positivo, compilare il campo con la stringa indicata nel repository.
 
-# Assertion  
 
-Nel caso in cui l'opera sia **dubbia o attribuita**, spuntare il **flag _assertion_**.
-L'_assertion_ si riferisce ad una singola attribuzione, quella sotto cui compare. Permette di inserire un rank di affidabilità, eventuali fonti e note.
+### Eid
+L'_Eid_ è l'identificativo dell'opera quando questa si trovi descritta all'interno della banca dati Itinera: permette di collegare il testo inserito nella **Person Work Part** con l'item autonomo eventualmente già esistente che descrive quel testo.
 
-## Rank 
+Se il testo o l'opera figura nel **repository dei corpora**, riportare l'ID indicato nel **repository dei corpora**.
 
-Il rank è pari a **0** quando l'attribuzione è certa.  
-Inserire **1** quando l'attribuzione è incerta ma possibile o verosimile.  
-Inserire **2** quando l'attribuzione è incerta ma inverosimile o poco probabile.
+NICOLA DOMANDA PER NOI: SE INVECE IL TESTO O L'OPERA NON E' DESCRITTO IN ITINERA NON COMPILIAMO L'EID? O NE METTIAMO COMUNQUE UNO D'UFFICIO? IN QUESTO SECONDO CASO FORSE POTREMMO PENSARE AD UN REPOSITORY DI TITOLI, PER TENERE TRACCIA DI TUTTI 'GLI OGGETTI' INSERITI, COSI' DA POTERLI COLLEGARE ANCHE IN FUTURO QUALORA I CORPORA DESCRITTI DOVESSERO ALLARGARSI.
+
+
+##  Assertion  
+
+Se il testo o l'opera da inserire è **dubbia** o **attribuita**, spuntare e compilare l'[**assertion**].(https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick)
+
+L'**assertion** si riferisce **sempre** ad una singola attribuzione: descrive cioè l'attribuzione di un singolo testo dubbio o presunto  ad un autore.  
+Nel caso di **più** testi dubbi o attribuiti, l'**assertion** va quindi ripetuta: si inseriscono tante **assertion** quanti sono i testi dubbi o attribuiti.
+
 
 ##  Note  
 
-Il campo _note_ permette di inserire una breve stringa di testo esplicativo, utili nei casi più complessi e quando il rimando alle voci bibliografiche e alle fonti non siano sufficienti.  
-Compilare il campo **solo se strettamente necessario**.  
+Il campo **note** deve essere compilato **solo se strettamente necessario**, quando il rimando alle voci bibliografiche e alle fonti non sia sufficiente o nei casi che, risultando complessi, richiedono un supplemento di spiegazione.
+
 
 ## Assertion references  
 
