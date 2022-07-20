@@ -6,6 +6,11 @@ La descrizione del modello è disponibile su [[Github|www. ???]].
 
 È possibile inserire più identificativi per ogni item. 
 
+Cliccando sulle frecce, è possibile modificare l'ordine di apparizione degli identificativi inseriti.
+
+<img width="376" alt="Schermata 2022-07-20 alle 11 57 14" src="https://user-images.githubusercontent.com/102725489/179954747-cc39aa76-d7ac-4569-8106-a455c9a568b2.png">
+
+
 ### external ID
 Inserire l'ID assegnato alla persona, al testo o al manoscritto nella risorsa esterna.
 ### scope
