@@ -1,3 +1,5 @@
+# Historical Events Part [event]
+
 L'**Historical Events Part** permette di inserire e descrivere singolarmente:   
 * gli eventi biografici relativi alle persone;
 * gli eventi relativi alla storia dei manoscritti;
@@ -42,11 +44,11 @@ Vedi [Assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion
 
 ### Description 
 
-## RelatedEntities
+### RelatedEntities
 
-### Relation 
+#### Relation 
 
-### Id
+#### Id
 
 ### Note    
 Vedi [Note](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Note_Brick).
