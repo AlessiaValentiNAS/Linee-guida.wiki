@@ -1,0 +1,1 @@
+[Campo **note**](Il campo note deve essere compilato solo se strettamente necessario, quando il rimando alle voci bibliografiche e alle fonti non sia sufficiente o nei casi che, risultando complessi, richiedano un supplemento di spiegazione.)
