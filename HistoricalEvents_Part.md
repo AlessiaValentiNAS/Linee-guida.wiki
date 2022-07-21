@@ -18,9 +18,6 @@ Per aggiungere un evento, una volta creata la parte, cliccare su **add event**.
 
 ***
 
-
-
-
 💀 👹 :trollface: 🐲 🐍 
 
 Spiegare per ogni item. Il thesaurus sarà unico o distinto?
@@ -34,7 +31,11 @@ Spiegare impatto su grafo e quando usare grafo.
 
 ### Eid
 
+È l'identificativo dell'evento da inserire. 
+
 ### Type 
+
+
 
 ### Chronotope 
 Vedi [Chronotope](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Asserted_Chronotopes_Brick).
