@@ -195,10 +195,11 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
-La compilazione del campo è facoltativa.
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.
@@ -322,10 +323,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.
@@ -429,10 +430,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.
@@ -534,10 +535,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
@@ -639,10 +640,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
@@ -764,10 +765,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
@@ -880,10 +881,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
@@ -988,10 +989,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
@@ -1032,10 +1033,10 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 
 La compilazione del campo è facoltativa.
 
+***
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
-
-La compilazione del campo è facoltativa.
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+***
 
 ###### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
