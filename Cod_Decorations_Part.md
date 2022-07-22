@@ -196,7 +196,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -323,7 +323,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -430,7 +430,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -535,7 +535,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -640,7 +640,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -765,7 +765,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -881,7 +881,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -989,7 +989,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
@@ -1033,7 +1033,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ###### Image
-Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello ???.
+Permette di allegare una o più immagini dell'elemento decorativo, secondo il modello [[Image|Cod_Image_Brick]].
 
 La compilazione del campo è facoltativa.
 
