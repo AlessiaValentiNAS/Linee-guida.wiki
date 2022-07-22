@@ -58,6 +58,8 @@ Se il testo o l'opera figura nel **repository dei corpora**, riportare l'ID indi
 NICOLA DOMANDA PER NOI: SE INVECE IL TESTO O L'OPERA NON E' DESCRITTO IN ITINERA NON COMPILIAMO L'EID? O NE METTIAMO COMUNQUE UNO D'UFFICIO? IN QUESTO SECONDO CASO FORSE POTREMMO PENSARE AD UN REPOSITORY DI TITOLI, PER TENERE TRACCIA DI TUTTI 'GLI OGGETTI' INSERITI, COSI' DA POTERLI COLLEGARE ANCHE IN FUTURO QUALORA I CORPORA DESCRITTI DOVESSERO ALLARGARSI.
 
 
+***
+
 ###  Assertion  
 
 Se il testo o l'opera da inserire è **dubbia** o **attribuita**, spuntare e compilare l'[assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick).
