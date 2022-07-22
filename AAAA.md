@@ -39,7 +39,7 @@ Eventuali spiegazioni o precisazioni rispetto a come compilare (p. es più eleme
 
 ***
 
-Regole generali.
+## Regole generali.
 La prima volta che si cita una parte o un campo, il titolo della parte o del campo va in grassetto.
 Per il resto, per ora, in attesa di revisione cosmetica globale, usare il grassetto soltanto per segnalare le cose importanti.
 
