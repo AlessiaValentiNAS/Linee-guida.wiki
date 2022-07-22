@@ -38,10 +38,10 @@ Spiegare impatto su grafo e quando usare grafo.
 Il **type** permette di indicare la tipologia di evento inserito. In caso di dubbi sulla voce da selezionare, consultare il [thesaurus.](sssss)
 
 ### Chronotope 
-Vedi [Chronotope](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Asserted_Chronotopes_Brick).
+Per la compilazione vedi [Chronotope](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Asserted_Chronotopes_Brick).
 
 ### Assertion 
-Vedi [Assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick).
+Per la compilazione vedi [Assertion](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Assertion_Brick).
 
 ### Description
 **Description** è un campo a testo libero.  
@@ -54,4 +54,4 @@ Inserire una descrizione breve e concisa dell'evento.
 #### Id
 
 ### Note    
-Vedi [Note](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Note_Brick).
+Per la compilazione vedi [Note](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/Note_Brick).
