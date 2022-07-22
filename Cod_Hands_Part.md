@@ -100,8 +100,11 @@ Se la datazione è deriva da una sottoscrizione (registrata nella sezione _subsc
 
 La compilazione del campo è 🚧 obbligatoria (anche solo indicando una data al secolo).
 
-#### Images
-Permette di allegare immagini dell'intervento scrittorio, attraverso il modello [[Image|Cod_Image_Brick]].
+***
+
+### Images
+Per inserire immagini di una o più carte del codice che trasmettono l'intervento scrittorio, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+
 
 
 ### Descriptions
