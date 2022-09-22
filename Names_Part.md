@@ -19,7 +19,7 @@ Il **tag** è **obbligatorio**. Inserire:
 - _alternativo_: per le forme alternative del nome.
 
 ### Type
-Selezionare dal menu a tendina _solo ed esclusivamente_ **name**.
+Selezionare dal menu a tendina _solo ed esclusivamente_ **nome generico**.
 
 ### Value
 Inserire la stringa di testo con il nome.    
