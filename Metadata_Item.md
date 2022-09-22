@@ -29,6 +29,11 @@ I campi vanno compilati diversamente a seconda della tipologia di _item_.
 ### Title
 Inserire il nome del corrispondente nella forma riportata nel **repository**.
 
+Per gli **anonimi**, ricorrere alla formula _anonimo_ + specificazione
+: anonimo (autore di)
+: anonimo (citato in)
+
+
 
 ### Description
 
@@ -36,8 +41,14 @@ Compilare ripetendo il nome nella forma già inserita in _**title**_, aggiungend
 <sub> Francesco Petrarca (n. Arezzo 1304 - m. Arquà 1374). </sub>   
 
 Quando una data è approssimativa o ipotetica, alla data segue l'abbreviazione **ca.**.   
+
+<sub> esempio </sub>  
+
 Quando il luogo e/o la data sono incerti, l'indicazione dell'uno e/o dell'altra va accompagnata con il segno **?**.  
+<sub> esempio </sub>  
+
 Se la data e/o il luogo di nascita o di morte sono ignoti, si ricorre al segno **?**.  
+<sub> esempio </sub>  
 
 ### Facet
 
@@ -45,12 +56,18 @@ Selezionare _**Person**_ dal menu a tendina.
 
 ### Group ID
 
-~~questa è un’etichetta che possiamo usare o non usare a seconda di cosa riteniamo più utile. L’etichetta serve a raggruppare gli item, in questo caso i corrispondenti, secondo logiche utili alla ricerca. Se per esempio riteniamo utile una divisione geografica (dico a caso) possiamo segnalare corrispondenti “italiani”, francesi e così via. I criteri devono però essere chiari e tenere conto di tutto il corpus.~~ 
+Questa è un’etichetta che possiamo usare o non usare a seconda di cosa riteniamo più utile. L’etichetta serve a raggruppare gli item, in questo caso i corrispondenti, secondo logiche utili alla ricerca. Se per esempio riteniamo utile una divisione geografica (dico a caso) possiamo segnalare corrispondenti “italiani”, francesi e così via. I criteri devono però essere chiari e tenere conto di tutto il corpus.
+
+Etichette:
+- corrispondenti diretti di Petrarca
+- copisti di opere di Petrarca
 
 
 ## _Metadata_ dell'_Item Text_  
 
 ### Edizioni di riferimento
+
+Seguire queste edizioni:
 
 F. Petrarca, _Epistulae metricae. Briefe in Versen_, herausgegeben von O. und E. Schönberger, Würzburg, 2004.  
 L. Refe, _I 'fragmenta' dell'epistola Ad Posteritatem di Francesco Petrarca_, Messina, 2014.  
@@ -91,7 +108,18 @@ Per le **lettere dei corrispondenti** e **dei corrispondenti di corrispondenti**
 
 Per le **lettere perdute**, il titolo coincide con:
 * l'incipit, quando conosciuto;
-* **lettera perduta a [destinatario]**, in tutti gli altri casi
+* **lettera perduta (r. a.xxxx)** quando conosciamo la catena - risposta
+* **lettera perduta (p. a xxxx)** quando conosciamo la catena - proposta
+* **lettera perduta (c. in xxx)** quando non conosciamo la catena - citata
+
+
+Per i **testi perduti**, ricorrere alla formula _testo perduto_ + specificazione
+* **testo perduto (r. a.xxxx)** quando conosciamo la catena
+* **testo perduto (p. a xxxx)** quando conosciamo la catena
+* **testo perduto (c. in xxx)** quando non conosciamo la catena
+
+Nel caso in cui di una catena a più anelli sia noto soltanto l'ultimo, si procede con lo stesso titolo aggiungendo numeri (da 1 a n) a ritroso, partendo dall'anello noto.
+
 
 ### Description
  
@@ -105,20 +133,41 @@ Selezionare _**Text**_ dal menu a tendina.
 
 ### Group ID
 
+Etichette: 
+testi poetici
+testi in morte
+lettere
+redazioni gamma
+redazione beta
+
+
 
 ## _Metadata_ dell'_Item Manuscript_
 
 
 
 ### Title
-Inserire la segnatura breve del codice (solo Città, Bibl. [con sigla], fondo e collocazione, non preceduti dall’indicazione “ms.” o “cod.”; es.: Firenze, BML, Pluteo 42.1)
+Inserire la segnatura del codice per esteso: Città, Biblioteca (nome ufficiale), fondo e collocazione, non preceduti dall’indicazione “ms.” o “cod.” - a meno che la sigla ms non sia prevista dalla segnatura ufficiale del codice
+
+NB. Gli elementi sono separati da virgola. Verificare la correttezza di tutti gli elementi e la coincidenza con le segnature ufficiali delle singole biblioteche. 
+
+es.: 
+Firenze, Biblioteca Medicea Laurenziana, Pluteo 42.1
+London, British Library, Harley MS 3410.
+
 
 ### Description
-Breve descrizione di alcuni dati essenziali (dato cronico, seguito da eventuale dato topico: es.: 1384, Firenze)  
+Inserire dato topico seguito da dato cronico.
+es.: Firenze, 1384
+Italia settentrionale, XV sec.
+
 
 ### Facet
 
 Selezionare _**Manuscript**_ dal menu a tendina.
 
 ### Group ID
-🚧 
+Etichette: 
+- solo Rvf (per i mss che contengono solo ed esclusivamente Rvf)
+- Rvf raccolta (per i mss. che contengono i Rvf in quanto raccolta, anche quando incompleta e anche quando accompagnata da altri testi) / Rvf singoli (per i mss che contengono singoli testi di Rvf)
+ 
