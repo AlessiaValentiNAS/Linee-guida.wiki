@@ -2,7 +2,7 @@
 
 La **Names Part** raccoglie il nome e le forme alternative del nome della persona schedata nell'_item person_.  
 
-La descrizione del modello è disponibile su [[Github|www. ???]].  
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-general#namespart).  
 ***
 
 
@@ -10,19 +10,21 @@ Per aggiungere la **_Names Part_**, selezionare **names** dal menu a tendina del
 
 Per aggiungere un nome, una volta creata la parte, cliccare su **add names**, quindi su **piece**.
 
+È possibile aggiungere più nomi, uno per ogni forma attestate o in uso. È tuttavia **obbligatorio** inserire la forma del nome individuata come principale, e come tale dichiarata attraverso il tag: consultare il **repository dei nomi di persona**.
+
 ### Language
 Selezionare dal _thesaurus_ la lingua del nome da inserire. 
 
 ### Tag
 Il **tag** è **obbligatorio**. Inserire:  
-- _principale_: per la forma principale del nome, che deve coincidere con il nome indicato nel **repository Itinera dei nomi di persona**.
-- _alternativo_: per le forme alternative del nome.
+- _principale_: per la forma principale del nome, che deve coincidere con il nome indicato nel **repository dei nomi di persona**.
+- _alternativo_: per tutte le altre forme del nome.
 
 ### Type
 Selezionare dal menu a tendina _solo ed esclusivamente_ **nome generico**.
 
 ### Value
-Inserire la stringa di testo con il nome.    
+Inserire la stringa di testo con il nome.
 <sub> Es. Francesco Petrarca  
 Giovanni Boccaccio  
 Sennuccio Del Bene </sub>
