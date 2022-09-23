@@ -7,7 +7,6 @@ Ogni _Assertion_ si riferisce ad un singolo dato inserito, quello sotto cui comp
 Si compila un'_Assertion_ per indicare l'affidabilità di un dato e/o inserire voci bibliografiche, senza che le due possibilità si escludano. È cioè possibile inserire un'_Assertion_ per aggiungere soltanto un rank o soltanto una voce bibliografica, ma è possibile ricorrere alla parte per inserirli entrambi.
 
 
-
 ## Tag
 
 Lasciare il campo vuoto.
@@ -53,4 +52,10 @@ Lasciare vuoto il campo.
 ## Note
 
 Il campo _note_ permette di inserire una breve stringa di testo. Compilare il campo **solo se strettamente necessario**. 
+
+
+***
+
+Per **salvare** l'_Assertion_ inserita, cliccare la spunta blu nell'editor.
+
 
