@@ -65,7 +65,7 @@ NB. Rivedere questione possibili doppioni risolti con indicizzazione automatica.
 
 ###  Assertion  
 
-Se il testo o l'opera da inserire è **dubbia** o **attribuita**, spuntare e compilare l'[[assertion|Copiato_Assertion_Brick]].
+Se il testo o l'opera da inserire è **dubbia** o **attribuita**, spuntare e compilare l'[[assertion|Assertion_Brick]].
 
 L'**assertion** si riferisce **sempre** ad una singola attribuzione: descrive cioè l'attribuzione di un singolo testo dubbio o presunto  ad un autore.  
 Nel caso di **più** testi dubbi o attribuiti, l'**assertion** va ripetuta: si inseriscono tante **assertion** quanti sono i testi dubbi o attribuiti.
