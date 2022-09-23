@@ -1,5 +1,7 @@
 # Thesaurus eventi
 
+[IN ALLESTIMENTO: IL TH NON FUNZIONA! RIDEFINIRE LA GERARCHIA DI EVENTS TYPE E RELATED ]
+
 Il **thesaurus eventi** è unico per gli item person, text e manuscript. 
 
 ***
@@ -25,7 +27,7 @@ Selezionando l'evento matrimonio, è possibile indicare nelle **related entities
 
 La persona inserita nelle **related entities** può essere o meno schedata nel database Itinera.
 
-#### Famiglia ??? LO TENIAMO?????
+#### Famiglia
 
 Permette di inserire i membri della famiglia della persona schedata nell'item.  
 Selezionando l'evento famiglia, è possibile indicare nelle **related entities**
@@ -67,11 +69,10 @@ Selezionando l'evento professione, è possibile indicare nelle **related entitie
 * a servizio di
 * protettore di
 
- 
 
-#### Titolo  ??? LO TENIAMO?????
+#### Titolo  
 
-#### Nomina   ??? LO TENIAMO?????
+#### Nomina   
 
 #### Gruppo 
 
