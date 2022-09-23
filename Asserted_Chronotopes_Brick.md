@@ -38,4 +38,4 @@ I flag non solo esclusivi: è possibile sceglierne più di uno. L’inserimento 
 Dopo aver inserito una datazione attraverso il visual editor **è necessario salvare** cliccando sul **bottone di spunta blu** nel box dell'editor.
 
 ## Assertion
-Compilare secondo le istruzioni riportate in [Assertion|Assertion_Brick] 
+Compilare secondo le istruzioni riportate in [[Assertion|Assertion_Brick]].
