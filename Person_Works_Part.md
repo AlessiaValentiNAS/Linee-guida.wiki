@@ -2,7 +2,7 @@
 
 La **Person Work Part** permette di inserire le opere di un autore, siano esse letterie o non letterarie, autentiche, dubbie o attribuite.   
 
-La descrizione del modello è disponibile su [Github](https://github.com/AlessiaValentiNAS/Linee-guida/wiki/www.???).
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-itinera#personworkspart).
 
 
 ***
@@ -10,6 +10,8 @@ La descrizione del modello è disponibile su [Github](https://github.com/Alessia
 Per aggiungere la **Person Work Part**, selezionare **works** dal menu a tendina, quindi cliccare su **add part**.  
 
 Per aggiungere un'opera o un testo, cliccare su **add work**. 
+
+È possibile aggiungere più opere o più testi per ogni persona.
 
 
 *** 
@@ -21,7 +23,7 @@ Il campo **title** è **obbligatorio**.
 
 Inserire il titolo completo dell'opera **nella forma d'autore**. In caso di dubbio si preferisce il **titolo usato più frequentemente** nelle edizioni moderne.
 
-<sub> Es.   
+<sub> **Esempi**  
 [Francesco Petrarca] _Rerum vulgarium fragmenta_  
 [Francesco Petrarca] _Res Seniles_   
 [Giovanni Boccaccio] _Decamerone_   
@@ -35,7 +37,7 @@ Nel caso di **raccolte d'autore**, si inserisce soltanto il **titolo della racco
 
   
 Nel caso di **testi poetici** sciolti e senza titolo, inserire il **primo verso**.  
-<sub> Es. [Giacomo Colonna] _Se le parti del corpo mio distrutte_ </sub>       
+<sub> Es. [Giacomo Colonna] _Se le parti del corpo mio destrutte_ </sub>       
 
 
 
@@ -57,6 +59,7 @@ Se il testo o l'opera figura nel **repository dei corpora**, riportare l'ID indi
 
 NICOLA DOMANDA PER NOI: SE INVECE IL TESTO O L'OPERA NON E' DESCRITTO IN ITINERA NON COMPILIAMO L'EID? O NE METTIAMO COMUNQUE UNO D'UFFICIO? IN QUESTO SECONDO CASO FORSE POTREMMO PENSARE AD UN REPOSITORY DI TITOLI, PER TENERE TRACCIA DI TUTTI 'GLI OGGETTI' INSERITI, COSI' DA POTERLI COLLEGARE ANCHE IN FUTURO QUALORA I CORPORA DESCRITTI DOVESSERO ALLARGARSI.
 
+NB. Rivedere questione possibili doppioni risolti con indicizzazione automatica. Altrimenti ricorrere alla soluzione del repository e della creazione preventiva di tutti gli item text.
 
 ***
 
