@@ -2,7 +2,6 @@
 
 **External IDs Part** raccoglie gli **identificativi** dell'item in risorse esterne, permettendo così di incrociare, in fase di pubblicazione, i dati inseriti nel database di Itinera con quelli presenti altrove. La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-general#externalidspart).  
 
-
 <sub> 
  
 **External ID**: indica l'ID assegnato alla persona, al testo o al manoscritto nella risorsa esterna.
@@ -73,6 +72,13 @@ Inserire il nome della risorsa esterna dalla quale è stato prelevato l'identifi
 
 ## Tag
 Lasciare in bianco
+
+
+***
+
+**Assertion**
+
+L'_Assertion non va **mai** compilata nella _External IDs Part_ dell'item Person.
 
 
 
