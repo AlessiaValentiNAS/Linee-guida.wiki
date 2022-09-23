@@ -1,27 +1,17 @@
 # IDs - External IDs Part
 
-**External IDs Part** raccoglie gli **identificativi** dell'item in risorse esterne, permettendo così di incrociare, in fase di pubblicazione, i dati inseriti nel database di _Itinera_ con quelli presenti altrove.   
+**External IDs Part** raccoglie gli **identificativi** dell'item in risorse esterne, permettendo così di incrociare, in fase di pubblicazione, i dati inseriti nel database di _Itinera_ con quelli presenti altrove. La descrizione del modello è disponibile su [[Github|www. ???]].  
 
-La descrizione del modello è disponibile su [[Github|www. ???]].  
 
+<sub> 
+ 
+**External ID**: indica l'ID assegnato alla persona, al testo o al manoscritto nella risorsa esterna.
+
+**Scope**: indica il nome della risorsa esterna.
+
+**tag**: lasciare vuoto.  </sub>
 
 È possibile inserire più identificativi per ogni item. 
-
-***
-
-### External ID
-Inserire l'ID assegnato alla persona, al testo o al manoscritto nella risorsa esterna.
-### Scope
-Indicare il nome della risorsa esterna.
-### Tag
-Lasciare in bianco.  
-
-<img width="628" alt="Schermata 2022-09-22 alle 09 55 13" src="https://user-images.githubusercontent.com/102725489/191690135-26ab322f-8e49-4020-b68d-0806860c4f15.png">
-
-
-***
-
-
 Cliccando sulle frecce, è possibile modificare l'ordine degli identificativi inseriti.
 
 <img width="376" alt="Schermata 2022-07-20 alle 11 57 14" src="https://user-images.githubusercontent.com/102725489/179954747-cc39aa76-d7ac-4569-8106-a455c9a568b2.png">
@@ -57,7 +47,8 @@ Individuato il record ISNI relativo alla persona, copiarne l'identificativo nel 
 
 <img width="628" alt="Schermata 2022-09-22 alle 09 55 13" src="https://user-images.githubusercontent.com/102725489/191690135-26ab322f-8e49-4020-b68d-0806860c4f15.png">
 
-METTERE I LINK
+
+[PARTE IN ALLESTIMENTO: AGGIUNGERE LINK E DECIDERE GERARCHIA]
 
 È possibile aggiungere ulteriori identificativi, se opportuno o utile. Si segnalano, in particolare:
 * Dbpedia
@@ -69,13 +60,5 @@ METTERE I LINK
 * Dizionario Biografico degli Italiani
 * Référentiel d&#39;autorités &quot;personnes&quot; IRHT
 * ULAN ID (artisti: copisti e decoratori)
-***
-
-
-# Item Manuscript - External IDs 
-Per i manoscritti si inseriscono gli identificativi dei progetti:
-Mirabile
-RDP
-...
 
 
