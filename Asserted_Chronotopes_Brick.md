@@ -19,6 +19,8 @@ Permette di inserire le informazioni relative alla data. Per inserire una datazi
 * _datation_: permette di indicare la data.
 * _date assertion_: permette di indicare l'attendibilità e le fonti della data, secondo il modello [[Assertion|Assertion_Brick]].
 
+
+
 ### _datation_
 Permette di inserire date complete di anno-mese-giorno, date con solo anno e mese, date con solo anno, date al secolo, intervalli da-a, date ante quem e post quem.
 È possibile inserire la data attraverso il visual editor che si apre cliccando sulla freccia blu a destra del campo.
@@ -36,6 +38,3 @@ se si stratta di una datazione approssimativa (flag about), dubbia (flag dubious
 I flag non solo esclusivi: è possibile sceglierne più di uno. L’inserimento di *value* è obbligatorio: se non è conosciuto, inserire il secolo di riferimento (per esempio XIV sec per la datazione di una lettera di Petrarca) o un'intervallo di secoli.
 
 Dopo aver inserito una datazione attraverso il visual editor **è necessario salvare** cliccando sul **bottone di spunta blu** nel box dell'editor.
-
-## Assertion
-Compilare secondo le istruzioni riportate in [[Assertion|Assertion_Brick]].
