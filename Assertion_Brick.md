@@ -1,22 +1,53 @@
-# Assertion 🚧 
+# Assertion 
 
-Nel caso in cui l'opera sia **dubbia o attribuita**, spuntare il **flag _assertion_**.
-L'_assertion_ si riferisce ad una singola attribuzione, quella sotto cui compare. Permette di inserire un rank di affidabilità, eventuali fonti e note.
+La parte _Assertion_ permette di qualificare i dati inseriti con un indice numerico di affidabilità e/o voci bibliografiche.
+L'_assertion_ si riferisce ad un singolo dato inserito, quello sotto cui compare. 
 
-`🚧 ATTENZIONE: L'ASSERTION È ANCHE PER IL NOME`
+Si compila un'_Assertion_ per indicare l'affidabilità di un dato e/o inserire voci bibliografiche, senza che le due possibilità si escludano. È cioè possibile inserire un'_Assertion_ per aggiungere soltanto un rank o soltanto una voce bibliografica, ma è possibile ricorrere alla parte per inserirli entrambi.
+
+
+## Tag
+
+Lasciare il campo vuoto.
+
 
 ## Rank 
 
-Il rank è pari a **0** quando l'attribuzione è certa.  
-Inserire **1** quando l'attribuzione è incerta ma possibile o verosimile.  
-Inserire **2** quando l'attribuzione è incerta ma inverosimile o poco probabile.
+Il rank è l'indice numero di affidabilità associato al dato inserito. Va da un massimo (0) ad un minimo (2) di certezza:
+* il rank è pari a **0** quando il dato inserito è certo.  
+* È pari a **1** quando il dato inserito non è certo, ma il più sicuro, probabile o verosimile tra quelli a disposizione.  
+* È pari a **2** quando il dato inserito non è certo ed è il meno sicuro, probabile o verosimile tra quelli a disposizione. 
+
+Se non compilato, il rank è sempre uguale a 0.
 
 ##  Note  
 
-Il campo _note_ permette di inserire una breve stringa di testo esplicativo, utili nei casi più complessi e quando il rimando alle voci bibliografiche e alle fonti non siano sufficienti.  
+Il campo _note_ permette di inserire una breve stringa di testo esplicativo, utile nei casi più complessi e quando il rimando alle voci bibliografiche e alle fonti non siano sufficienti.  
 Compilare il campo **solo se strettamente necessario**.  
 
-## Assertion references  
 
-Per aggiungere fonti e voci bibliografiche a sostegno dell'attribuzione inserita, cliccare **_add_** sotto _Assertion references_.  
-Compilare il visual editor come in **_bibliography_**.
+***
+
+# Assertion references  
+
+È possibile aggiungere fonti e voci bibliografiche a sostegno del dato inserito cliccando **_add_** sotto _Assertion references_.
+
+## Type
+
+Indica la tipologia di fonte addotta attraverso la selezione da _thesaurus_:
+* ---: quando la fonte del dato non è identificabile con nessuna delle opzioni seguenti;
+* testo: quando la fonte del dato è un testo letterario (lettere, testi poetici, opere, ecc.);
+* bibliografia: quando la fonte del dato è una voce biblografica;
+* manoscritto: quando la fonte del dato è un manoscritto;
+* documento arch.: quando la fonte del dato è un documento d'archivio.
+
+## Tag
+
+Lasciare vuoto il campo.
+
+## Citation
+
+## Note
+
+Il campo _note_ permette di inserire una breve stringa di testo. Compilare il campo **solo se strettamente necessario**. 
+
