@@ -18,11 +18,13 @@ Per aggiungere un evento, una volta creata la parte, cliccare su **add event**.
 
 ***
 
-💀 👹 :trollface: 🐲 🐍 
+[IN ALLESTIMENTO IN ATTESA DELLA RISOLUZIONE DEI MACROBUG. IL THESAURUS NON FUNZIONA!!! E QUINDI NON SI PUò TESTARE]
 
-Spiegare per ogni item. Il thesaurus sarà unico o distinto?
+
 Spiegare thesauri quindi relazioni a seconda degli item.
-Spiegare impatto su grafo e quando usare grafo.
+Spiegare impatto su grafo e quando usare grafo. 
+
+[IL GRAFO NON FUNZIONA!]
 
 
 ***
@@ -48,8 +50,11 @@ Per la compilazione vedi [Assertion](https://github.com/AlessiaValentiNAS/Linee-
 Inserire una descrizione breve e concisa dell'evento.
 
 ### RelatedEntities
+[DIPENDE DA TH]
 
 #### Relation 
+
+[IDEM]
 
 #### Id
 
