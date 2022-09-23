@@ -18,37 +18,45 @@ I campi vanno compilati diversamente a seconda della tipologia di _item_.
 
 **Flags**: indicano se l'item è stato completato (_completed_) o revisionato (_revised_). </sub>
 
-  
-
-
 ***
 
 
 ## _Metadata_ dell'_Item Person_
 
 ### Title
-Inserire il nome del corrispondente nella forma riportata nel **repository**.
+Inserire il nome della persona nella forma riportata nel **repository dei nomi di persona Itinera** (in allestimento).
 
-Per gli **anonimi**, ricorrere alla formula _anonimo_ + specificazione
-: anonimo (autore di)
-: anonimo (citato in)
+Per gli **anonimi**, ricorrere alle formule:  
+* **anonimo (autore di [testo])**: per gli anonimi autori di opere o testi individuati;
+* **anonimo (citato in [testo])**: per gli anonimi di cui abbiamo conoscenza esclusivamente grazie alla loro menzione in opere o testi individuati;
 
+
+***
+
+Verificare che i nomi delle persone schedate nel database coincidano con quelli riportati nel **repository**. Quando assenti, aggiornare il repository con le nuove immissioni.
+
+***
 
 
 ### Description
 
-Compilare ripetendo il nome nella forma già inserita in _**title**_, aggiungendo tra parentesi tonde la data e il luogo di nascita e di morte, precedute dalle sigle **_n._** (nascita) e _**m.**_ (morte), come nell'esempio:  
-<sub> Francesco Petrarca (n. Arezzo 1304 - m. Arquà 1374). </sub>   
+Compilare ripetendo il nome nella forma già inserita in _**title**_, aggiungendo tra parentesi tonde la data e il luogo di nascita e di morte, precedute dalle sigle **_n._** (nascita) e _**m.**_ (morte),separate da un trattino, come nell'esempio:  
+<sub>  
+Francesco Petrarca (n. Arezzo 1304 - m. Arquà 1374). </sub>   
 
-Quando una data è approssimativa o ipotetica, alla data segue l'abbreviazione **ca.**.   
+Quando una data è approssimativa o ipotetica, alla data segue l'abbreviazione **ca.**    
 
-<sub> esempio </sub>  
+Quando il luogo e/o la data sono incerti, l'indicazione dell'uno e/o dell'altra va accompagnata con il segno **?**  
 
-Quando il luogo e/o la data sono incerti, l'indicazione dell'uno e/o dell'altra va accompagnata con il segno **?**.  
-<sub> esempio </sub>  
+Se la data e/o il luogo di nascita o di morte sono ignoti, ricorrere al segno **?**
 
-Se la data e/o il luogo di nascita o di morte sono ignoti, si ricorre al segno **?**.  
-<sub> esempio </sub>  
+Ricorrere alle formule **ante** e **post** per i termini cronologici _ante quem_ e _post quem_.
+
+<sub> **Esempi**  
+Checco di Meletto Rossi (n. Forlì 1320 ca. – Rimini? post 1364)   
+Pandolfo Malatesta (n. ? 1325 ca. - Pesaro 1373)   
+Giacomo Carradori (n. Imola? ? - m. Imola? post 1381 ca.)
+</sub>  
 
 ### Facet
 
@@ -56,18 +64,25 @@ Selezionare _**Person**_ dal menu a tendina.
 
 ### Group ID
 
-Questa è un’etichetta che possiamo usare o non usare a seconda di cosa riteniamo più utile. L’etichetta serve a raggruppare gli item, in questo caso i corrispondenti, secondo logiche utili alla ricerca. Se per esempio riteniamo utile una divisione geografica (dico a caso) possiamo segnalare corrispondenti “italiani”, francesi e così via. I criteri devono però essere chiari e tenere conto di tutto il corpus.
+Il **Group ID** è un’etichetta che permette di raggruppare gli item, in questo caso le persone, secondo logiche utili alla ricerca. È possibile inserire più di un'etichetta, separate da punto e virgola.
 
-Etichette:
-- corrispondenti diretti di Petrarca
-- copisti di opere di Petrarca
+Per le persone inserire le seguenti etichette:
+- **corrispondenti diretti**: quando la persona schedata è un corrispondente diretto di Petrarca.
+- **copisti di Petrarca**: quando la persona schedata ha copiato almeno un testo di Petrarca.  
+
+<sub> **Esempio**     
+L'item **Giovanni Boccaccio** riporterà nel Group ID sia l'etichetta **corrispondenti diretti** sia l'etichetta **copisti di Petrarca**. </sub>
+
+  
+
 
 
 ## _Metadata_ dell'_Item Text_  
+ 
 
 ### Edizioni di riferimento
 
-Seguire queste edizioni:
+Per la schedatura dei testi, le edizioni di riferimento sono:
 
 F. Petrarca, _Epistulae metricae. Briefe in Versen_, herausgegeben von O. und E. Schönberger, Würzburg, 2004.  
 L. Refe, _I 'fragmenta' dell'epistola Ad Posteritatem di Francesco Petrarca_, Messina, 2014.  
@@ -78,54 +93,77 @@ F. Petrarca, _Res seniles_, a cura di S. Rizzo, con la collaborazione di M. Bert
 F. Petrarca, _Contra eum qui maledixit Italie_, a cura di M. Berté, Firenze, 2005.  
 F. Petrarca, _Improvvisi. Un’antica raccolta di epigrammi_, a cura di M. Berté, Roma, 2014.  
 F. Petrarca, _Invectiva contra medicum. Invectiva contra quendam magni status hominem…_, a cura di F. Bausi, Firenze, 2005.      
+F. Petrarca, _Canzoniere_, a cura di M. Santagata, Milano, 1996.  
+F. Petrarca, _Rime disperse di Francesco Petrarca o a lui attribuite, per la prima volta raccolte_, a cura di A. Solerti, Firenze, 1909.   
 [...]
-
 
 ### Title
 
-Inserire il titolo del testo schedato.  
+Inserire il titolo del testo schedato, nella forma riportata nel **repository dei testi di Itinera** (in allestimento).
+
 
 Per i **testi di Petrarca** si ricorre alle abbreviazioni adottate dall'Edizione Nazionale.  
 
-Per le **lettere di Petrarca** e per i **testi dei _Rerum vulgarium fragmenta_** si ricorre all'abbreviazione del titolo della raccolta, seguita dall’indicazione del libro in cifre romane e dal numero d’ordine del testo in numeri arabi, ove presenti. 
+Per le **lettere di Petrarca** e per i **testi dei _Rerum vulgarium fragmenta_** si ricorre all'abbreviazione del titolo della raccolta, seguita dall’indicazione del libro in cifre romane e dal numero d’ordine del testo in numeri arabi, ove presenti. Per le **lettere disperse** si fa riferimento alla numerazione dell'edizione Pancheri. Per le **rime disperse** si fa riferimento alla numerazione dell'edizione Solerti, ricorrendo alle cifre romane.  
 
-  
-Per le **lettere disperse** si fa riferimento alla numerazione dell'edizione Pancheri.   
+<sub> **Esempi**   
+Fam. I 1 (per _Familiarium rerum libri_, I 1)  
+Disp. XXI (per _Rime disperse_, XXI)  
+Rvf 67 (per _Rerum vulgarium fragmenta_, 67)  
+Epyst. III 6 (per _Epystole_, III 6)   
+Sen. XII 1 (per _Res seniles_, XII 1)   
+Disp. 5 (per _Lettere disperse_, 5)  
+SN 7 (per _Sine nomine_, 7)  
+Ad post. (per _Ad posteritatem_) </sub>
 
-<sub> Es. Fam. I 1 (per Familiarium rerum libri, I 1)  
-Rvf 67 (per Rerum vulgarium fragmenta 67)
-Epyst. III 6 (per Epystole, III 6)   
-Sen. XII 1 (per Res seniles, XII 1)   
-Disp. 5 (per la lettera dispersa 5, ed. Pancheri)  
-SN 7 (per Sine nomine, 7)  
-Ad post. (per Ad posteritatem) </sub>
+Per le lettere di cui sono conosciute **redazioni precedenti**, nel titolo sarà specificata per esteso la redazione, tranne la definitiva.
 
-Per le lettere di cui sono conosciute **redazioni precedenti**, nel titolo sarà specificata la redazione, tranne la definitiva.
+<sub> Esisterà quindi una scheda per **Fam. VIII 1 gamma**; una per **Fam. VIII 1 beta**; e una per **Fam. VIII 1** (la redazione definitiva). </sub> 
 
-<sub> Esisterà quindi una scheda per ‘Fam. VIII 1 gamma’; una per ‘Fam. VIII 1 beta’; e una ‘Fam. VIII 1’ (la redazione definitiva). </sub> 
+Per le **lettere dei corrispondenti** e **dei corrispondenti di corrispondenti** si inserisce **l’incipit del testo**.  
 
-Per le **lettere dei corrispondenti** e **dei corrispondenti di corrispondenti** si inserisce l’incipit del testo.  
-
-Per le **lettere perdute**, il titolo coincide con:
-* l'incipit, quando conosciuto;
-* **lettera perduta (r. a.xxxx)** quando conosciamo la catena - risposta
-* **lettera perduta (p. a xxxx)** quando conosciamo la catena - proposta
-* **lettera perduta (c. in xxx)** quando non conosciamo la catena - citata
+Per le **lettere perdute**, il titolo coincide con: 
+* **l'incipit**, quando conosciuto;
+* **lettera perduta (r. a. [_testo_])**: dove _r. a_ sta per _risposta a_. Da usare quando la lettera perduta è conosciuta come risposta ad un testo conservato - ove con [_testo_] si intende il testo conservato al quale si fa riferimento;
+* **lettera perduta (p. di  [_testo_])**: dove _p. di_ sta per _proposta di_. Da usare quando la lettera perduta è conosciuta come proposta di un testo conservato - ove con [_testo_] si intende il testo conservato al quale si fa riferimento;
+* **lettera perduta (c. in  [_testo_])** dove _c. in_ sta per _citata in_. Da usare quando la lettera perduta è conosciuta perché citata in un testo conservato  - ove con [_testo_] si intende il testo conservato al quale si fa riferimento.
 
 
-Per i **testi perduti**, ricorrere alla formula _testo perduto_ + specificazione
-* **testo perduto (r. a.xxxx)** quando conosciamo la catena
-* **testo perduto (p. a xxxx)** quando conosciamo la catena
-* **testo perduto (c. in xxx)** quando non conosciamo la catena
+Per i **testi poetici perduti**, si ricorre alle stesse diciture, sostituendo **rima** a **lettera**, e accordando l'aggettivo di conseguenza:
 
-Nel caso in cui di una catena a più anelli sia noto soltanto l'ultimo, si procede con lo stesso titolo aggiungendo numeri (da 1 a n) a ritroso, partendo dall'anello noto.
+* **il primo verso**, quando conosciuto;
+* **rima perduta (r. a [_testo_])**;
+* **rima perduta (p. a [_testo_])**;
+* **rima perduta (c. in [_testo_])**;
+
+
+Per tutti gli altri testi perduti, che non siano né lettere né testi poetici, e quindi che non siano testi di corrispondenza, si ricorre alla seguente dicitura:
+
+* **testo perduto (c. in [_testo_])**;
+
+
+***
+Verificare che i titoli delle lettere e dei testi perduti schedati nel database coincidano con quelli riportati nel **repository**. Quando assenti, aggiornare il repository con le nuove immissioni.
+
+***
 
 
 ### Description
  
-Ripetere il titolo nella forma inserita nel campo **titolo** seguito dall'intestazione, ove presente. I due elementi sono separati dalla virgola.
+Inserire, nell'ordine
+1. nome dell'autore del testo (nella forma indicata nel repository);
+2. nel caso di testi di corrispondenza, nome dell'eventuale destinatario (nella forma indicata nel repository), preceduto da 'a';
+3. tipologia del testo, preceduta da trattino - da scegliere tra _lettera_, _testo poetico_, _testo in morte_, _testo_.
 
-<sub> Es. Fam. I 1, Ad Socratem suum </sub>
+Nel caso in cui l'autore e/o il destinatario del testo fosse **dubbio**, al nome segue il simbolo **?**
+Nel caso in cui esistano **più ipotesi di identificazione** per l'autore e/o il destinatario, si inseriscono tutti i nomi separati da **o**
+
+<sub> **Esempi**     
+Per _Rvf_ 366: Francesco Petrarca - testo poetico     
+Per _Sen._ III 1: Francesco Petrarca a Giovanni Boccaccio - lettera  
+Per _Mavortis milex_: Giovanni Boccaccio a Francesco Petrarca? - testo poetico  
+Per _I’provai già quanto la soma è grave_: Antonio Beccari a Lancillotto Anguissola o Francesco Petrarca - testo poetico
+
 
 ### Facet
 
@@ -133,33 +171,36 @@ Selezionare _**Text**_ dal menu a tendina.
 
 ### Group ID
 
-Etichette: 
-testi poetici
-testi in morte
-lettere
-redazioni gamma
-redazione beta
+Il **Group ID** è un’etichetta che permette di raggruppare gli item, in questo caso i testi, secondo logiche utili alla ricerca. È possibile inserire più di un'etichetta, separate da punto e virgola.
 
+Per i testi inserire le seguenti etichette:
+* **lettere**: per le lettere;
+* **testi poetici**: per i testi poetici;
+* **testi in morte**: per i testi in morte;
+* **redazioni gamma**: se il testo inserito è individuato come redazione gamma;
+* **redazioni beta**: se il testo inserito è individuato come redazione beta;
 
 
 ## _Metadata_ dell'_Item Manuscript_
 
 
-
 ### Title
-Inserire la segnatura del codice per esteso: Città, Biblioteca (nome ufficiale), fondo e collocazione, non preceduti dall’indicazione “ms.” o “cod.” - a meno che la sigla ms non sia prevista dalla segnatura ufficiale del codice
 
-NB. Gli elementi sono separati da virgola. Verificare la correttezza di tutti gli elementi e la coincidenza con le segnature ufficiali delle singole biblioteche. 
+Inserire la segnatura del codice nella forma riportata nel **repository dei manoscritti Itinera** (in allestimento). Il titolo coincide con la segnatura del codice per esteso, i cui elementi sono separati da **virgola**:
 
-es.: 
-Firenze, Biblioteca Medicea Laurenziana, Pluteo 42.1
-London, British Library, Harley MS 3410.
+**Città, Biblioteca (nome ufficiale), fondo, collocazione**
+
+La collocazione non è mai preceduta dall’indicazione 'ms.' o 'cod.', a meno che tali sigle siano previste dalla segnatura ufficiale del codice. 
+
+<sub> **Esempi**   
+Firenze, Biblioteca Medicea Laurenziana, Pluteo 42.1  
+London, British Library, Harley MS 3410 </sub>
 
 
 ### Description
-Inserire dato topico seguito da dato cronico.
-es.: Firenze, 1384
-Italia settentrionale, XV sec.
+Inserire l'indicazione del dato topico seguita da quella del dato cronico, come nell'esempio:     
+<sub> Firenze, 1384
+Italia settentrionale, XV sec. </sub>
 
 
 ### Facet
@@ -167,7 +208,12 @@ Italia settentrionale, XV sec.
 Selezionare _**Manuscript**_ dal menu a tendina.
 
 ### Group ID
-Etichette: 
-- solo Rvf (per i mss che contengono solo ed esclusivamente Rvf)
-- Rvf raccolta (per i mss. che contengono i Rvf in quanto raccolta, anche quando incompleta e anche quando accompagnata da altri testi) / Rvf singoli (per i mss che contengono singoli testi di Rvf)
+
+Il **Group ID** è un’etichetta che permette di raggruppare gli item, in questo caso i manoscritti, secondo logiche utili alla ricerca. È possibile inserire più di un'etichetta, separate da punto e virgola.
+
+Per i manoscritti inserire le seguenti etichette:
+* **Rvf**: per i manoscritti che contengono **esclusivamente Rvf**;
+* **Rvf raccolta**: per i manoscritti che contengono i **Rvf in quanto raccolta**, anche quando incompleta;
+* **Rvf singoli**: per i manoscritti che contengono **singoli testi di Rvf**;
+
  
