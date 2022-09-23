@@ -34,7 +34,7 @@ Una volta attivato il tool, l'editor che permette di cercare gli identificativi 
 Digitando nella barra di ricerca VIAF il nome della persona, un menu a tendina mostra i nomi presenti in VIAF.  
 Selezionando il nome della persona desiderata, il sistema ne copia in automatico l'identificativo, che può così essere direttamente incollato nel campo _external ID_   
 
-<img width="604" alt="Schermata 2022-07-05 alle 17 41 21" src="https://user-images.githubusercontent.com/102725489/177365916-67a2a868-a1eb-4721-a34f-81eef7c03ef3.png">
+<img width="719" alt="Schermata 2022-09-23 alle 15 01 31" src="https://user-images.githubusercontent.com/102725489/191966109-bd7d4f34-d685-4e95-82de-2021c9bce0bf.png">
 
 Per chiudere il tool di ricerca VIAF, cliccare di nuovo il pulsante di attivazione dell'editor nel menu in alto a sinistra.
 
