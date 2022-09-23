@@ -6,6 +6,7 @@ L'_assertion_ si riferisce ad un singolo dato inserito, quello sotto cui compare
 Si compila un'_Assertion_ per indicare l'affidabilità di un dato e/o inserire voci bibliografiche, senza che le due possibilità si escludano. È cioè possibile inserire un'_Assertion_ per aggiungere soltanto un rank o soltanto una voce bibliografica, ma è possibile ricorrere alla parte per inserirli entrambi.
 
 
+
 ## Tag
 
 Lasciare il campo vuoto.
@@ -46,6 +47,8 @@ Indica la tipologia di fonte addotta attraverso la selezione da _thesaurus_:
 Lasciare vuoto il campo.
 
 ## Citation
+
+[in allestimento]
 
 ## Note
 
