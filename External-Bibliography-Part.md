@@ -17,3 +17,5 @@ Per aggiungere voci bibliografiche all'item, cercare il titolo di interesse nell
 <img width="1097" alt="Schermata 2022-09-22 alle 10 43 19" src="https://user-images.githubusercontent.com/102725489/191701296-f90c51dd-50f5-445e-8e76-04e89a4339c5.png">
 
 
+[IN ALLESTIMENTO IN ATTESA DELLA RISOLUZIONE DEI BUG]
+
