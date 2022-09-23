@@ -1,13 +1,13 @@
 # Literary Work Info Part
 _Literary Work Info Part_ raccoglie le informazioni generali sui testi.   
-Si articola in tre sottoparti:
+Si articola in tre sottoparti, visibili e navigabili attraverso il menu orizzontale in alto:
 * generale [general]
 * lingua e genere [lang./note]
 * metrica [poetry], riservata ai testi poetici.
 
 Per aggiungere la parte, selezionare **_info_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
-È possibile salvare la parte soltanto una volte che siano stati compilati tutti i campi obbligatori.
+È possibile salvare la parte soltanto una volta che siano stati compilati tutti i campi obbligatori, nel caso specifico **general** e **lang./note**.
 
 
 ## Generale [General]
