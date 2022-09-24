@@ -40,17 +40,3 @@ Permette, mediante il modello [[Assertion|Assertion_Brick]] di indicare l'attend
 
 
 
-
-
-
-
-
-
-
-## Save ⚠️ 
-
-Per ogni elemento _text_ inserito è necessario salvare cliccando sul tasto di spunta blu.
-
-Cliccare sul tasto **_save_** per salvare.  
-La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
-Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
