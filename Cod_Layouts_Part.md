@@ -54,7 +54,7 @@ La compilazione del campo è obbligatoria.
 Permette di inserire il numero di linee e di righe della pagina. 
 
 Per creare un nuovo elemento cliccare _+add count_. Ogni _count_ è provvisto di: 
-* _ID_, che permette di assegnare un’etichetta al valore misurato ("rr" per righe: "ll" per linee); 
+* _ID_, che permette di assegnare un’etichetta al valore misurato (utilizzare l'etichetta "rr" per righe e "ll" per linee); 
 * _value_, che indica il valore misurato; 
 * _note_, per eventuali precisazioni.
 
