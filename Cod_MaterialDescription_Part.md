@@ -68,7 +68,7 @@ La compilazione del campo è obbligatoria.
 ### Chronotopes
 Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
-⚠️ Per manoscritti datati esprimere indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella [[sezione Subscriptions di Cod Hands Part|inserisci link a sezione Subscriptions]].
+⚠️ Per manoscritti datati indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella [[sezione Subscriptions di Cod Hands Part|inserisci link a sezione Subscriptions]].
 
 🚧 Per specifiche sul luogo vedi vecchie LG; per tassonomia localizzazioni decidi e intervieni su Asserted Chronotope
 
