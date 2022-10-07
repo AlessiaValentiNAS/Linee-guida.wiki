@@ -28,7 +28,7 @@ La compilazione del campo è facoltativa.
 Permette di indicare la materia scrittoria del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
 * _membr._: per manoscritti membranacei o unità codicologiche membranacee;
 * _cart._: per manoscritti cartacei o unità codicologiche cartacee;
-* _misto_: per per manoscritti o unità codicologiche in cui si riscontra la presenza sia di fogli cartacei che membranacei;
+* _misto_: per manoscritti o unità codicologiche in cui si riscontra la presenza sia di fogli cartacei che membranacei;
 
 La compilazione del campo è obbligatoria.
 
@@ -38,7 +38,7 @@ Il flag viene spuntato nel caso in cui la regola di Gregory non sia rispettata.
 La compilazione del campo è riservata ai manoscritti membranacei.
 
 ### Format
-Permette di indicare, nel caso sia cartaceo, il formato del manoscritto o dell'unità codicologica. Un thesaurus permette di selezionare tra:
+Permette di indicare il formato del manoscritto o dell'unità codicologica, qualora siano cartacei. Un thesaurus permette di selezionare tra:
 * _---_ (per i manoscritti membranacei);
 * _in-folio_;
 * _in-4°_;
