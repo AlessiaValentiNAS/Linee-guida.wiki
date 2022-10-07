@@ -48,7 +48,7 @@ La compilazione del campo è facoltativa.
 ### Description
 Permette di fornire una sommaria descrizione della legatura. 
 
-🚧 È possibile segnalare la tipologia della decorazione e la presenza del titolo o di altre indicazioni (manoscritte o a stampa) impresse sul materiale di copertura. Indicare il materiale e la datazione approssimativa di guardie e risguardie. In caso di restauro, si indica in maniera generica la tipologia dell’intervento (ex. legatura di restauro con reimpiego della coperta in marocchino) e l’anno dello stesso, rimandando alla sezione Storia del codice per una descrizione più dettagliata.
+È possibile descrivere la decorazione e segnalare la presenza del titolo o di altre indicazioni (manoscritte o a stampa) impresse sul materiale di copertura. Indicare il materiale ed eventualmente la datazione approssimativa delle controguardie. 🚧 In caso di restauro, si indica in maniera generica la tipologia dell’intervento (ex. legatura di restauro con reimpiego della coperta in marocchino) e l’anno dello stesso, rimandando alla sezione Storia del codice per una descrizione più dettagliata.
 🚧 altre info su Assunti
 
 La compilazione del campo è facoltativa.
