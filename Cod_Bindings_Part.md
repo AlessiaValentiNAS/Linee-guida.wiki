@@ -10,31 +10,31 @@ Per ogni legatura è creato un elemento _binding_ mediante [[editor|Editor_Brick
 
 ### Tag
 Permette di indicare se l'elemento aggiunto corrisponde alla legatura attuale, a una legatura precedente, oppure se il manoscritto è privo di legatura. Selezionare una voce dal thesaurus:
-* attuale;
-* precedente;
-* assente.
+* attuale
+* precedente
+* assente
 
 La compilazione del campo è facoltativa. Se non specificato la segnatura inserita sarà interpretata come quella attuale.
 
 ### Cover
 Permette di indicare il materiale di copertura. Selezionare una voce dal thesaurus::
-* --- (per legatura assente);
-* pelle;
-* cuoio;
-* membrana;
-* velluto;
-* tessuto;
-* carta;
-* altro.
+* --- (per legatura assente)
+* pelle
+* cuoio
+* membrana
+* velluto
+* tessuto
+* carta
+* altro
 
 La compilazione del campo è obbligatoria.
 
 ### Board
 Permette di indicare il materiale del supporto. Selezionare una voce dal thesaurus::
-* --- (per legatura assente);
-* legno;
-* cartone;
-* altro.
+* --- (per legatura assente)
+* legno
+* cartone
+* altro
 
 La compilazione del campo è obbligatoria.
 
