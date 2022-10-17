@@ -1,5 +1,5 @@
 # Cod Bindings Part
-_Cod Bindings Part_ permette di descrivere la legatura corrente del manoscritto. La parte consente, inoltre, di registrare eventuali legature precedenti, quando note, o di indicare l'assenza di legatura.
+_Cod Bindings Part_ permette di descrivere la legatura corrente del manoscritto. La parte consente, inoltre, di registrare eventuali legature precedenti, quando note, o di indicare l'assenza di legatura. In quest'ultimo caso, occorre creare comunque un elemento _binding_ e compilare i campi come specificato di seguito.
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codbindingspart]].
 
@@ -9,32 +9,32 @@ Per aggiungere la parte, selezionare **_bindings_** dal menu a tendina, quindi c
 Per ogni legatura è creato un elemento _binding_ mediante [[editor|Editor_Brick]].
 
 ### Tag
-Permette di indicare se l'elemento aggiunto corrisponde alla legatura attuale, a una legatura precedente, oppure se il manoscritto è privo di legatura. Dal thesaurus è possibile selezionare:
-* _attuale_;
-* _precedente_;
-* _assente_.
+Permette di indicare se l'elemento aggiunto corrisponde alla legatura attuale, a una legatura precedente, oppure se il manoscritto è privo di legatura. Selezionare una voce dal thesaurus:
+* attuale;
+* precedente;
+* assente.
 
 La compilazione del campo è facoltativa. Se non specificato la segnatura inserita sarà interpretata come quella attuale.
 
 ### Cover
-Permette di indicare il materiale di copertura. Dal thesaurus è possibile selezionare:
-* _---_ (selezionare sempre in caso di legatura con _tag_ = _assente_);
-* _pelle_;
-* _cuoio_;
-* _membrana_;
-* _velluto_;
-* _tessuto_;
-* _carta_;
-* _altro_.
+Permette di indicare il materiale di copertura. Selezionare una voce dal thesaurus::
+* --- (per legatura assente);
+* pelle;
+* cuoio;
+* membrana;
+* velluto;
+* tessuto;
+* carta;
+* altro.
 
 La compilazione del campo è obbligatoria.
 
 ### Board
-Permette di indicare il materiale del supporto. Dal thesaurus è possibile selezionare:
-* _---_ (selezionare sempre in caso di legatura con _tag_ = _assente_);
-* _legno_;
-* _cartone_;
-* _altro_.
+Permette di indicare il materiale del supporto. Selezionare una voce dal thesaurus::
+* --- (per legatura assente);
+* legno;
+* cartone;
+* altro.
 
 La compilazione del campo è obbligatoria.
 
@@ -48,15 +48,14 @@ La compilazione del campo è facoltativa.
 ### Description
 Permette di fornire una sommaria descrizione della legatura. 
 
-È possibile descrivere la decorazione e segnalare la presenza del titolo o di altre indicazioni (manoscritte o a stampa) impresse sul materiale di copertura. Indicare il materiale ed eventualmente la datazione approssimativa delle controguardie. 🚧 In caso di restauro, si indica in maniera generica la tipologia dell’intervento (ex. legatura di restauro con reimpiego della coperta in marocchino) e l’anno dello stesso, rimandando alla sezione Storia del codice per una descrizione più dettagliata.
-🚧 altre info su Assunti
+È possibile: descrivere dettagliatamente la legatura, specificando numero di nervi, cucitura, supporti della cucitura, presenza capitelli, presenza di tagli rifilati, colorati o decorati; descrivere la decorazione; segnalare la presenza del titolo o di altre indicazioni (manoscritte o a stampa) presenti sul materiale di copertura; indicare il materiale ed eventualmente la datazione approssimativa delle controguardie; in caso di restauro, indicare in maniera generica la tipologia dell’intervento (es. legatura di restauro con reimpiego della coperta) e l’anno dello stesso (🚧 eventuale rimando a Events: restauro)
 
 La compilazione del campo è facoltativa.
 
 ### Chronotope
 Permette di indicare la data e il luogo della legatura secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
-La compilazione del campo è obbligatoria.
+La compilazione del campo è obbligatoria relativamente alla datazione.
 
 ## Save ⚠️ 
 
