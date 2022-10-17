@@ -54,11 +54,18 @@ La compilazione del campo è obbligatoria.
 Permette di inserire il numero di linee e di righe della pagina. 
 
 Per creare un nuovo elemento cliccare _+add count_. Ogni _count_ è provvisto di: 
-* _ID_, che permette di assegnare un’etichetta al valore misurato (utilizzare l'etichetta "rr" per righe e "ll" per linee); 
-* _value_, che indica il valore misurato; 
-* _note_, per eventuali precisazioni.
+* _ID_: compilare con "rr." per le righe o "ll." per le linee;
+* _value_: indicare il valore misurato; 
+* _tag_: selezionare "righe" o "linee";
+* _note_: eventuali precisazioni (🚧 ad es. per linee variabili: allegare foto con esempi).
 
-La compilazione del campo è facoltativa.
+🚧
+Si registrano di norma i valori riscontrati sulla carta _sample_.  
+Se tali valori non sono rappresentativi della prassi osservata dal copista nel _range_ di carte del _layout_ in oggetto (perché ad esempio le righe finali sono lasciate vuote dopo la fine di un testo), è necessario creare ulteriori elementi _count_ con _ID_ "rr.range" o "ll.range" per esprimere il numero di righe o di linee generalmente utilizzate per quel _layout_.  
+Valutare se per sezioni fortemente irregolari, aggiungere ala notazione "ll." derivante dal sample, la notazione del minimo e del massimo di linee utilizzate (chiamandole "ll.range.min" o "ll.range.max") oppure (soluzione preferibile per semplicità) limitarsi a una segnalazione dell'irregolarità nel campo _note_ relativo a "ll.".
+🚧
+
+La compilazione del campo è facoltativa, ma fortemente raccomandata.
 
 ### Layout formula
 Permette di esprimere le dimensioni della pagina e dello specchio di scrittura secondo le convenzioni correnti. Tutte le misure, rilevate nella carta _sample_, sono espresse in millimetri; le misure dell’altezza sono rilevate lungo la giustificazione interna, quelle della larghezza lungo la rettrice di testa; per una corretta misurazione è opportuno non spostare lo strumento, ma rilevare le scansioni interne, procedendo per sottrazione.
@@ -95,14 +102,14 @@ La compilazione del campo è obbligatoria. Ove la sintassi non sia rispettata, n
 Permette di visualizzare graficamente lo schema di impaginato inserito attraverso _layout formula_.
 
 ### Dimensions 
-Rappresenta i singoli valori inseriti attraverso _layout formula_. 
+La sezione viene compilata automaticamente attraverso l'inserimento di _layout formula_: gli _ID_ sono creati automaticamente e l’unità di misura è espressa in millimetri. 
 
-Ogni elemento è provvisto di: 
-* _ID_: l'identificativo della dimensione misurata, automaticamente determinato in base alla sintassi della formula; 
-* _value_: indica il valore misurato; 
-* _unit_: indica l’unità di misura prescelta, automaticamente impostata come “mm”. 
+Ogni elemento _dimension_ è provvisto di: 
+* _ID_: identificativo della dimensione misurata, automaticamente determinato in base alla sintassi della formula; 
+* _value_: valore misurato; 
+* _unit_: unità di misura prescelta, automaticamente impostata come “mm”. 
 
-La sezione dimensions può essere compilata automaticamente attraverso l’inserimento di layout formula: in questo caso gli _ID_ sono creati automaticamente e l’unità di misura è espressa in millimetri. È possibile modificare il valore dei singoli elementi ed aggiornare conseguentemente la formula cliccando, all’interno del campo layout formula, il tasto _update formula_. 
+È possibile modificare il valore dei singoli elementi ed aggiornare conseguentemente la formula cliccando, all’interno del campo _layout formula_, il tasto _update formula_. 
 
 
 ### Note
