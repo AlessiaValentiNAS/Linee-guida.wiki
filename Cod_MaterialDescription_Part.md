@@ -24,9 +24,9 @@ La compilazione del campo è facoltativa.
 
 ### Material
 Permette di indicare la materia scrittoria del manoscritto o dell'unità codicologica. Selezionare una voce dal thesaurus:
-* membr.: per manoscritti membranacei o unità codicologiche membranacee;
-* cart.: per manoscritti cartacei o unità codicologiche cartacee;
-* misto: per manoscritti o unità codicologiche in cui si riscontra la presenza sia di fogli cartacei che membranacei;
+* membr. (per manoscritti membranacei/unità codicologiche membranacee)
+* cart. (per manoscritti cartacei/unità codicologiche cartacee)
+* misto (per manoscritti/unità codicologiche con fogli cartacei e membranacei)
 
 La compilazione del campo è obbligatoria.
 
@@ -37,22 +37,22 @@ La compilazione del campo è riservata ai manoscritti membranacei.
 
 ### Format
 Permette di indicare il formato del manoscritto o dell'unità codicologica, qualora siano cartacei. Selezionare una voce dal thesaurus:
-* --- (per i manoscritti membranacei);
-* in-folio;
-* in-4°;
-* in-8°;
-* in-16°;
-* altro.
+* --- (per i manoscritti membranacei)
+* in-folio
+* in-4°
+* in-8°
+* in-16°
+* altro
 
 La compilazione del campo è obbligatoria.
 
 ### State
 Permette di indicare lo stato di conservazione del manoscritto o dell'unità codicologica. Selezionare una voce dal thesaurus:
-* ottimo;
-* buono;
-* discreto;
-* precario;
-* pessimo.
+* ottimo
+* buono
+* discreto
+* precario
+* pessimo
 
 La compilazione del campo è obbligatoria.
 
