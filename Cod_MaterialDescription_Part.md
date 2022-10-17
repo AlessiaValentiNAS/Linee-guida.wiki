@@ -66,11 +66,13 @@ La compilazione del campo è obbligatoria.
 ### Chronotopes
 Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
-⚠️ Per manoscritti datati indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella [[sezione Subscriptions di Cod Hands Part|inserisci link a sezione Subscriptions]].
+⚠️ Per manoscritti datati indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella [[sezione Subscriptions di Cod Hands Part|Cod_Hands_Part###Subscriptions]].
 
-🚧 Per specifiche sul luogo vedi vecchie LG; per tassonomia localizzazioni decidi e intervieni su Asserted Chronotope
+🚧 Per specifiche sul luogo vedi vecchie LG; per tassonomia localizzazioni decidi e intervieni direttamente in capitolo dedicato a Asserted Chronotope
 
-La compilazione del campo è obbligatoria.
+La compilazione del campo è obbligatoria.  
+🚧 Per il luogo vedi postilla sopra.  
+Per la data, in mancanza di indicazione cronologica più specifica, utilizzare datazioni al secolo.
 
 ### Note
 Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli. In questo campo è possibile segnalare l’eventuale presenza di carte danneggiate (con indicazione della posizione e della tipologia del danneggiamento) e di eventuali carte sciolte.
