@@ -24,14 +24,14 @@ Permette di indicare l'intervallo di carte che presentano lo schema di impaginat
 La compilazione del campo è obbligatoria.
 
 ### Ruling
-Permette di indicare la tecnica di rigatura utilizzata per tracciare lo schema di impaginato. Il thesaurus permette di selezionare tra:
-* _---_ (non individuabile);
-* _a secco_;
-* _a colore_;
-* _a mina di piombo_;
-* _a inchiostro_;
-* _per piegatura_;
-* _altro_.
+Permette di indicare la tecnica di rigatura utilizzata per tracciare lo schema di impaginato. Selezionare una voce dal thesaurus:
+* --- (non individuabile)
+* a secco
+* a colore
+* a mina di piombo
+* a inchiostro
+* per piegatura
+* altro
 
 La compilazione del campo è facoltativa.
 
