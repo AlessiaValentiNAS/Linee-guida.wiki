@@ -21,7 +21,7 @@ Per ogni **locus** inserito è necessario **salvare** cliccando sul tasto di spu
 Campo **obbligatorio**.
 
 Il campo **citation** permette di fornire l'indicazione topografica del locus che si intende registrare.  
-L'indicazione è costituita dal numero d’ordine delcomponimento seguito dal numero di verso, separati, senza spaziatura, da un punto. Un thesaurus permette la selezione tra una lista predefinita di loci critici.
+L'indicazione è costituita dal numero d’ordine del componimento seguito dal numero di verso, separati, senza spaziatura, da un punto. Un thesaurus permette la selezione tra una lista predefinita di loci critici.
 
 Si presenta di seguito l'elenco dei loci, affiancati dalla lezione critica (secondo il testo 🚧 Contini):
 
