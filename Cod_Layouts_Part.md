@@ -74,25 +74,24 @@ La formula è introdotta dalle misure dell’altezza moltiplicata per la larghez
 
 Si dà la seguente formula esemplificativa, dove sono espressi tutti valori possibili di una carta impaginata su due colonne (i valori sottolineati sono alternativi, quelli in grassetto obbligatori):
 
-“**240** × **150** = **30** / <u>5 [ 5</u>/ **170** / <u>5] 5</u>/ **40** × **15** / <u>5 [5</u> / **50** / 5<u>\*</u> (20) 5<u>\*</u> / 40 / <u>5] 5</u> / **15**”
-
-       - “240 × 150 =”: altezza e larghezza della pagina;
-       - “30 / 5 [ 5/ 170 / 5] 5/ 40”: misure relative all’altezza, ove:
-              - “30” rappresenta il valore del margine superiore, obbligatorio; 
-              - “/5” e “[5/”, non obbligatori e alternativi, indicano la riga di testa, vuota o con scrittura; 
-              - “170” indica lo specchio di scrittura, obbligatorio; 
-              - “/5]” e “5/”, non obbligatori e alternativi, indicano la riga di piede, vuota o con scrittura; 
-              - “40” indica il margine inferiore, obbligatorio;
-       - “15 / 5 [5 / 50 / 5* (20) 5* / 40 / 5] 5 / 15”: misure relative alla larghezza, ove: 
-              - “15” indica il margine sinistro, obbligatorio; 
-              - “/5” e “[5/”, non obbligatori e alternativi, indicano il colonnino sinistro, vuoto o con scrittura; 
-              - “50” indica lo specchio di scrittura dell’unica colonna o della prima colonna in manoscritto a due colonne, obbligatorio; 
-              - “/ 5” o “/ 5*”, non obbligatori e alternativi, indicano il colonnino sinistro, con scrittura o vuoto; 
-              - “(20)” indica l’intercolumnio in un manoscritto a due colonne; 
-              - “5/” o “5*/” , non obbligatori e alternativi, indicano il colonnino sinistro della seconda colonna, con scrittura o vuoto; 
-              - “40” indica lo specchio di scrittura della seconda colonna; 
-              - “/5]” e “5/”, non obbligatori e alternativi, indicano il colonnino destro della seconda colonna, con scrittura o vuoto; 
-              - “15” indica il margine destro, obbligatorio.
+> “**240** × **150** = **30** / <u>5 [ 5</u>/ **170** / <u>5] 5</u>/ **40** × **15** / <u>5 [5</u> / **50** / 5<u>\*</u> (20) 5<u>\*</u> / 40 / <u>5] 5</u> / **15**”  
+>       - “240 × 150 =”: altezza e larghezza della pagina;  
+>      - “30 / 5 [ 5/ 170 / 5] 5/ 40”: misure relative all’altezza, ove:  
+>              - “30” rappresenta il valore del margine superiore, obbligatorio;   
+>              - “/5” e “[5/”, non obbligatori e alternativi, indicano la riga di testa, vuota o con scrittura;   
+>              - “170” indica lo specchio di scrittura, obbligatorio;   
+>              - “/5]” e “5/”, non obbligatori e alternativi, indicano la riga di piede, vuota o con scrittura;   
+>              - “40” indica il margine inferiore, obbligatorio;  
+>       - “15 / 5 [5 / 50 / 5* (20) 5* / 40 / 5] 5 / 15”: misure relative alla larghezza, ove:   
+>              - “15” indica il margine sinistro, obbligatorio;   
+>              - “/5” e “[5/”, non obbligatori e alternativi, indicano il colonnino sinistro, vuoto o con scrittura;   
+>              - “50” indica lo specchio di scrittura dell’unica colonna o della prima colonna in manoscritto a due colonne, obbligatorio;   
+>              - “/ 5” o “/ 5*”, non obbligatori e alternativi, indicano il colonnino sinistro, con scrittura o vuoto;   
+>              - “(20)” indica l’intercolumnio in un manoscritto a due colonne;   
+>              - “5/” o “5*/” , non obbligatori e alternativi, indicano il colonnino sinistro della seconda colonna, con scrittura o vuoto;   
+>              - “40” indica lo specchio di scrittura della seconda colonna;   
+>              - “/5]” e “5/”, non obbligatori e alternativi, indicano il colonnino destro della seconda colonna, con scrittura o vuoto;   
+>              - “15” indica il margine destro, obbligatorio.
 
 Una volta inserita la formula è necessario cliccare sul tasto di spunta blu _apply formula_: tutti i valori inseriti compariranno in _dimensions_ sotto i rispettivi ID.
 
