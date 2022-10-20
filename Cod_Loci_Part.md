@@ -1,10 +1,10 @@
 # Loci Part [loci]
-**Loci Part** permette di registrare la lezione dei loci critici relativi alla tradizione dei Rerum vulgarium fragmenta. 
+**Loci Part** permette di registrare la lezione di alcuni _loci critici_ relativi alla tradizione dei _Rerum vulgarium fragmenta_ individuati da ITINERA. 
 Per ogni luogo critico sono registrati:
 * l'indicazione del numero d'ordine del componimento e il numero di verso;
 * l'indicazione della collocazione sul codice (carta e linea);
 * la trascrizione integrale della lezione;
-* una riproduzione della carta corrispondente.
+* l'eventuale riproduzione fotografica della carta corrispondente.
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-itinera#codlocipart]].
 
@@ -17,13 +17,15 @@ Per ogni **locus** inserito è necessario **salvare** cliccando sul tasto di spu
 
 ## Locus
 
+Per ogni luogo critico attestato dal testimone è creato un elemento _locus_, che deve essere compilato come di seguito.
+
+
 ### Citation
-Campo **obbligatorio**.
 
-Il campo **citation** permette di fornire l'indicazione topografica del locus che si intende registrare.  
-L'indicazione è costituita dal numero d’ordine del componimento seguito dal numero di verso, separati, senza spaziatura, da un punto. Un thesaurus permette la selezione tra una lista predefinita di loci critici.
+Permette di fornire l'indicazione topografica del luogo critico che si intende registrare. L'indicazione è costituita dal numero d’ordine del componimento seguito dal numero di verso.  
+È possibile selezionare ogni singolo luogo critico da una lista predefinita. 
 
-Si presenta di seguito l'elenco dei loci, affiancati dalla lezione critica (secondo il testo 🚧 Contini):
+Si fornisce qui di seguito, insieme all'indicazione dei _loci_, il relativo testo critico per agevolare la corretta individuazione dei passi.
 
 * 53.86: Fortuna ingiurïosa non contrasti
 * 53.106: ti chier mercé da tutti sette i colli
@@ -50,39 +52,50 @@ Si presenta di seguito l'elenco dei loci, affiancati dalla lezione critica (seco
 * 363.4: spenti son i miei lauri, or querce et olmi
 * 363.7: i miei penser’, né chi li agghiacci et scaldi
 
+La compilazione del campo è obbligatoria.
 
-### Range
-Campo **obbligatorio**.
+### Location
 
-Il campo **range** permette di indicare la collocazione del locus nel codice secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
-Occorre indicare carta, facciata, colonna (ove pertinente), riga corrispondenti al luogo critico.
+Permette di indicare la collocazione del _locus_ nel codice secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Occorre indicare carta, facciata, colonna (ove pertinente) e riga [🚧 verificare].
 
+La compilazione del campo è obbligatoria.
 
 ### Text
-Campo **obbligatorio**.
 
-Il campo **text** permette di inserire la lezione del manoscritto relativa al luogo critico.
+Permette di inserire la lezione del manoscritto relativa al luogo critico.
 
-> 🚧  Aggiungere esclusivamente i loci critici che presentano lezioni divergenti in modo sostanziale dal testo base (si escludono dunque i casi di variabilità ortografica). 
-> Nel campo text si riporta la lezione del testimone in trascrizione interpretativa, secondo i seguenti criteri:  
-> * divisione delle parole;  
+🚧 🌵 
+**Si registrano**:
+-luogo critico con varianti: trascrivi verso;  
+-luogo critico senza varianti: inserisci "="; NB: ricadono sotto questa fattispecie i casi di mera variabilità ortografica.   
+-componimento presente con lacuna in corrispondenza del luogo critico: "-";    
+**Non si registrano:**  
+-componimenti assenti.
+
+**Norme di trascrizione**:  
+> Nel campo text si riporta la lezione del testimone in trascrizione semidiplomatica, secondo i seguenti criteri:  
+> * divisione delle parole secondo l'uso moderno;  
 > * introduzione di segni diacritici (accenti, apostrofi) secondo l’uso moderno;   
 > * scioglimento delle abbreviazioni senza ricorso alle parentesi tonde;  
-> * maiuscole e minuscole secondo l’uso moderno (per quanto riguarda le entità personificate, ad es. 102.6: Fortuna, e le maiuscole ad inizio verso, ad es. 53.86, 70.10, etc., ci si attiene all’uso del testo base); 🚧  [o trascrivere tutto minuscolo, per semplificare?]
 > * distinzione tra _u_ e _v_ secondo l’uso moderno;
 > * unica forma breve di _-i_;
-> * mantenimento delle particolarità grafiche del testimone (es. _h_ etimologiche, nessi _-ct-_, _-pt-_, grafie _-ngn-_, _-lgl-_, _-ch-_, _x_, _ç_, etc.); 🚧  [compromette forse l’interrogabilità, ma normalizzare in questi casi è rischioso; bisogna capire come funzionerà il motore di ricerca]
-> * l’eventuale presenza di punteggiatura o di segni diacritici nel testimone non è riportata.
+> * mantenimento delle particolarità grafiche del testimone (es. _h_ etimologiche, nessi _-ct-_, _-pt-_, grafie _-ngn-_, _-lgl-_, _-ch-_, _x_, _ç_, etc.);
+> * non riportare l’eventuale presenza di segni diacritici e di punteggiatura del testimone;
+> * non utilizzare maiuscole.
 
+**Note** 🚧 CAMPO DA CREARE 🚧
 > Rappresentano casi particolari: 🚧 [tutte le soluzioni di seguito potrebbero compromettere l’interrogabilità (e sollecitare l’arbitrio dei compilatori); occorre capire come è meglio comportarsi, anche in base al funzionamento del motore di ricerca]
 > * se il componimento relativo a un locus è assente nel testimone, il locus non viene registrato; se invece il testo è presente ma il verso corrispondente al locus è assente, il locus è registrato e nel campo text si inserisce la dicitura “[vacat]”; 
 > * in presenza di guasti materiali che compromettano la leggibilità del verso o di parte del verso corrispondente al locus, nel campo text la parte illeggibile si indica con […]; se è possibile integrare le lettere mancanti per congettura si indichino tra parentesi quadre; [forse si rischia di sollecitare l’arbitrio dei compilatori, ma nel caso di integrazioni ovvie potrebbe essere meglio dare la lezione ricostruita]
 > * in presenza di interventi correttori del copista come rasure, cancellature, lettere soprascritte, nel campo text si trascrive la lezione risultante dall’intervento e di seguito, tra parentesi quadre, la lezione precedente e la natura dell’intervento, ad esempio: “Fortuna ingiuriosa non contrasti [‘Furtuna’ con ‘o’ spscr. ???]”.
 > * in presenza di postille che trasmettono varianti rispetto alla lezione presente a testo, nel campo text si trascrive la lezione a testo e di seguito, tra parentesi quadre, la variante, la posizione, la tipologia di richiamo, la mano responsabile, in questo modo: lezione testimone [‘variante’, posizione, richiamo, mano], ad esempio: “facti son i miei lauri or querce et olmi [‘spenti’, in margine, con segno di richiamo e introdotto da ‘al(iter)’, di mano sec. XVI (mano b)]”.
 > * le lezioni in cui sono presenti realizzazioni agrammaticali sono trascritte in forma diplomatica; in particolare, le lezioni relative al locus 70.10 vanno sempre trascritte in forma diplomatica. 
+🚧
 
+La compilazione del campo è obbligatoria.
 
-***
 ### Images
-Per inserire un'immagine della carta del codice che trasmette il locus, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-***
+Per inserire un'immagine della carta del codice che trasmette il _locus_, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+
+La compilazione del campo è facoltativa.
