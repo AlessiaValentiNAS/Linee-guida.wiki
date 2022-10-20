@@ -188,7 +188,7 @@ Per i testi inserire le seguenti etichette:
 
 Inserire la segnatura del codice nella forma riportata nel **repository dei manoscritti Itinera** (in allestimento). Il titolo coincide con la segnatura del codice per esteso, i cui elementi sono separati da **virgola**:
 
-**Città, Biblioteca (nome ufficiale), fondo, collocazione**
+**Città, Biblioteca (nome ufficiale), fondo e collocazione**
 
 La collocazione non è mai preceduta dall’indicazione 'ms.' o 'cod.', a meno che tali sigle siano previste dalla segnatura ufficiale del codice. 
 
