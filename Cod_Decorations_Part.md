@@ -105,6 +105,7 @@ L'elemento è replicabile.
 
 
 #### Pagina incipitaria
+Permette di descrivere la pagina incipitaria o eventuali pagine decorate assimilabili a pagine incipitarie nella loro interezza [...] 
 
 ##### General
 
