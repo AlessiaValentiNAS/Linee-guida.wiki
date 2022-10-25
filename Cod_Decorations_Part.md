@@ -58,7 +58,7 @@ Permette di attribuire un nome convenzionale al realizzatore.
 #### Ids
 Permette di collegare la scheda con eventuali risorse esterne dedicate al realizzatore (ad es. VIAF, DBI), secondo il modello [[External IDs|External_IDs_Part]].
 
-🚧 Dal momento che i decoratori non sono oggetto di studio specifico da parte di Itinera, solo in numerati casi sarà loro dedicato un Item Person apposito; negli altri casi, se una risorsa esterna a Itinera contiene informazione specifiche sul realizzatore della decorazione, si rimanda ad esse tramite External Id.
+🚧 Dal momento che i decoratori non sono oggetto di studio specifico da parte di Itinera, solo in numerati casi sarà loro dedicato un Item Person apposito; negli altri casi, se una risorsa esterna a Itinera contiene informazione specifiche sul realizzatore della decorazione, si rimanda ad esse tramite External Id. [SG: sposterei questa parte più in alto, sotto EID]
 
 #### Element keys
 Permette di attribuire al realizzatore uno specifico elemento decorativo, utilizzando la _key_ inserita nell' _element_ interessato (cfr. infra).
