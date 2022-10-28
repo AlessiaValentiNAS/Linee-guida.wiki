@@ -68,9 +68,9 @@ L'elemento è replicabile.
 
 #### Type
 Permette di indicare, attraverso un _thesaurus_, se la decorazione è stata realizzata da:
-* _miniatore_;
-* _bottega_;
-* _altro_.
+* miniatore
+* bottega
+* altro
 
 La compilazione del campo è obbligatoria.
 
