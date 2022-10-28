@@ -1,47 +1,70 @@
 # Cod Decorations Part
-_Cod Decorations Part_ permette di descrivere l'apparato decorativo del manoscritto.  
+**Decorations Part** permette di descrivere la decorazione del manoscritto.  
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#coddecorationspart]].
 
-Per aggiungere la parte, selezionare **_decorations_** dal menu a tendina, quindi cliccare su **_add part_**. 
+Per aggiungere la parte, selezionare **_decorations_** dal menu a tendina, quindi cliccare sul comando **_add part_**. 
 
 ## Decoration 
 Per ogni apparato decorativo unitario è creato un elemento _decoration_ mediante un [[editor|Editor_Brick]].
 
-⚠️ Per ogni elemento _decoration_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+> Con "apparato decorativo unitario" si intende una serie di elementi decorativi eseguiti nell'ambito di una campagna di decorazione che si suppone essere stata realizzata nello stesso luogo, tempo e secondo un progetto unitario.
 
-Creando un elemento _decoration_ si accede a una schermata introduttiva dove è possibile in primo luogo assegnare un'identificativo univoco e un nome convenzionale all'apparato decorativo mano attraverso, rispettivamente, i campi _id_ e _name_.
-🚧 La scelta dell'identificativo deve tenere conto delle regole generali di composizione degli id (questo è id, quindi unico solo nella parte); il name è arbitrario e human friendly. In ogni caso si usano nomi convenzionali "dec1".
+⚠️ Per ogni elemento _decoration_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
-Il campo _features_ permette di segnalare, spuntando le caselle del _thesaurus_ a scelta multipla, se la decorazione è:
+Creando un elemento _decoration_ si accede a una schermata da cui è possibile compilare i seguenti campi e sezioni:
 
-* _non originale_;
-* _incompleta_.
+* ID
+* Name
+* Features
+* Chronotopes
+* References
+* Artists
+* Elements 
 
-Dalla schermata introduttiva si può accedere poi alle sottosezioni _chronotopes_, _references_, _artists_ ed _elements_.
+
+### ID
+Permette di attribuire un identificativo convenzionale all'apparato decorativo (_decoration_), che può essere richiamato in altre sezioni descrittive (_parts_) dell' _item_.
+Per ogni apparato decorativo utilizzare la formula convenzionale "dec" seguita senza spazi da un numero progressivo (es. "dec1", "dec2", etc.).  
+
+La compilazione del campo è obbligatoria.
+
+
+### Name
+Permette di attribuire un nome all'apparato decorativo. Compilare il campo ripetendo l'ID, a meno che non sia possibile indicare una denominazione convenzionalmente utilizzata negli studi (es. 🚧 )
+
+
+### Features
+Se la decorazione è stata eseguita al di fuori del progetto originario del codice spuntare la casella _non originale_.
+Se la decorazione è incompleta spuntare la casella _incompleta_.
+
+Ulteriori precisazioni possono essere espresse nel campo _note_.
+
 
 ### Chronotopes
-Permette di indicare data e luogo di produzione dell'apparato decorativo, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
+Permette di indicare data e luogo di produzione dell'apparato decorativo, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
-La compilazione del campo è 🚧 obbligatoria (anche solo indicando una data al secolo).
+La compilazione del campo è obbligatoria.
+🚧 Per il luogo vedi postilla [TASSONOMIE]
+Per la data, in mancanza di indicazione cronologica più specifica, utilizzare datazioni al secolo. 
 
-⚠️ Per ogni elemento _chronotope_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+⚠️ Per ogni elemento _chronotope_ inserito è necessario salvare cliccando sul comando di spunta blu.
+
 
 ### References
-Permette di registrare l'eventuale bibliografia relativa all'apparato decorativo.   
+Permette di registrare l'eventuale bibliografia relativa all'apparato decorativo, secondo le norme definite per [[bibliography|bibliography]].
 
-L'elemento è replicabile per ogni voce bibliografica. 
+La compilazione del campo è facoltativa.
 
-⚠️ Per ogni elemento _reference_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+⚠️ Per ogni elemento _reference_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
-La sezione è compilata secondo le norme definite per [[bibliography|bibliography]].
 
 ### Artist
-Permette di inserire informazioni sul responsabile (decoratore o bottega) dell'apparato decorativo.
+Permette di inserire informazioni sul responsabile (decoratore o bottega) dell'apparato decorativo (d'ora in avanti, per convenzione, "artista").
 
 L'elemento è replicabile. 
 
-⚠️ Per ogni elemento _artist_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+⚠️ Per ogni elemento _artist_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
 #### Type
 Permette di indicare, attraverso un _thesaurus_, se la decorazione è stata realizzata da:
@@ -49,33 +72,49 @@ Permette di indicare, attraverso un _thesaurus_, se la decorazione è stata real
 * _bottega_;
 * _altro_.
 
+La compilazione del campo è obbligatoria.
+
 #### EID
-Permette di attribuire un identificativo al realizzatore della decorazione, che può essere utilizzato per il collegamento con l'eventuale Item Person.
+Permette di attribuire un identificativo univoco all'artista [🌵 DEFINIRE CONVENZIONI EID 🌵 ], che può essere utilizzato per il collegamento con l'eventuale Item Person ad esso dedicato.
+Dal momento che i decoratori non sono oggetto di studio specifico da parte di Itinera, solo in numerati casi sarà loro dedicato un Item Person apposito; negli altri casi, se una risorsa esterna a Itinera contiene informazione specifiche sul realizzatore della decorazione, si rimanda ad esse tramite il campo Ids (vedi sotto).
+
+La compilazione del campo è facoltativa.
 
 #### Name
-Permette di attribuire un nome convenzionale al realizzatore.
+Permette di indicare il nome dell'artista.  
+Se si tratta di un miniatore noto, riportare nome e cognome o la denominazione convenzionalmente utilizzata negli studi. 
+Se si tratta di una bottega nota, riportare la denominazione convenzionalmente utilizzata negli studi. 
+Se l'artista non è noto, indicarlo mediante l'etichetta convenzionale "art" seguita da numero progressivo (es. "art1", "art2", etc.).
+
+La compilazione del campo è obbligatoria.
 
 #### Ids
-Permette di collegare la scheda con eventuali risorse esterne dedicate al realizzatore (ad es. VIAF, DBI), secondo il modello [[External IDs|External_IDs_Part]].
+Permette di collegare la scheda con eventuali risorse esterne dedicate all'artista (ad es. VIAF, DBI), secondo il modello [[External IDs|External_IDs_Part]].
 
-🚧 Dal momento che i decoratori non sono oggetto di studio specifico da parte di Itinera, solo in numerati casi sarà loro dedicato un Item Person apposito; negli altri casi, se una risorsa esterna a Itinera contiene informazione specifiche sul realizzatore della decorazione, si rimanda ad esse tramite External Id. [SG: sposterei questa parte più in alto, sotto EID]
+La compilazione del campo è facoltativa.
 
 #### Element keys
-Permette di attribuire al realizzatore uno specifico elemento decorativo, utilizzando la _key_ inserita nell' _element_ interessato (cfr. infra).
+Permette di attribuire al realizzatore uno specifico elemento decorativo, utilizzando la _key_ inserita nell' _element_ interessato (cfr. infra: 🚧 LINK INTRATESUTALE).
+
+La compilazione del campo è facoltativa.
 
 #### Note
-Raccoglie informazioni non esprimibili negli altri campi.
+Raccoglie informazioni relative all'artista non esprimibili negli altri campi.
+
+La compilazione del campo è facoltativa.
 
 #### Styles
-Permette di collegare il realizzatore della decorazione con un particolare stile decorativo o scuola.
+Permette di indicare un particolare stile decorativo o scuola a cui può essere ricondotto l'artista.  
+L'elemento è replicabile.  
+Per ogni stile decorativo / scuola possono essere compilati i seguenti campi:
 
-L'elemento è replicabile.
+* _Name_: inserire la denominazione convenzionalmente utilizzata negli studi;
+* _Chronotope_: permette di indicare l'epoca di attestazione dello stile, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
+* _Assertion_: permette di esprimere, secondo il modello [[Assertion|Assertion_Brick]], il grado di probabilità relativo all'appartenenza dell'artista allo stile indicato, e permette eventualmente di citare fonti a sostegno di tale ipotesi.
 
-⚠️ Per ogni elemento _style_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+⚠️ Per ogni elemento _style_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
-* _Name_: il nome dello stile decorativo;
-* _Chronotope_: permette di indicare l'epoca di fioritura dello stile indicato, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
-* _Assertion_: permette di indicare la probabilità e le fonti a sostegno dell'attribuzione dell'opera del realizzatore allo stile decorativo indicato, secondo il modello [[Assertion|Assertion_Brick]].
+La compilazione del campo è facoltativa.
 
 
 ### Elements
@@ -96,7 +135,7 @@ Il campo _type_ permette di selezionare tra:
 
 L'elemento è replicabile.
 
-⚠️ Per ogni elemento _element_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+⚠️ Per ogni elemento _element_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
 ⚠️  Ogni _element_ è provvisto dei campo _key_ e un campo _parentKey_. L'attribuzione di una _key_ permette di richiamare l'elemento prescelto. Sopra abbiamo visto che può essere richiamata nella sezione _artist_ per indicare che la responsabilità di un determinato realizzatore nell'esecuzione di un particolare elemento decorativo. Inoltre, attraverso il campo _parentKey_, è possibile indicare se un elemento già descritto costituisca il contenitori di un elemento di ordine minore.
      Ad es., una pagina incipitaria contenente un ornamentazione è normalmente descritta attraverso due elementi distinti: uno dedicato alla pagina incipitaria nel suo complesso, uno dedicato all'ornamentazione. Per indicare che l'ornamentazione fa parte del complesso decorativo della pagina incipitaria, nel campo _parentKey_ della decorazione è indicata la _key_ della pagina incipitaria.
@@ -1048,8 +1087,8 @@ La compilazione del campo è facoltativa.
 
 ## Save ⚠️ 
 
-Per ogni elemento _decoration_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+Per ogni elemento _decoration_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
-Cliccare sul tasto **_save_** per salvare la parte.
+Cliccare sul comando **_save_** per salvare la parte.
 La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
-Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
+Completato il salvataggio, cliccare sul comando **_Close_** per tornare alla schermata di riepilogo dell'item.
