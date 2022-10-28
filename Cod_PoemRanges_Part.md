@@ -10,7 +10,7 @@ La parte si articola in tre sezioni: ranges, layout, note.
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-itinera#codpoemrangespart]].
 
 ***
-Per aggiungere la **Poem Ranges Part**, selezionare **poem ranges** dal menu a tendina della scheda di riepilogo dell'item, quindi cliccare sul tasto **add part**.
+Per aggiungere la **Poem Ranges Part**, selezionare **poem ranges** dal menu a tendina della scheda di riepilogo dell'item, quindi cliccare sul comando **add part**.
 ***
 
 ## Ranges
@@ -37,22 +37,22 @@ Permette di registrare la sequenza dei componimenti quale è presentata dal test
 
 [INSERIRE ESEMPIO SCREENSHOT]
 
-Una volta inserita la sequenza dei componimenti, cliccare il tasto _add_ [ICONA] alla destra del campo.  
+Una volta inserita la sequenza dei componimenti, cliccare il comando _add_ [ICONA] alla destra del campo.  
 Al di sotto del campo comparirà l'elenco dei componimenti inseriti.  
 
 [INSERIRE STESSO ESEMPIO SCREENSHOT]
 
 Una volta inserita la sequenza, è possibile eventualmente aggiungere altri componimenti o intervalli di componimenti attraverso il campo _ranges_. Tali componimenti saranno aggiunti in coda alla sequenza già inserita.
 
-Dall'elenco dei componimenti inseriti è possibile, attraverso l' [[editor|Editor_Brick]], eliminare singoli componimenti o intervalli mediante il tasto _delete_ [ICONA], oppure modificarne l'ordine relativo mediante i tasti _move up_/_move down_ [ICONE].
+Dall'elenco dei componimenti inseriti è possibile, attraverso l' [[editor|Editor_Brick]], eliminare singoli componimenti o intervalli mediante il comando _delete_ [ICONA], oppure modificarne l'ordine relativo mediante i comandi _move up_/_move down_ [ICONE].
 
-Qualora lo si ritenga preferibile, è possibile procedere inserendo i componimenti e gli intervalli uno per volta nel campo _ranges_, ripetendo ogni volta l'operazione di aggiunta mediante il tasto _add_ [ICONA].
+Qualora lo si ritenga preferibile, è possibile procedere inserendo i componimenti e gli intervalli uno per volta nel campo _ranges_, ripetendo ogni volta l'operazione di aggiunta mediante il comando _add_ [ICONA].
 
-Il tasto _delete all ranges_ [ICONA] permette di eliminare l'intera sequenza inserita.
+Il comando _delete all ranges_ [ICONA] permette di eliminare l'intera sequenza inserita.
 
 La compilazione del campo è obbligatoria.
   
-## Layout 🚧 
+## Layouts 🚧 [VERIFICARE MODIFICHE DANIELE = 🌵]
 Permette di indicare la tipologia di impaginazione dei componimenti.
 
 Nella sezione vengono visualizzate celle numerate corrispondenti a ciascun componimento, secondo la selezione e l'ordine indicati precedentemente.
@@ -71,35 +71,45 @@ Il campo **layout** permette di indicare attraverso un 🌵 thesaurus gerarchico
 🌵 
 
 Per attribuire una tipologia di impaginazione, occorre selezionare i relativi componimenti.  
-!!!COME SELEZIONARE
-Attraverso il tasto _select all_ [ICONA] è possibile selezionare tutti i componimenti. 
 
-Occorre dunque selezionare i componimenti e attribuire loro un layout.  
-Alternativamente, possono essere selzionati manualmente. La seleziona manuale avviene in tre modi:
-* con click seleziona solo il poem cliccato;
-* con shift + click se non c'e' nulla di selezionato come sopra; altrimenti aggiunge alla selezione un range dal piu' vicino a quello cliccato, privilegiando quelli a dx del click;
-* con ctrl + click seleziona in aggiunta all'esistente.
-I componimenti possono essere selezionati automaticamente per genere metrico utilizzando il campo **presets** che funziona come filtro.  
+La **selezione** dei componimenti può essere effettuata secondo diverse modalità:
 
-Nella casella di ogni componimento è inoltre possibile aggiungere un nota premendo il tasto edit.
+* per selezionare tutti i componimenti, utilizzare il comando_select all_ [ICONA];
+* per selezionare un singolo componimento, utilizzare il comando_select this layout_ [ICONA], presente all'interno di ogni singola cella;
+* per selezionare un intervallo continuo di componimenti, tenendo premuto il tasto _shift_, selezionare la prima e l'ultima cella dell'intervallo;
+* per selezionare una serie discontinua di componimenti, tenendo premuto il tasto _ctrl_ [🌵 con Mac utilizzare il tasto XXX? 🌵], selezionare le relative celle;
+* per selezionare i componimenti in base al genere metrico (sonetto, canzone, ballata, madrigale, sestina), selezionare dal campo _presets_, attraverso thesaurus, il genere metrico desiderato;
+* per deselezionare tutti i componimenti, utilizzare il comando _deselect all_ [ICONA]; 
+* per deselezionare un singolo componimento, utilizzare il comando _clear this layout_ [ICONA], presente all'interno di ogni singola cella.
 
-!!!COME APPLICARE
+Per l' **attribuzione** di un tipo di impaginazione al componimento o ai componimenti selezionati, scegliere un'opzione dal thesaurus _layout_.  
+Ad ogni selezione può essere attribuito un solo _layout_; se il testimone presenta più tipologie di impaginazione, è necessario ripetere la procedura di selezione e attribuzione più volte.  
+**Nb**. Dopo ogni attribuzione della tipologia di impaginazione alla selezione di componimenti, è necessario deselezionare tutti i componimenti prima di procedere a una nuova selezione.  
 
-!!!RICORDARSI DI DESELEZIONARE PER NUOVA APPLICAZIONE
+Per **eliminare** tutte le impaginazioni inserite, selezionare tutti i componimenti attraverso il comando _select all_ e scegliere l'opzione "---" dal thesaurus di _layout_.
 
-!!!COME CANCELLARE (TUTTO): selezionare (tutto) e "---"
+È possibile aggiungere un **nota** relativa all'impaginazione di un singolo componimento attraverso il comando _edit_, presente all'interno delle celle (🚧 ad es. se l'impaginazione cambia all'interno di un singolo componimento).
 
-La compilazione del campo è obbligatoria???
+La compilazione della sezione _layouts_ è obbligatoria per le descrizioni analitiche.
+
 
 ## Note
 
-Il campo **note**, che consiste in una stringa di testo libero, può essere utilizzato per fornire informazioni aggiuntive rispetto ai dati inseriti nella parte, 🚧 ad es. per l’inserimento di materiale non petrarchesco o di poesie di corrispondenti all’interno della sequenza di testi dei Rvf; la segnalazione di trascrizioni interrotte; l’eventuale dipendenza dell’ordine attuale dei componimenti da guasti materiali del codice, etc.
+### Tag
+Permette di indicare se la coincidenza tra fine componimento e fine pagina è:
+* rispettata
+* tendenzialmente rispettata
+* non rispettata
 
+La compilazione del campo è obbligatoria per le descrizioni analitiche.
+
+### Note
+Permette di fornire informazioni aggiuntive rispetto ai dati inseriti nella parte, 🚧 ad es. per l’inserimento di materiale non petrarchesco o di poesie di corrispondenti all’interno della sequenza di testi dei Rvf; la segnalazione di trascrizioni interrotte; l’eventuale dipendenza dell’ordine attuale dei componimenti da guasti materiali del codice, etc.
 
 La compilazione del campo è facoltativa.
 
 ## Save ⚠️ 
 
-Cliccare sul tasto **_save_** per salvare la parte.
+Cliccare sul comando **_save_** per salvare la parte.
 La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
-Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
+Completato il salvataggio, cliccare sul comando **_Close_** per tornare alla schermata di riepilogo dell'item.
