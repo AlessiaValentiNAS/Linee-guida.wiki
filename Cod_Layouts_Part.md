@@ -11,7 +11,7 @@ Per ogni schema di impaginato è creato un elemento _layout_ mediante un [[edito
 
 ### Tag
 Permette di attribuire all'elemento un'etichetta utile ai fine della ricerca. 
-⚠️ Se lo schema di impaginato include la sezione dedicata ai _Rerum vulgarium fragmenta_ utilizzare il tag "RVF". Negli altri casi la compilazione del campo è facoltativa.
+⚠️ Se lo schema di impaginato include o coincide con la sezione dedicata ai _Rerum vulgarium fragmenta_ utilizzare il tag "RVF". Negli altri casi la compilazione del campo è facoltativa.
 
 ### Sample
 Permette di indicare la carta sulla quale è effettuata la rilevazione dello schema di impaginato, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]]. Di norma è preso a riferimento il recto della seconda carta del foglio centrale del secondo fascicolo.
