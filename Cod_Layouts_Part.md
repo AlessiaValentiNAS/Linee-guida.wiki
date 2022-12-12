@@ -51,6 +51,8 @@ Permette di indicare il numero delle colonne.
 La compilazione del campo è obbligatoria.
 
 ### Count
+!!!!MODELLO MODIFICATO: ORA RIGHE e LINEE SU ID
+
 Permette di inserire il numero di linee e di righe della pagina. 
 
 Per creare un nuovo elemento cliccare _+add count_. Ogni _count_ è provvisto di: 
