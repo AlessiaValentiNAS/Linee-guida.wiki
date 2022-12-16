@@ -146,38 +146,37 @@ Ad es.:
 
 ***
 
-### Elements - Compilazione dei singoli elementi
+### Elements - Pagina incipitaria
+Permette di descrivere la pagina incipitaria o eventuali pagine, anche prive di funzione incipitaria, in cui sia presente una decorazione a piena pagina costituita da diversi elementi decorativi.
+Ad es. una miniatura che occupi un'intera pagina ma non sia accompagnata da ulteriori elementi decorativi (cornici, stemmi, iniziali decorate, etc.) andrà descritta come "illustrazione" (e nel campo _positions_ sarà selezionata la voce "a piena pagina").
 
-#### Pagina incipitaria
-Permette di descrivere la pagina incipitaria o eventuali pagine decorate assimilabili a pagine incipitarie nella loro interezza [...] 
+#### General
 
-##### General
-
-###### Type
-Nel _thesaurus_ è selezionata la voce _pagina incipitaria_. La compilazione del campo è obbligatoria.
-
-###### Count
-Permette di indicare il numero di elementi decorativi dello stesso tipo che sono descritti nell' _element_. Per la pagina incipitaria il campo è normalmente lasciato vuoto, dal momento che ciascuna è, di norma, descritta singolarmente.
-
-La compilazione del campo è facoltativa.
-
-###### Location
-Permette di indicare la collocazione della pagina incipitaria secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
-
+##### Type
+Nel _thesaurus_ è selezionata la voce _pagina incipitaria_.  
 La compilazione del campo è obbligatoria.
 
-###### Features
-Permette di indicare alcune caratteristiche della pagina incipitaria. Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Count
+Permette di indicare il numero di elementi decorativi dello stesso tipo che sono descritti nell' _element_ creato.  
+Per la pagina incipitaria il campo è normalmente compilato con il valore "1", dal momento che ciascuna è, di norma, descritta singolarmente.  
+La compilazione del campo è obbligatoria.
 
-* _spazi bianchi_: la pagina incipitaria contiene sezioni lasciate in bianco;
-* _bozza_: la pagina incipitaria o una sua parte è a un livello di elaborazione incompleto;
-* _illustrazione_: la pagina incipitaria include illustrazioni;
-* _ornamentazione_: la pagina incipitaria include ornamentazioni;
-* _iniziali_: la pagina incipitaria include lettere iniziali.
+##### Location
+Permette di indicare la collocazione della pagina incipitaria secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+La compilazione del campo è obbligatoria.
+
+##### Features
+Permette di indicare alcune caratteristiche della pagina incipitaria. Se pertinente, selezionare una o più voci tra:
+
+* spazi bianchi: la pagina incipitaria contiene sezioni lasciate in bianco;
+* bozza: la pagina incipitaria o una sua parte è a un livello di elaborazione incompleto;
+* illustrazione_: la pagina incipitaria include illustrazioni;
+* ornamentazione_: la pagina incipitaria include ornamentazioni;
+* iniziali: la pagina incipitaria include lettere iniziali.
 
 La compilazione del campo è facoltativa.
 
-###### Key e parentKey
+##### Key e parentKey
 Vedi sopra. !!!!!!!!!!!!!!!!!!!!!!!!!
 ⚠️ Ogni _element_ è provvisto dei campi _key_ e _parentKey_, che possono essere utilizzati per esplicitare un rapporto di appartenenza di un elemento ad un altro. Ad esempio
 
@@ -186,19 +185,19 @@ L'attribuzione di una _key_ permette di richiamare l'elemento prescelto.
 Inoltre, attraverso il campo _parentKey_, è possibile indicare se un elemento già descritto costituisca il contenitore di un elemento di ordine minore.
      Ad es., una pagina incipitaria contenente un ornamentazione è normalmente descritta attraverso due elementi distinti: uno dedicato alla pagina incipitaria nel suo complesso, uno dedicato all'ornamentazione. Per indicare che l'ornamentazione fa parte del complesso decorativo della pagina incipitaria, nel campo _parentKey_ della decorazione è indicata la _key_ della pagina incipitaria.
 
-##### Typologies
+#### Typologies
 
 ###### Text relation
 Permette di descrivere in forma di testo libero l’eventuale relazione tra testo e immagini presenti sulla pagina incipitaria.
 
 La compilazione del campo è facoltativa.
 
-###### Subject
+##### Subject
 Permette di descrivere eventuali soggetti iconografici presenti sulla pagina incipitaria.
 
 La compilazione del campo è facoltativa.
 
-###### Techniques
+##### Techniques
 Permette di indicare la tecnica con la quale è realizzato la pagina incipitaria. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _acquerello_;
@@ -208,7 +207,7 @@ Permette di indicare la tecnica con la quale è realizzato la pagina incipitaria
 
 La compilazione del campo è facoltativa.
 
-###### Tools
+##### Tools
 Permette di indicare lo strumento con il quale è realizzato la pagina incipitaria. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _penna_;
@@ -217,7 +216,7 @@ Permette di indicare lo strumento con il quale è realizzato la pagina incipitar
 
 La compilazione del campo è facoltativa.
 
-###### Colors
+##### Colors
 Permette di indicare i colori utilizzati nella realizzazione della pagina incipitaria. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _blu_;
@@ -231,7 +230,7 @@ Permette di indicare i colori utilizzati nella realizzazione della pagina incipi
 
 La compilazione del campo è facoltativa.
 
-###### Gildings
+##### Gildings
 Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesaurus_ permette di selezionare uno o più valori tra:
 
 * _foglia_;
@@ -239,36 +238,36 @@ Permette di indicare la presenza di doratura e di specificare la tecnica con cui
 
 La compilazione del campo è facoltativa.
           
-##### Description
+#### Description
 
-###### Description
+##### Description
 Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
 
 La compilazione del campo è facoltativa.
 
 ***
-###### Image
+##### Image
 Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
 ***
 
 
-###### Note
+##### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.
 
 La compilazione del campo è facoltativa.
 
 
-#### Illustrazione
+### Illustrazione
 
-##### General
-
+#### General
+!!! DA QUI SCALARE TUTTO
 ###### Type
 Nel _thesaurus_ è selezionata la voce _illustrazione_. La compilazione del campo è obbligatoria.
 
 ###### Count
 Permette di indicare il numero di elementi decorativi dello stesso tipo che sono descritti nell' _element_. Per l'illustrazione il campo è normalmente lasciato vuoto, dal momento che ciascuna è, di norma, descritta singolarmente.
 
-La compilazione del campo è facoltativa.
+La compilazione del campo è facoltativa. !!! (ma fortemente consigliata nel caso siano contabili; e aggiungi simile nota in iniziali etc.)
 
 ###### Location
 Permette di indicare la collocazione dell'illustrazione secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
