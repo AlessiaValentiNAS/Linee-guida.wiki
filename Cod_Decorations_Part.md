@@ -45,7 +45,6 @@ Ulteriori precisazioni possono essere espresse nel campo _note_.
 Permette di indicare data e luogo di produzione dell'apparato decorativo, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
 La compilazione del campo è obbligatoria.
-🚧 Per il luogo vedi postilla [TASSONOMIE]
 Per la data, in mancanza di indicazione cronologica più specifica, utilizzare datazioni al secolo. 
 
 ⚠️ Per ogni elemento _chronotope_ inserito è necessario salvare cliccando sul comando di spunta blu.
@@ -83,7 +82,7 @@ La compilazione del campo è facoltativa.
 #### Name
 Permette di indicare il nome dell'artista.  
 Se si tratta di un miniatore noto, riportare nome e cognome o la denominazione convenzionalmente utilizzata negli studi. 
-Se si tratta di una bottega nota, riportare la denominazione convenzionalmente utilizzata negli studi. 
+Se si tratta di una bottega nota, riportare la denominazione convenzionalmente utilizzata negli studi (es.  ). 
 Se l'artista non è noto, indicarlo mediante l'etichetta convenzionale "art" seguita da numero progressivo (es. "art1", "art2", etc.).
 
 La compilazione del campo è obbligatoria.
@@ -94,7 +93,7 @@ Permette di collegare la scheda con eventuali risorse esterne dedicate all'artis
 La compilazione del campo è facoltativa.
 
 #### Element keys
-Permette di attribuire al realizzatore uno specifico elemento decorativo, utilizzando la _key_ inserita nell' _element_ interessato (cfr. infra: 🚧 LINK INTRATESUTALE).
+Permette di attribuire all'artista uno specifico elemento decorativo, utilizzando la _key_ inserita nell' _element_ interessato (cfr. infra: 🚧 LINK INTRATESTUALE tramite MARKUP).
 
 La compilazione del campo è facoltativa.
 
@@ -108,7 +107,7 @@ Permette di indicare un particolare stile decorativo o scuola a cui può essere 
 L'elemento è replicabile.  
 Per ogni stile decorativo / scuola possono essere compilati i seguenti campi:
 
-* _Name_: inserire la denominazione convenzionalmente utilizzata negli studi;
+* _Name_: inserire la denominazione convenzionalmente utilizzata negli studi.
 * _Chronotope_: permette di indicare l'epoca di attestazione dello stile, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
 * _Assertion_: permette di esprimere, secondo il modello [[Assertion|Assertion_Brick]], il grado di probabilità relativo all'appartenenza dell'artista allo stile indicato, e permette eventualmente di citare fonti a sostegno di tale ipotesi.
 
@@ -117,31 +116,37 @@ Per ogni stile decorativo / scuola possono essere compilati i seguenti campi:
 La compilazione del campo è facoltativa.
 
 
-### Elements
+### Elements - Informazioni generali
 Questa sezione permette di descrivere singole tipologie di elementi decorativi.
 
-Si suddivide a sua volta in tre sezioni: general, typologies, description. I campi presenti in queste sezioni variano in base alla tipologia di elemento decorativo selezionata dal menù a tendina nel campo _type_ della sottosezione _general_. 
-Il campo _type_ permette di selezionare tra:
+Ogni elemento decorativo è articolato in tre distinte sottosezioni: general, typologies, description.  
+Per prima cosa occorre indicare la tipologia di elemento decorativo che si intende descrivere. La scelta avviene selezionando una tipologia di elemento dal campo _type_ della sottosezione _general_:
 
-* _pagina incipitaria_;
-* _illustrazione_;
-* _ornamentazione_;
-* _iniziali-semplici_;
-* _iniziali-filigranate_;
-* _iniziali-ornate_;
-* _iniziali-istoriate_;
-* _paragrafematici_;
-* _spazi bianchi_.
+* pagina incipitaria
+* illustrazione
+* ornamentazione
+* iniziali-semplici
+* iniziali-filigranate
+* iniziali-ornate
+* iniziali-istoriate
+* paragrafematici
+* spazi bianchi
 
-L'elemento è replicabile.
+A seconda della tipologia di elemento decorativo selezionata risultano compilabili nelle tre sottosezioni campi differenti.
 
-⚠️ Per ogni elemento _element_ inserito è necessario salvare cliccando sul comando di spunta blu.
+***
+⚠️ È possibile creare un _element_ per ogni singolo elemento decorativo o per gruppi di elementi decorativi della stessa tipologia.  
+Ad es.:  
+-se in un manoscritto sono presenti numerose iniziali filigranate senza differenze sostanziali che si ritenga opportuno segnalare, sarà creato un unico _element_ della tipologia "iniziali-filigranate" che accoglierà la descrizione complessiva delle stesse;  
+-se in un manoscritto sono presenti alcune illustrazioni e si ritiene utile descriverle singolarmente, sarà creato un _element_ "illustrazione" per ognuna di esse.
 
-⚠️  Ogni _element_ è provvisto dei campo _key_ e un campo _parentKey_. L'attribuzione di una _key_ permette di richiamare l'elemento prescelto. Sopra abbiamo visto che può essere richiamata nella sezione _artist_ per indicare che la responsabilità di un determinato realizzatore nell'esecuzione di un particolare elemento decorativo. Inoltre, attraverso il campo _parentKey_, è possibile indicare se un elemento già descritto costituisca il contenitori di un elemento di ordine minore.
-     Ad es., una pagina incipitaria contenente un ornamentazione è normalmente descritta attraverso due elementi distinti: uno dedicato alla pagina incipitaria nel suo complesso, uno dedicato all'ornamentazione. Per indicare che l'ornamentazione fa parte del complesso decorativo della pagina incipitaria, nel campo _parentKey_ della decorazione è indicata la _key_ della pagina incipitaria.
+⚠️ 🚧  Ogni _element_ è provvisto di un campo _key_ che può essere utilizzato per attribuire l'elemento prescelto alla paternità di uno specifico artista (tramite il campo _element-keys_ di _artist_ cfr. supra), nel caso in cui alla realizzazione dell'apparato decorativo abbiano partecipato più artisti.
 
-⚠️ Gli spazi bianchi sono trattati in due modi diversi: se non è possibile individuare a quale elemento decorativo corrispondevano, si crea un elemento apposito, selezionando _spazi bianchi_ nel _thesaurus_ del campo _type_; se è invece possibile ricollegarli ad un elemento decorativo (ad es. uno spazio bianco in una serie di iniziali), non viene creato un elemento autonomo ma sono registrati nell'elemento decorativo corrispondente spuntando il flag _spazi bianchi_ nel _thesaurus_ del campo _features_.
+⚠️ Per ogni _element_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
+***
+
+### Elements - Compilazione dei singoli elementi
 
 #### Pagina incipitaria
 Permette di descrivere la pagina incipitaria o eventuali pagine decorate assimilabili a pagine incipitarie nella loro interezza [...] 
@@ -173,7 +178,13 @@ Permette di indicare alcune caratteristiche della pagina incipitaria. Un _thesau
 La compilazione del campo è facoltativa.
 
 ###### Key e parentKey
-Vedi sopra.
+Vedi sopra. !!!!!!!!!!!!!!!!!!!!!!!!!
+⚠️ Ogni _element_ è provvisto dei campi _key_ e _parentKey_, che possono essere utilizzati per esplicitare un rapporto di appartenenza di un elemento ad un altro. Ad esempio
+
+L'attribuzione di una _key_ permette di richiamare l'elemento prescelto. 
+
+Inoltre, attraverso il campo _parentKey_, è possibile indicare se un elemento già descritto costituisca il contenitore di un elemento di ordine minore.
+     Ad es., una pagina incipitaria contenente un ornamentazione è normalmente descritta attraverso due elementi distinti: uno dedicato alla pagina incipitaria nel suo complesso, uno dedicato all'ornamentazione. Per indicare che l'ornamentazione fa parte del complesso decorativo della pagina incipitaria, nel campo _parentKey_ della decorazione è indicata la _key_ della pagina incipitaria.
 
 ##### Typologies
 
@@ -1041,6 +1052,8 @@ La compilazione del campo è facoltativa.
 
 
 #### Spazi bianchi
+Questo campo è compilato solo nel caso in cui non sia possibile stabilire a quale tipologia di elemento decorativo corrispondano gli spazi bianchi.  
+Se invece è possibile ricollegare uno spazio bianco ad un determinato elemento decorativo (ad es. uno spazio bianco in una serie di iniziali), esso viene registrato nell' _element_ corrispondente spuntando il flag _spazi bianchi_ nel _thesaurus_ del campo _features_.
 
 ##### General
 
