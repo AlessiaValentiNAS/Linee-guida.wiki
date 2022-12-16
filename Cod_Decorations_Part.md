@@ -25,7 +25,7 @@ Creando un elemento _decoration_ si accede a una schermata da cui è possibile c
 
 ### ID
 Permette di attribuire un identificativo convenzionale all'apparato decorativo (_decoration_), che può essere richiamato in altre sezioni descrittive (_parts_) dell' _item_.
-Per ogni apparato decorativo utilizzare la formula convenzionale "dec" seguita senza spazi da un numero progressivo (es. "dec1", "dec2", etc.).  
+Per ogni apparato decorativo utilizzare l'etichetta convenzionale "dec" seguita senza spazi da un numero progressivo (es. "dec1", "dec2", etc.).  
 
 La compilazione del campo è obbligatoria.
 
@@ -168,92 +168,84 @@ La compilazione del campo è obbligatoria.
 ##### Features
 Permette di indicare alcune caratteristiche della pagina incipitaria. Se pertinente, selezionare una o più voci tra:
 
-* spazi bianchi: la pagina incipitaria contiene sezioni lasciate in bianco;
-* bozza: la pagina incipitaria o una sua parte è a un livello di elaborazione incompleto;
-* illustrazione_: la pagina incipitaria include illustrazioni;
-* ornamentazione_: la pagina incipitaria include ornamentazioni;
-* iniziali: la pagina incipitaria include lettere iniziali.
+* spazi bianchi (la pagina incipitaria contiene sezioni lasciate in bianco)
+* bozza (la pagina incipitaria o una sua parte è a un livello di elaborazione incompleto)
+* illustrazione (la pagina incipitaria include illustrazioni)
+* ornamentazione (la pagina incipitaria include ornamentazioni)
+* iniziali (la pagina incipitaria include iniziali miniate)
 
 La compilazione del campo è facoltativa.
 
-##### Key e parentKey
-Vedi sopra. !!!!!!!!!!!!!!!!!!!!!!!!!
-⚠️ Ogni _element_ è provvisto dei campi _key_ e _parentKey_, che possono essere utilizzati per esplicitare un rapporto di appartenenza di un elemento ad un altro. Ad esempio
+⚠️ I singoli elementi decorativi (illustrazioni, ornamentazioni, iniziali miniate) che compongono la pagina incipitaria potranno eventualmente essere descritti singolarmente come nuovi _element_ ed essere collegati alla pagina incipitaria attraverso l'uso di _key_ e _parentKey_ (cfr. infra).
 
-L'attribuzione di una _key_ permette di richiamare l'elemento prescelto. 
-
-Inoltre, attraverso il campo _parentKey_, è possibile indicare se un elemento già descritto costituisca il contenitore di un elemento di ordine minore.
-     Ad es., una pagina incipitaria contenente un ornamentazione è normalmente descritta attraverso due elementi distinti: uno dedicato alla pagina incipitaria nel suo complesso, uno dedicato all'ornamentazione. Per indicare che l'ornamentazione fa parte del complesso decorativo della pagina incipitaria, nel campo _parentKey_ della decorazione è indicata la _key_ della pagina incipitaria.
+##### Key
+Permette di attribuire un'etichetta alla pagina incipitaria, che sarà possibile richiamare in eventuali _element_ dedicati alla descrizione di illustrazioni, ornamentazioni, iniziali miniate che siano parte di quella pagina incipitaria.  
+La _key_ dovrà essere costituita dall'etichetta convenzionale "pag-inc"; in caso di più pagine incipitarie, la formula sarà seguita da un numero progressivo (es. "pag-inc-1", "pag-inc-2", etc.).   
+Inoltre, la _key_ può essere utilizzata per attribuire la pagina decorata alla paternità di uno specifico artista tramite il campo _element-keys_ di _artist_ (cfr. supra)
 
 #### Typologies
 
-###### Text relation
-Permette di descrivere in forma di testo libero l’eventuale relazione tra testo e immagini presenti sulla pagina incipitaria.
-
+##### Text relation
+Permette di descrivere in forma di testo libero l’eventuale relazione tra testo e immagini presenti sulla pagina incipitaria.  
 La compilazione del campo è facoltativa.
 
 ##### Subject
-Permette di descrivere eventuali soggetti iconografici presenti sulla pagina incipitaria.
-
+Permette di indicare i soggetti iconografici eventualmente presenti sulla pagina incipitaria.  
 La compilazione del campo è facoltativa.
 
 ##### Techniques
-Permette di indicare la tecnica con la quale è realizzato la pagina incipitaria. Un _thesaurus_ permette di selezionare uno o più valori tra:
+Permette di indicare la tecnica con la quale è realizzato la pagina incipitaria. Selezionare uno o più valori tra:
 
-* _acquerello_;
-* _tempera_;
-* _inchiostro_;
-* _altro_.
+* acquerello
+* tempera
+* inchiostro
+* altro
 
 La compilazione del campo è facoltativa.
 
 ##### Tools
-Permette di indicare lo strumento con il quale è realizzato la pagina incipitaria. Un _thesaurus_ permette di selezionare uno o più valori tra:
+Permette di indicare lo strumento con il quale è realizzata la pagina incipitaria. Selezionare uno o più valori tra:
 
-* _penna_;
-* _pennello_;
-* _altro_.
+* penna
+* pennello
+* altro
 
 La compilazione del campo è facoltativa.
 
 ##### Colors
-Permette di indicare i colori utilizzati nella realizzazione della pagina incipitaria. Un _thesaurus_ permette di selezionare uno o più valori tra:
+Permette di indicare i colori principali utilizzati nella realizzazione della pagina incipitaria. Selezionare uno o più valori tra:
 
-* _blu_;
-* _rosso_;
-* _verde_;
-* _giallo_;
-* _bianco_;
-* _viola_;
-* _turchese_;
-* _altro_.
+* blu
+* rosso
+* verde
+* giallo
+* bianco
+* viola
+* turchese
+* altro
 
 La compilazione del campo è facoltativa.
 
 ##### Gildings
-Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesaurus_ permette di selezionare uno o più valori tra:
+Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Selezionare uno o più valori tra:
 
-* _foglia_;
-* _polvere_.
+* foglia
+* polvere
 
 La compilazione del campo è facoltativa.
+
           
 #### Description
 
 ##### Description
-Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
-
+Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.  
 La compilazione del campo è facoltativa.
 
-***
 ##### Image
 Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-***
-
 
 ##### Note
-Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.
-
+Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.  
 La compilazione del campo è facoltativa.
 
 
@@ -283,7 +275,9 @@ Permette di indicare alcune caratteristiche dell'elemento decorativo [SPECIFICA]
 La compilazione del campo è facoltativa.
 
 ###### Key e parentKey
-Vedi sopra.
+RISISTEMA e COPIA PER TUTTI GLI ELEMENTI
+1.key per etichetta elemento che serve per attribuire a artist
+2.parent-key per attribuire elemento a pag-inc richiamando la key della pag-inc. (menu a tendina)
 
 La compilazione del campo è facoltativa.
 
