@@ -1074,6 +1074,7 @@ La compilazione del campo è facoltativa.
 
 ###### Positions
 🚧  NON COMPARE IL CAMPO: bene, così, eliminamo capitolo e diciamo di utilizzare il campo DESCRIPTION
+[oppure volendo modificare il thesaurus -di position o di hidden- direttamente noi]
 
 ##### Description
 
