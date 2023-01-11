@@ -46,10 +46,9 @@ Se una stessa mano è responsabile di più interventi scrittori distinti, questi
 > In ogni caso, la creazione di _instances_ rimane a discrezione del compilatore, dipendendo, da un lato, dalla presenza di elementi che permettono di distinguere i singoli atti scrittori, dall'altro dal grado di approfondimento con cui si vuole descrivere la mano.  
 
 Ad ogni _instance_ corrisponde almeno una **_description_**. Se nella sezione _instances_ si precisa la localizzazione sul codice dell'intervento scrittorio e si presentano alcune informazioni di carattere generale (tipologia grafica, tipo di intervento scrittorio, colore dell'inchiostro, dati cronotopici dell'atto di copia), nella sezione _description_ è possibile fornire una descrizione più approfondita, fino al livello dei singoli segni.  
-È perciò consigliabile compilare la sezione _instance_ prima della sezione _description_.  (NB: ma dopo aver creato description bisogna riaprire instance per inserire key)
+È perciò consigliabile compilare la sezione _instance_ prima della sezione _description_.  (NB: ma dopo aver creato description bisogna riaprire instance per inserire key).
 Una _instance_ è collegata alla _description_ ad essa relativa attraverso il campo _description key_.
-È possibile comunque riferirsi ad un'unica _description_ per più _instances_, quando queste non presentino evidenti divergenze formali (o quando la _description_ sia abbastanza generica da comprenderle tutte).
-
+È possibile comunque riferirsi ad un'unica _description_ per più _instances_, quando queste non presentino evidenti divergenze formali (o quando la _description_ sia abbastanza generica da comprenderle tutte).  
 
 La sezione _instance_ è replicabile per ogni singolo intervento scrittorio. La compilazione è obbligatoria: ogni mano deve essere espressa da almeno una _instance_.
 
