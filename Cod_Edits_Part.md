@@ -60,7 +60,7 @@ Permette di indicare l'epoca dell'intervento scrittorio, secondo il sottomodello
 ### Language
 Permette di indicare la lingua dell'intervento. Selezionando un valore tra:
 
-* ---
+*  \---
 * inglese
 * francese
 * tedesco
