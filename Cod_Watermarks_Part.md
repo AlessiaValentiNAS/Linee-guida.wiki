@@ -1,5 +1,5 @@
 # Cod Watermarks Part
-_Cod Watermarks Part_ permette di identificare e descrivere le filigrane presenti nei manoscritti cartacei.
+**Watermarks Part** permette di identificare e descrivere le filigrane presenti nei manoscritti cartacei.
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codwatermarkspart]].
 
