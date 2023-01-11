@@ -39,11 +39,11 @@ La sezione permette di indicare la localizzazione sul manoscritto di singoli int
 
 Se una stessa mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.
 
-> Ogni _instance_ rappresenta un distinto intervento scrittorio riconducibile a una stessa mano.
-> Non è stabilito un criterio univoco per l'individuazione di _instances_ distinte
-> Una sezione di codice trascritta da un unico copista che non presenti sostanziali differenze di scrittura può essere espressa come un'unica _instance_.
-> Se invece in una porzione di codice trascritta da una stessa mano sono individuabili differenze formali nella scrittura (ad es. mutamento di tipologia grafica), o sono ricostruibili fasi di copia distinte cronologicamente e logicamente (come l'apposizione, da parte del copista stesso, di elementi paratestuali come rubriche, postille, commenti), queste sono espresse come _instances_ differenti.
-> In ogni caso, la creazione di _instances_ rimane a discrezione del compilatore, dipendendo, da un lato, dalla presenza di elementi che permettono di distinguere i singoli atti scrittori, dall'altro dal grado di approfondimento con cui si vuole descrivere la mano.
+> Ogni _instance_ rappresenta un distinto intervento scrittorio riconducibile a una stessa mano.  
+> Non è stabilito un criterio univoco per l'individuazione di _instances_ distinte.  
+> Una sezione di codice trascritta da un unico copista che non presenti sostanziali differenze di scrittura può essere espressa come un'unica _instance_.  
+> Se invece in una porzione di codice trascritta da una stessa mano sono individuabili differenze formali nella scrittura (ad es. mutamento di tipologia grafica), o sono ricostruibili fasi di copia distinte cronologicamente e logicamente (come l'apposizione, da parte del copista stesso, di elementi paratestuali come rubriche, postille, commenti), queste sono espresse come _instances_ differenti.  
+> In ogni caso, la creazione di _instances_ rimane a discrezione del compilatore, dipendendo, da un lato, dalla presenza di elementi che permettono di distinguere i singoli atti scrittori, dall'altro dal grado di approfondimento con cui si vuole descrivere la mano.  
 
 Ad ogni _instance_ corrisponde almeno una **_description_**. Se nella sezione _instances_ si precisa la localizzazione sul codice dell'intervento scrittorio e si presentano alcune informazioni di carattere generale (tipologia grafica, tipo di intervento scrittorio, colore dell'inchiostro, dati cronotopici dell'atto di copia), nella sezione _description_ è possibile fornire una descrizione più approfondita, fino al livello dei singoli segni.  
 È perciò consigliabile compilare la sezione _instance_ prima della sezione _description_.  (NB: ma dopo aver creato description bisogna riaprire instance per inserire key)
