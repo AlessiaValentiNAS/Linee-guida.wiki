@@ -1,6 +1,6 @@
 # Cod Shelfmarks Part
 
-_Cod Shelfmarks Part_ permette di inserire la segnatura del manoscritto.
+**Shelfmarks Part** permette di inserire la segnatura del manoscritto.
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codshelfmarkspart]].
 
