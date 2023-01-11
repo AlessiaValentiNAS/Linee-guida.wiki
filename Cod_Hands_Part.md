@@ -1,5 +1,6 @@
 # Cod Hands Part
-_Cod Hands Part_ permette di descrivere le mani presenti sul manoscritto.  
+
+**Hands Part** permette di descrivere le mani responsabili della trascrizione del codice.
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codhandspart]].
 
@@ -7,19 +8,39 @@ Per aggiungere la parte, selezionare **_hands_** dal menu a tendina, quindi clic
 
 ## Hand
 
-Per ogni mano è creato un elemento _hand_ mediante un [[editor|Editor_Brick]]. L'elemento _hand_ è creato per ogni mano individuabile nel codice; se la mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.
+Per ogni mano individuabile nel codice è creato un elemento _hand_ mediante un [[editor|Editor_Brick]].  
 
 ⚠️ Per ogni elemento _hand_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
-Creando un elemento _hand_ si accede a una schermata introduttiva dove è possibile in primo luogo assegnare un'identificativo univoco e un nome alla mano attraverso, rispettivamente, i campi _eid_ e _name_.
+Creando un elemento _hand_ si accede a una schermata introduttiva dove è possibile compilare i seguenti campi e sezioni:
+
+* EID
+* name
+* descriptions
+* instances
+* subscriptions
+* references
+
+🚧 🚧 🚧 ### EID
+Permette di attribuire un identificativo convenzionale alla mano, che può essere richiamato in altre sezioni descrittive (parts) dell' item. Per ogni mano utilizzare l'etichetta convenzionale "h" seguita senza spazi da un numero progressivo (es. "h1", "h2", etc.).  
+La compilazione del campo è obbligatoria.
+
 🚧 La scelta dell'identificativo deve tenere conto delle regole generali di composizione degli EID (questo è eid, quindi unico? o unico nella parte?); il name è arbitrario e human friendly. In ogni caso si usano nomi convenzionali "mano 1", "copista a", o nome di copista quando noto (in questo caso l'EID permetterà il collegamento con l'eventuale Item Person collegato).
 
-Una volta stabiliti gli identificativi della mano è possibile procedere alla compilazione delle sottosezioni:
 
+🚧 🚧 🚧 ### Name
+Permette di attribuire un nome alla mano. Compilare il campo ripetendo l'ID, a meno che non sia possibile indicare una denominazione convenzionalmente utilizzata negli studi (es. 🚧 )
+
+
+
+
+
+🚧 🚧 🚧 
 * _descriptions_: ospita la descrizione dettagliata dei singoli interventi scrittori;
 * _instances_: indica l'estensione e le caratteristiche generali dei singoli interventi scrittori;
 * _subscriptions_: permette di elencare e descrivere le eventuali sottoscrizioni della mano in oggetto;
 * _references_: permette di registrare l'eventuale bibliografia relativa alla mano in oggetto.
+🚧 🚧 🚧 
 
 Ciascuna di queste sezioni permette la creazione di elementi replicabili (ad es. un elemento _subscriptions_ per ogni sottoscrizione della stessa mano). È consigliabile compilare per prima cosa la sezione _instance_. Con _instance_ si indica ogni distinto intervento scrittorio effettuato da una stesso mano: 🚧 
 
@@ -32,24 +53,27 @@ Ad ogni _instance_ corrisponde almeno una _description_. Se nella sezione _insta
 
       Una _instance_ andrà collegata necessariamente a una _description_. 
       È possibile comunque riferirsi ad un'unica _description_ per più _instances_, quando queste non presentino evidenti divergenze formali (o quando la _description_ sia abbastanza generica da comprenderle tutte).
+
+!!!
+Se una stessa mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.
      
 ### Instances
 Permette di indicare la localizzazione sul manoscritto dei singoli interventi scrittori e di offrirne una descrizione generale. 
 
-L'elemento è replicabile per ogni singolo intervento scrittorio. 
+L'elemento è replicabile per ogni singolo intervento scrittorio. La compilazione è obbligatoria: ogni mano deve essere espressa da almeno una _instance_.
 
 ⚠️ Per ogni elemento _instance_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 #### Script
-Permette di indicare la tipologia grafica dell'intervento scrittorio. Un _thesurus_ permette di selezionare tra:
+Permette di indicare la tipologia grafica dell'intervento scrittorio. Selezionare un valore tra:
 
-* _gotica_;
-* _semigotica_;
-* _minuscola cancelleresca_;
-* _mercantesca antica_;
-* _corsiva umanistica_;
-* _antiqua_;
-* _altro_.
+* gotica
+* semigotica
+* minuscola cancelleresca
+* mercantesca antica
+* corsiva umanistica
+* antiqua
+* altro
 
 La compilazione del campo è obbligatoria.
 
@@ -67,30 +91,30 @@ La compilazione del campo è obbligatoria.
 Permette di attribuire una chiave alla _instance_ che permette il collegamento con una _description_. Per collegare una _instance_ a una _description_ è necessario compilare il campo _key_ della sezione _description_ con la stessa chiave attribuita alla _instance_.
 
 #### Typologies
-Permette di indicare la tipologia dell'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare la tipologia dell'intervento scrittorio. Selezionare uno o più valori tra:
 
-* _testo_;
-* _postille_;
-* _commento_;
-* _correzioni_;
-* _integrazione_;
-* _rubriche_;
-* _segni paragrafematici_;
-* _titoli correnti_;
-* _segni di attenzione_;
-* _indici_;
-* _altro_.
+* testo
+* postille
+* commento
+* correzioni
+* integrazione
+* rubriche
+* segni paragrafematici
+* titoli correnti
+* segni di attenzione
+* indici
+* altro
 
 La compilazione del campo è 🚧 obbligatoria.
 
 #### Colors
-Permette di indicare il colore dell'inchiostro utilizzato per l'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare il colore dell'inchiostro utilizzato per l'intervento scrittorio. Selezionare uno o più valori tra:
 
-* _bruno scuro_;
-* _bruno chiaro_;
-* _rosso_;
-* _blu_;
-* _altro_.
+* bruno scuro
+* bruno chiaro
+* rosso
+* blu
+* altro
 
 La compilazione del campo è 🚧 obbligatoria.
 
@@ -100,17 +124,13 @@ Se la datazione è deriva da una sottoscrizione (registrata nella sezione _subsc
 
 La compilazione del campo è 🚧 obbligatoria (anche solo indicando una data al secolo).
 
-***
-
 ### Images
 Per inserire immagini di una o più carte del codice che trasmettono l'intervento scrittorio, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-
-
 
 ### Descriptions
 Ospita la descrizione dettagliata di uno o più interventi scrittori.
 
-L'elemento è replicabile.
+L'elemento è replicabile. La sua compilazione è !facoltativa!.
 
 ⚠️ Per ogni elemento _description_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
@@ -137,23 +157,34 @@ Permette di selezionare dal menù a tendina la tipologia di intervento da descri
 La compilazione del campo è facoltativa.
 
 #### Signs
-Permette di descrivere analiticamente singoli segni grafici. Per ogni segno sono disponibili i seguenti campi:
-* _type_: permette di indicare la tipologia di segno descritto, selezionando da _thesaurus_ tra:
-   * _lettera_;
-   * _interpunzione_;
-   * _abbreviazione_;
-   * _nesso_;
-   * _legamento_;
-   * _altro_;
-* _EID_: un identificativo convenzionale, definito secondo le linee guida per la descrizione dei segni (es. "d onciale");
-* _location_: la collocazione nel codice del segno descritto, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]], avendo cura di indicare anche la riga e la parola in cui è testimoniato il segno descritto;
-* _description_: una descrizione discorsiva del segno.
-
-La compilazione del campo è facoltativa.
-
-L'elemento è replicabile.
+Permette di descrivere analiticamente singoli segni grafici. 
+L'elemento è replicabile. La sua compilazione è facoltativa.
 
 ⚠️ Per ogni elemento _sign_ inserito è necessario salvare cliccando sul tasto di spunta blu.
+
+##### Type
+Permette di indicare la tipologia di segno descritto. Selezionare un valore tra:
+
+* lettera
+* interpunzione
+* abbreviazione
+* nesso
+* legamento
+* altro
+
+La compilazione del campo è obbligatoria.
+
+##### EID
+Permette di attribuire al segno un identificativo convenzionale, definito secondo le linee guida per la descrizione dei segni (es. "d onciale").  
+La compilazione del campo è facoltativa.
+
+##### Location
+Permette di indicare la collocazione nel codice del segno descritto, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]], avendo cura di indicare anche la riga e la parola in cui è testimoniato il segno descritto.  
+La compilazione del campo è obbligatoria.
+
+##### Description
+Permette di fornire una descrizione discorsiva del segno.  
+La compilazione del campo è facoltativa.
 
 
 ### Subscriptions
@@ -169,13 +200,13 @@ Permette di indicare le carte su cui è posta la sottoscrizione, secondo il mode
 La compilazione del campo è obbligatoria.
 
 #### Language
-Permette di indicare la lingua in cui è espressa la sottoscrizione, selezionando da _thesaurus_ tra:
+Permette di indicare la lingua in cui è espressa la sottoscrizione. Selezionare un valore tra:
 
-* _italiano_;
-* _latino_;
-* _greco_;
-* _latino-volgare_;
-* _altro_.
+* italiano
+* latino
+* greco
+* latino-volgare
+* altro
 
 La compilazione del campo è obbligatoria.
 
