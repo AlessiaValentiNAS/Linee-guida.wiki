@@ -1,5 +1,5 @@
 # Cod Edits Part
-_Cod Edits Part_ permette di descrivere gli interventi scrittori successivi alla copia del codice.  
+**Edits Part** permette di descrivere gli interventi scrittori successivi alla copia del codice.  
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codeditspart]].
 
@@ -17,21 +17,21 @@ Permette di attribuire un identificativo arbitrario all'intervento scrittorio. Q
      Nella parte Edits registro, trascrivo e descrivo la nota di possesso. A questa sarà attribuito un EID. Quando compilo la parte Historical Events creerò un evento "possesso" che avrà come Related Entities il possessore del codice (type: posseduto da) e l'EID dell'Edit in questione (type: testimoniato da).
 
 ### Type
-Permette di indicare la tipologia dell'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare la tipologia dell'intervento scrittorio. Selezionare uno o più valori tra:
 
-* _testo avventizio_;
-* _postille/annotazioni_;
-* _commento_;
-* _correzioni_;
-* _integrazione_;
-* _rubriche_;
-* _segni paragrafematici_;
-* _titoli correnti_;
-* _segni di attenzione_;
-* _nota di possesso_;
-* _indici_;
-* _disegno_;
-* _altro_.
+* testo avventizio
+* postille/annotazioni
+* commento
+* correzioni
+* integrazione
+* rubriche
+* segni paragrafematici
+* titoli correnti
+* segni di attenzione
+* nota di possesso
+* indici
+* disegno
+* altro
 
 La compilazione del campo è 🚧  obbligatoria.
 
@@ -46,44 +46,43 @@ Permette di indicare la localizzazione sul codice dell'intervento, secondo il mo
 La compilazione del campo è obbligatoria.
 
 ### Techniques
-Permette di indicare la tecnica con la quale è stato eseguito l'intervento. Un _thesurus_ permette di selezionare uno o più valori tra:
-* _inchiostro_;
-* _lapis_;
-* _altro_.
+Permette di indicare la tecnica con la quale è stato eseguito l'intervento. Selezionare uno o più valori tra:
+* inchiostro
+* lapis
+* altro
 
 La compilazione del campo è facoltativa.
 
-### Language
 
 ### Datation
 Permette di indicare l'epoca dell'intervento scrittorio, secondo il sottomodello _date_ del modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
 
 ### Language
-Permette di indicare la lingua dell'intervento, selezionando da _thesaurus_ tra:
+Permette di indicare la lingua dell'intervento. Selezionando un valore tra:
 
-* _---_;
-* _inglese_;
-* _francese_;
-* _tedesco_;
-* _greco_;
-* _neogreco_;
-* _italiano_;
-* _latino_;
-* _latino-volgare_;
-* _spagnolo_;
-* _altro_.
+* ---
+* inglese
+* francese
+* tedesco
+* greco
+* neogreco
+* italiano
+* latino
+* latino-volgare
+* spagnolo
+* altro
 
 La compilazione del campo è obbligatoria.
 
 
 ### Colors
-Permette di indicare il colore dell'inchiostro utilizzato per l'intervento scrittorio. Un _thesurus_ permette di selezionare uno o più valori tra:
+Permette di indicare il colore dell'inchiostro utilizzato per l'intervento scrittorio. Selezionare uno o più valori tra:
 
-* _bruno scuro_;
-* _bruno chiaro_;
-* _rosso_;
-* _blu_;
-* _altro_.
+* bruno scuro
+* bruno chiaro
+* rosso
+* blu
+* altro
 
 La compilazione del campo è facoltativa.
 
