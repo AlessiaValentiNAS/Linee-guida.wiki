@@ -93,7 +93,7 @@ Permette di collegare la scheda con eventuali risorse esterne dedicate all'artis
 La compilazione del campo è facoltativa.
 
 #### Element keys
-Permette di attribuire all'artista uno specifico elemento decorativo, utilizzando la _key_ inserita nell' _element_ interessato (cfr. infra: 🚧 LINK INTRATESTUALE tramite MARKUP).
+Permette di attribuire all'artista uno specifico elemento decorativo, utilizzando la _key_ inserita nell' _element_ interessato (cfr. infra: 🚧 LINK INTRATESTUALE tramite MARKUP). In presenza di più elementi attribuiti, elencare le key di seguito separate da spazio.
 
 La compilazione del campo è facoltativa.
 
