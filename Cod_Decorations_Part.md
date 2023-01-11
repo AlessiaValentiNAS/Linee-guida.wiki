@@ -166,7 +166,7 @@ Permette di indicare la collocazione della pagina incipitaria secondo il modello
 La compilazione del campo è obbligatoria.
 
 ##### Features
-Permette di indicare alcune caratteristiche della pagina incipitaria. Se pertinente, selezionare una o più voci tra:
+Permette di indicare alcune caratteristiche della pagina incipitaria. Se pertinente, selezionare uno o più valori tra:
 
 * spazi bianchi (la pagina incipitaria contiene sezioni lasciate in bianco)
 * bozza (la pagina incipitaria o una sua parte è a un livello di elaborazione incompleto)
@@ -522,6 +522,7 @@ La compilazione del campo è facoltativa.
 
 ##### Line height
 Permette di indicare l’altezza delle iniziali in numero di righe.
+La compilazione del campo è obbligatoria (se possibile rilevarla).
 
 ##### Colors
 Permette di indicare i colori utilizzati nella realizzazione delle iniziali. Selezionare uno o più valori tra:
@@ -587,512 +588,493 @@ Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibil
 La compilazione del campo è facoltativa.
 
 
-!!!
-SCALARE TITOLI DA QUI
-!!!
+### Iniziali filigranate
 
+#### General
 
-#### Iniziali filigranate
-
-##### General
-
-###### Type
-Nel _thesaurus_ è selezionata la voce _iniziali-filigranate_. La compilazione del campo è obbligatoria.
-
-###### Count
-Permette di indicare il numero di iniziali dello stesso tipo che sono descritti nell' _element_. 
-
-La compilazione del campo è facoltativa.
-
-###### Location
-Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
-
+##### Type
+Nel _thesaurus_ è selezionata la voce _iniziali-filigranate_.  
 La compilazione del campo è obbligatoria.
 
-###### Features
-Permette di indicare alcune caratteristiche delle iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _spazi bianchi_: alcune iniziali sono lasciate in bianco;
-* _bozza_: alcune iniziali sono a un livello di elaborazione incompleto;
-* _lettere guida_: sono presenti lettere guida.
-     
+##### Count
+Permette di indicare il numero di iniziali dello stesso tipo che sono descritti nell' _element_.   
 La compilazione del campo è facoltativa.
 
-###### Key e parentKey
-Vedi sopra.
+##### Location
+Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+La compilazione del campo è obbligatoria.
+
+##### Features
+Permette di segnalare i seguenti casi:
+
+* spazi bianchi (una o più iniziali non sono stata eseguite) [🚧  CFR. ###SPAZI BIANCHI]
+* bozza (una o più iniziali sono a un livello di elaborazione incompleto)
+* lettere guida (una o più iniziali sono accompagnate da lettere guida)
 
 La compilazione del campo è facoltativa.
 
-##### Typologies
+##### Key
+Può essere utilizzata per attribuire le iniziali alla paternità di uno specifico artista; la key attribuita all' _element_ andrà richiamata nel campo _element-keys_ di _artist_ (cfr. supra 🦅).
 
-###### Line height
+La _key_ dovrà essere costituita dall'etichetta convenzionale "ini-wat"; in caso di più _element_ relativi ad iniziali filigranate, la formula sarà seguita da un numero progressivo (es. "ini-wat-1", "ini-wat-2", etc.).   
+
+La compilazione del campo è facoltativa.
+
+##### ParentKey
+Permette di collegare le iniziali alla pagina incipitaria di cui dovessero eventualmente far parte. Selezionare la _key_ precedentemente attribuita alla pagina incipitaria dal menu a tendina.  
+La compilazione del campo è facoltativa.
+
+#### Typologies
+
+##### Line height
+Permette di indicare l’altezza delle iniziali in numero di righe.  
+La compilazione del campo è obbligatoria (se possibile rilevarla).
+
+##### Colors
+Permette di indicare i colori utilizzati nella realizzazione delle iniziali. Selezionare uno o più valori tra:
+
+* blu
+* rosso
+* verde
+* giallo
+* bianco
+* viola
+* turchese
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Gildings
+Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Selezionare uno o più valori tra:
+
+* foglia
+* polvere
+
+La compilazione del campo è facoltativa.
+
+##### Techniques
+Permette di indicare la tecnica con la quale sono realizzate le iniziali. Selezionare uno o più valori tra:
+
+* acquerello
+* tempera
+* inchiostro
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Tools
+Permette di indicare lo strumento con il quale sono realizzate le iniziali. Selezionare uno o più valori tra:
+
+* penna
+* pennello
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Positions
+Permette di indicare la posizione delle iniziali rispetto al testo. Selezionare uno o più valori tra:
+
+* allineata
+* annegata
+* sporgente
+
+La compilazione del campo è facoltativa.
+
+#### Description
+
+##### Description
+Permette di descrivere le iniziali nel loro complesso, attraverso un campo a testo libero.  
+La compilazione del campo è facoltativa.
+
+##### Image
+Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+
+##### Note
+Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibile inserire altrove.  
+La compilazione del campo è facoltativa.
+
+### Iniziali ornate
+
+#### General
+
+###### Type
+Nel _thesaurus_ è selezionata la voce _iniziali-ornate_.  
+La compilazione del campo è obbligatoria.
+
+##### Count
+Permette di indicare il numero di iniziali dello stesso tipo che sono descritti nell' _element_.  
+La compilazione del campo è facoltativa.
+
+##### Location
+Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+La compilazione del campo è obbligatoria.
+
+##### Features
+Permette di segnalare i seguenti casi:
+
+* spazi bianchi (una o più iniziali non sono stata eseguite) [🚧  CFR. ###SPAZI BIANCHI]
+* bozza (una o più iniziali sono a un livello di elaborazione incompleto)
+* lettere guida (una o più iniziali sono accompagnate da lettere guida)
+
+La compilazione del campo è facoltativa.
+
+##### Key
+Può essere utilizzata per attribuire le iniziali alla paternità di uno specifico artista; la key attribuita all' _element_ andrà richiamata nel campo _element-keys_ di _artist_ (cfr. supra 🦅).
+
+La _key_ dovrà essere costituita dall'etichetta convenzionale "ini-orn"; in caso di più _element_ relativi ad iniziali ornate, la formula sarà seguita da un numero progressivo (es. "ini-orn-1", "ini-orn-2", etc.).   
+
+La compilazione del campo è facoltativa.
+
+##### ParentKey
+Permette di collegare le iniziali alla pagina incipitaria di cui dovessero eventualmente far parte. Selezionare la _key_ precedentemente attribuita alla pagina incipitaria dal menu a tendina.  
+La compilazione del campo è facoltativa.
+
+
+#### Typologies
+
+##### Line height
 Permette di indicare l’altezza delle iniziali in numero di righe.
-
-###### Techniques
-Permette di indicare la tecnica con la quale sono realizzate le iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _acquerello_;
-* _tempera_;
-* _inchiostro_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Tools
-Permette di indicare lo strumento con il quale sono realizzate le iniziali . Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _penna_;
-* _pennello_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Colors
-Permette di indicare i colori utilizzati nella realizzazione delle iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _blu_;
-* _rosso_;
-* _verde_;
-* _giallo_;
-* _bianco_;
-* _viola_;
-* _turchese_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Gildings
-Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _foglia_;
-* _polvere_.
-
-La compilazione del campo è facoltativa.
-
-
-###### Positions
-Permette di indicare la posizione delle iniziali rispetto al testo. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _allineata_;
-* _annegata_;
-* _sporgente_.
-
-La compilazione del campo è facoltativa.
-
-##### Description
-
-###### Description
-Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
-
-La compilazione del campo è facoltativa.
-
-***
-###### Image
-Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-***
-
-###### Note
-Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
-
-La compilazione del campo è facoltativa.
-
-
-#### Iniziali ornate
-
-##### General
-
-###### Type
-Nel _thesaurus_ è selezionata la voce _iniziali-ornate_. La compilazione del campo è obbligatoria.
-
-###### Count
-Permette di indicare il numero di iniziali dello stesso tipo che sono descritti nell' _element_. 
-
-La compilazione del campo è facoltativa.
-
-###### Location
-Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
-
-La compilazione del campo è obbligatoria.
-
-###### Features
-Permette di indicare alcune caratteristiche delle iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _spazi bianchi_: alcune iniziali sono lasciate in bianco;
-* _bozza_: alcune iniziali sono a un livello di elaborazione incompleto;
-* _lettere guida_: sono presenti lettere guida.
-
-La compilazione del campo è facoltativa.
-
-###### Key e parentKey
-Vedi sopra.
-
-La compilazione del campo è facoltativa.
+La compilazione del campo è obbligatoria (se possibile rilevarla).
 
 ##### Typologies
+Permette di indicare la tipologia di lettera ornata. Selezionare uno o più valori tra:
 
-###### Typologies
-Permette di indicare la tipologia dell'ornamentazione. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _zoomorfa_;
-* _fitomorfa_;
-* _antropomorfa_;
-* _prismatica_;
-* _bianchi girari_;
-* _caleidoscopica_;
-* _geometrica_;
-* _altro_.
+* zoomorfa
+* fitomorfa
+* antropomorfa
+* prismatica
+* bianchi girari
+* caleidoscopica
+* geometrica
+* altro
 
 La compilazione del campo è facoltativa.
 
-###### Line height
+##### Subject
+Permette di indicare il soggetto iconografico eventualmente rappresentato nell'iniziale.  
+La compilazione del campo è facoltativa.
+
+##### Colors
+Permette di indicare i colori utilizzati nella realizzazione delle iniziali. Selezionare uno o più valori tra:
+
+* blu
+* rosso
+* verde
+* giallo
+* bianco
+* viola
+* turchese
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Gildings
+Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Selezionare uno o più valori tra:
+
+* foglia
+* polvere
+
+La compilazione del campo è facoltativa.
+
+##### Techniques
+Permette di indicare la tecnica con la quale sono realizzate le iniziali. Selezionare uno o più valori tra:
+
+* acquerello
+* tempera
+* inchiostro
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Tools
+Permette di indicare lo strumento con il quale sono realizzate le iniziali. Selezionare uno o più valori tra:
+
+* penna
+* pennello
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Positions
+Permette di indicare la posizione delle iniziali rispetto al testo. Selezionare uno o più valori tra:
+
+* allineata
+* annegata
+* sporgente
+
+La compilazione del campo è facoltativa.
+
+#### Description
+
+##### Description
+Permette di descrivere le iniziali nel loro complesso, attraverso un campo a testo libero.  
+La compilazione del campo è facoltativa.
+
+##### Image
+Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+
+##### Note
+Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibile inserire altrove.  
+La compilazione del campo è facoltativa.
+
+
+### Iniziali istoriate
+
+#### General
+
+##### Type
+Nel _thesaurus_ è selezionata la voce _iniziali-istoriate_.  
+La compilazione del campo è obbligatoria.
+
+##### Count
+Permette di indicare il numero di iniziali dello stesso tipo che sono descritti nell' _element_.  
+La compilazione del campo è facoltativa.
+
+##### Location
+Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+La compilazione del campo è obbligatoria.
+
+##### Features
+Permette di segnalare i seguenti casi:
+
+* spazi bianchi (una o più iniziali non sono stata eseguite) [🚧  CFR. ###SPAZI BIANCHI]
+* bozza (una o più iniziali sono a un livello di elaborazione incompleto)
+* lettere guida (una o più iniziali sono accompagnate da lettere guida)
+
+La compilazione del campo è facoltativa.
+
+##### Key
+Può essere utilizzata per attribuire le iniziali alla paternità di uno specifico artista; la key attribuita all' _element_ andrà richiamata nel campo _element-keys_ di _artist_ (cfr. supra 🦅).
+
+La _key_ dovrà essere costituita dall'etichetta convenzionale "ini-fig"; in caso di più _element_ relativi ad iniziali istoriate, la formula sarà seguita da un numero progressivo (es. "ini-fig-1", "ini-fig-2", etc.).   
+
+La compilazione del campo è facoltativa.
+
+##### ParentKey
+Permette di collegare le iniziali alla pagina incipitaria di cui dovessero eventualmente far parte. Selezionare la _key_ precedentemente attribuita alla pagina incipitaria dal menu a tendina.  
+La compilazione del campo è facoltativa.
+
+
+#### Typologies
+
+##### Line height
 Permette di indicare l’altezza delle iniziali in numero di righe.
+La compilazione del campo è obbligatoria (se possibile rilevarla).
 
+##### Text relation
+Permette di indicare l’eventuale relazione tra testo e raffigurazioni presenti nell'iniziale.  
+La compilazione del campo è facoltativa.
 
-###### Subject
-🚧  Permette di descrivere eventuali soggetti iconografici dell'iniziale.
+##### Subject
+Permette di indicare il soggetto iconografico eventualmente rappresentato nell'iniziale.  
+La compilazione del campo è facoltativa.
+
+##### Colors
+Permette di indicare i colori utilizzati nella realizzazione delle iniziali. Selezionare uno o più valori tra:
+
+* blu
+* rosso
+* verde
+* giallo
+* bianco
+* viola
+* turchese
+* altro
 
 La compilazione del campo è facoltativa.
 
-###### Techniques
-Permette di indicare la tecnica con la quale sono realizzate le iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Gildings
+Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Selezionare uno o più valori tra:
 
-* _acquerello_;
-* _tempera_;
-* _inchiostro_;
-* _altro_.
+* foglia
+* polvere
 
 La compilazione del campo è facoltativa.
 
-###### Tools
-Permette di indicare lo strumento con il quale sono realizzate le iniziali . Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Techniques
+Permette di indicare la tecnica con la quale sono realizzate le iniziali. Selezionare uno o più valori tra:
 
-* _penna_;
-* _pennello_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Colors
-Permette di indicare i colori utilizzati nella realizzazione delle iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _blu_;
-* _rosso_;
-* _verde_;
-* _giallo_;
-* _bianco_;
-* _viola_;
-* _turchese_;
-* _altro_.
+* acquerello
+* tempera
+* inchiostro
+* altro
 
 La compilazione del campo è facoltativa.
 
-###### Gildings
-Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Tools
+Permette di indicare lo strumento con il quale sono realizzate le iniziali. Selezionare uno o più valori tra:
 
-* _foglia_;
-* _polvere_.
+* penna
+* pennello
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Positions
+Permette di indicare la posizione delle iniziali rispetto al testo. Selezionare uno o più valori tra:
+
+* allineata
+* annegata
+* sporgente
 
 La compilazione del campo è facoltativa.
 
-
-###### Positions
-Permette di indicare la posizione delle iniziali rispetto al testo. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _allineata_;
-* _annegata_;
-* _sporgente_.
-
-La compilazione del campo è facoltativa.
+#### Description
 
 ##### Description
-
-###### Description
-Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
-
+Permette di descrivere le iniziali nel loro complesso, attraverso un campo a testo libero.  
 La compilazione del campo è facoltativa.
 
-***
-###### Image
-Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-***
+##### Image
+Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
 
-###### Note
-Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
-
+##### Note
+Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibile inserire altrove.  
 La compilazione del campo è facoltativa.
 
 
+### Paragrafematici 
 
-#### Iniziali istoriate
+#### General
 
-##### General
-
-###### Type
-Nel _thesaurus_ è selezionata la voce _iniziali-istoriate_. La compilazione del campo è obbligatoria.
-
-###### Count
-Permette di indicare il numero di iniziali dello stesso tipo che sono descritti nell' _element_. 
-
-La compilazione del campo è facoltativa.
-
-###### Location
-Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
-
+##### Type
+Nel _thesaurus_ è selezionata la voce _paragrafematici_.  
 La compilazione del campo è obbligatoria.
 
-###### Features
-Permette di indicare alcune caratteristiche delle iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Count
+Non compilare il campo.
 
-* _spazi bianchi_: alcune iniziali sono lasciate in bianco;
-* _bozza_: alcune iniziali sono a un livello di elaborazione incompleto;
-* _lettere guida_: sono presenti lettere guida.
-
-La compilazione del campo è facoltativa.
-
-###### Key e parentKey
-Vedi sopra.
-
-La compilazione del campo è facoltativa.
-
-##### Typologies
-
-###### Line height
-Permette di indicare l’altezza delle iniziali in numero di righe.
-
-###### Text relation
-Permette di descrivere in forma di testo libero l’eventuale relazione tra testo e immagini presenti sulla pagina incipitaria.
-
-La compilazione del campo è facoltativa.
-
-###### Subject
-Permette di descrivere il soggetto iconografico dell'iniziale.
-
-La compilazione del campo è facoltativa.
-
-###### Techniques
-Permette di indicare la tecnica con la quale sono realizzate le iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _acquerello_;
-* _tempera_;
-* _inchiostro_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Tools
-Permette di indicare lo strumento con il quale sono realizzate le iniziali . Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _penna_;
-* _pennello_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Colors
-Permette di indicare i colori utilizzati nella realizzazione delle iniziali. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _blu_;
-* _rosso_;
-* _verde_;
-* _giallo_;
-* _bianco_;
-* _viola_;
-* _turchese_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Gildings
-Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _foglia_;
-* _polvere_.
-
-La compilazione del campo è facoltativa.
-
-
-###### Positions
-Permette di indicare la posizione delle iniziali rispetto al testo. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _allineata_;
-* _annegata_;
-* _sporgente_.
-
-La compilazione del campo è facoltativa.
-
-##### Description
-
-###### Description
-Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
-
-La compilazione del campo è facoltativa.
-
-***
-###### Image
-Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-***
-
-###### Note
-Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
-
-La compilazione del campo è facoltativa.
-
-
-#### Paragrafematici 
-
-##### General
-
-###### Type
-Nel _thesaurus_ è selezionata la voce _paragrafematici_. La compilazione del campo è obbligatoria.
-
-###### Count
-Permette di indicare il numero di elementi dello stesso tipo che sono descritti nell' _element_. 
-
-La compilazione del campo è facoltativa.
-
-###### Location
-Permette di indicare la collocazione dei paragrafematici secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
-
+##### Location
+Permette di indicare la collocazione dei paragrafematici secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
 La compilazione del campo è obbligatoria.
 
-###### Features
-Permette di indicare alcune caratteristiche dei paragrafematici . Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Features
+Permette di segnalare i seguenti casi:
 
-* _spazi bianchi_: alcuni paragrafematici sono lasciati in bianco;
-* _bozza_: alcuni paragrafematici sono a un livello di elaborazione incompleto;
+* spazi bianchi (uno o più elementi paragrafematici non sono stati eseguiti) [🚧  CFR. ###SPAZI BIANCHI]
+* bozza (uno o più elementi paragrafematici sono a un livello di elaborazione incompleto)
+
+La compilazione del campo è facoltativa.
+
+##### Key
+Può essere utilizzata per attribuire gli elementi paragrafematici alla paternità di uno specifico artista; la key attribuita all' _element_ andrà richiamata nel campo _element-keys_ di _artist_ (cfr. supra 🦅).
+
+La _key_ dovrà essere costituita dall'etichetta convenzionale "par"; in caso di più _element_ relativi ad elementi paragrafematici, la formula sarà seguita da un numero progressivo (es. "par-1", "par-2", etc.).   
 
 La compilazione del campo è facoltativa.
 
-###### Key e parentKey
-Vedi sopra.
-
+##### ParentKey
+Permette di collegare gli elementi paragrafematici alla pagina incipitaria di cui dovessero eventualmente far parte. Selezionare la _key_ precedentemente attribuita alla pagina incipitaria dal menu a tendina.  
 La compilazione del campo è facoltativa.
+
+#### Typologies
 
 ##### Typologies
+Permette di indicare la tipologia degli elementi paragrafematici. Selezionare uno o più valori tra:
 
-###### Typologies
-Permette di indicare la tipologia dei paragrafematici. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _titoli correnti_;
-* _rubricatura_;
-* _segni di paragrafo_;
-* _cartulazione_;
-* _altro_.
+* titoli correnti
+* rubricatura
+* segni di paragrafo
+* cartulazione
+* altro
 
 La compilazione del campo è facoltativa.
 
-###### Techniques
-Permette di indicare la tecnica con la quale sono realizzate i paragrafematici. Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Colors
+Permette di indicare i colori utilizzati nella realizzazione degli elementi paragrafematici. Selezionare uno o più valori tra:
 
-* _acquerello_;
-* _tempera_;
-* _inchiostro_;
-* _altro_.
-
-La compilazione del campo è facoltativa.
-
-###### Tools
-Permette di indicare lo strumento con il quale sono realizzate i paragrafematici. Un _thesaurus_ permette di selezionare uno o più valori tra:
-
-* _penna_;
-* _pennello_;
-* _altro_.
+* blu
+* rosso
+* verde
+* giallo
+* bianco
+* viola
+* turchese
+* altro
 
 La compilazione del campo è facoltativa.
 
-###### Colors
-Permette di indicare i colori utilizzati nella realizzazione dei paragrafematici. Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Gildings
+Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Selezionare uno o più valori tra:
 
-* _blu_;
-* _rosso_;
-* _verde_;
-* _giallo_;
-* _bianco_;
-* _viola_;
-* _turchese_;
-* _altro_.
+* foglia
+* polvere
 
 La compilazione del campo è facoltativa.
 
-###### Gildings
-Permette di indicare la presenza di doratura e di specificare la tecnica con cui è realizzata. Un _thesaurus_ permette di selezionare uno o più valori tra:
+##### Techniques
+Permette di indicare la tecnica con la quale sono realizzati gli elementi paragrafematici. Selezionare uno o più valori tra:
 
-* _foglia_;
-* _polvere_.
+* acquerello
+* tempera
+* inchiostro
+* altro
+
+La compilazione del campo è facoltativa.
+
+##### Tools
+Permette di indicare lo strumento con il quale sono realizzati gli elementi paragrafematici. Selezionare uno o più valori tra:
+
+* penna
+* pennello
+* altro
 
 La compilazione del campo è facoltativa.
 
-
-###### Positions
-Permette di indicare la posizione dei paragrafematici attraverso un campo a testo libero.
-
+##### Positions
+Permette di indicare la posizione degli elementi paragrafematici attraverso un campo a testo libero.  
 La compilazione del campo è facoltativa.
+
+#### Description
 
 ##### Description
-
-###### Description
-Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
-
+Permette di descrivere gli elementi paragrafematici nel loro complesso, attraverso un campo a testo libero.  
 La compilazione del campo è facoltativa.
 
-***
-###### Image
-Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-***
+##### Image
+Per inserire immagini degli elementi paragrafematici, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
 
-###### Note
-Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
-
+##### Note
+Si raccolgono qui dati e informazioni relativi agli elementi paragrafematici che non è possibile inserire altrove.  
 La compilazione del campo è facoltativa.
 
 
-#### Spazi bianchi
+### Spazi bianchi
 Questo campo è compilato solo nel caso in cui non sia possibile stabilire a quale tipologia di elemento decorativo corrispondano gli spazi bianchi.  
 Se invece è possibile ricollegare uno spazio bianco ad un determinato elemento decorativo (ad es. uno spazio bianco in una serie di iniziali), esso viene registrato nell' _element_ corrispondente spuntando il flag _spazi bianchi_ nel _thesaurus_ del campo _features_.
-[RICONSIDERARE IL CASO di una serie di inizali con 5 spazi bianchi: creare unico elemento con casella spazi bianchispuntata; o creare due elementi "ini", uno dedicato alle "ini" con spazi bianchi?]
 
-##### General
+#### General
 
-###### Type
-Nel _thesaurus_ è selezionata la voce _spazi bianchi_. La compilazione del campo è obbligatoria.
-
-###### Count
-Permette di indicare il numero di spazi bianchi descritti nell' _element_. 
-
-La compilazione del campo è facoltativa.
-
-###### Location
-Permette di indicare la collocazione degli spazi bianchi secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
-
+##### Type
+Nel _thesaurus_ è selezionata la voce _spazi bianchi_.  
 La compilazione del campo è obbligatoria.
 
-###### Key e parentKey
-Vedi sopra.
-
+##### Count
+Permette di indicare il numero di spazi bianchi descritti nell' _element_.  
 La compilazione del campo è facoltativa.
 
+##### Location
+Permette di indicare la collocazione degli spazi bianchi secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+La compilazione del campo è obbligatoria.
 
-###### Positions
-🚧  NON COMPARE IL CAMPO: bene, così, eliminamo capitolo e diciamo di utilizzare il campo DESCRIPTION
+##### Key
+Non compilare il campo.
 
+##### ParentKey
+Non compilare il campo.
+
+#### Description
 
 ##### Description
-
-###### Description
-Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un campo a testo libero.
-
+Permette di fornire informazioni relative allo spazio bianco (dimensioni, posizione sulla carta, etc.), attraverso un campo a testo libero.  
 La compilazione del campo è facoltativa.
 
-***
-###### Image
+##### Image
 Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
-***
 
-###### Note
-Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove
-
+##### Note
+Si raccolgono qui dati e informazioni relativi all'elemento che non è possibile inserire altrove.  
 La compilazione del campo è facoltativa.
-
 
 
 ## Save ⚠️ 
