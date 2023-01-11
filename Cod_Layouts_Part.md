@@ -1,6 +1,6 @@
 # Cod Layouts Part
 
-_Cod Layouts Part_ raccoglie le indicazioni relative alle dimensioni e allo schema di impaginato. Nel caso di manoscritti compositi o caratterizzati da più schemi di impaginato è possibile creare più elementi Layout.
+**Layouts Part** raccoglie le indicazioni relative alle dimensioni e allo schema di impaginato. Nel caso di manoscritti compositi o caratterizzati da più schemi di impaginato è possibile creare più elementi Layout.
 
 La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codlayoutspart]].
 
