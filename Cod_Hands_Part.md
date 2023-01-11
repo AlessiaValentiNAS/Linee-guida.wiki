@@ -21,46 +21,37 @@ Creando un elemento _hand_ si accede a una schermata introduttiva dove è possib
 * subscriptions
 * references
 
-🚧 🚧 🚧 ### EID
-Permette di attribuire un identificativo convenzionale alla mano, che può essere richiamato in altre sezioni descrittive (parts) dell' item. Per ogni mano utilizzare l'etichetta convenzionale "h" seguita senza spazi da un numero progressivo (es. "h1", "h2", etc.).  
-La compilazione del campo è obbligatoria.
+### EID 🚧 🚧 🚧
+Permette di attribuire un identificativo convenzionale alla mano (PER richiamare in TRIPLE: come collegare a PERSON-COPISTA?)
 
-🚧 La scelta dell'identificativo deve tenere conto delle regole generali di composizione degli EID (questo è eid, quindi unico? o unico nella parte?); il name è arbitrario e human friendly. In ogni caso si usano nomi convenzionali "mano 1", "copista a", o nome di copista quando noto (in questo caso l'EID permetterà il collegamento con l'eventuale Item Person collegato).
+??? Per ogni mano utilizzare l'etichetta convenzionale "h" seguita senza spazi da un numero progressivo (es. "h1", "h2", etc.).  
+La compilazione del campo è ???.
+
+🚧 La scelta dell'identificativo deve tenere conto delle regole generali di composizione degli EID (questo è eid, quindi unico? o unico nella parte?); il name è arbitrario e human friendly. ??? In ogni caso si usano nomi convenzionali "mano 1", "copista a", o ?nome? di copista quando noto (in questo caso l'EID permetterà il collegamento con l'eventuale Item Person collegato).
 
 
-🚧 🚧 🚧 ### Name
+### Name 🚧 🚧 🚧
 Permette di attribuire un nome alla mano. Compilare il campo ripetendo l'ID, a meno che non sia possibile indicare una denominazione convenzionalmente utilizzata negli studi (es. 🚧 )
 
-
-
-
-
-🚧 🚧 🚧 
-* _descriptions_: ospita la descrizione dettagliata dei singoli interventi scrittori;
-* _instances_: indica l'estensione e le caratteristiche generali dei singoli interventi scrittori;
-* _subscriptions_: permette di elencare e descrivere le eventuali sottoscrizioni della mano in oggetto;
-* _references_: permette di registrare l'eventuale bibliografia relativa alla mano in oggetto.
-🚧 🚧 🚧 
-
-Ciascuna di queste sezioni permette la creazione di elementi replicabili (ad es. un elemento _subscriptions_ per ogni sottoscrizione della stessa mano). È consigliabile compilare per prima cosa la sezione _instance_. Con _instance_ si indica ogni distinto intervento scrittorio effettuato da una stesso mano: 🚧 
-
-     Non è stabilito un criterio univoco per l'individuazione delle diverse _instances_.
-     Una sezione di codice trascritta da un unico copista che non presenti sostanziali differenze di scrittura può essere espressa come un'unica _instance_.
-     Se invece in una porzione di codice trascritta da una stessa mano sono individuabili differenze formali nella scrittura (ad es. mutamento di tipologia grafica), o sono ricostruibili fasi di copia distinte cronologicamente e logicamente (come l'apposizione, da parte del copista stesso, di elementi paratestuali come rubriche, postille, commenti), queste sono espresse come _instances_ differenti.
-     In ogni caso, la creazione di _instances_ rimane a discrezione del compilatore, dipendendo, da un lato, dalla presenza di segni che permettono di distinguere i singoli atti scrittori, dall'altro dal grado di approfondimento con cui si vuole descrivere la mano.
-
-Ad ogni _instance_ corrisponde almeno una _description_. Se nella sezione _instances_ si precisa la localizzazione sul codice dell'intervento scrittori e si presentano alcune informazioni di carattere generale (tipologia grafico, tipo di intervento scrittorio, colore dell'inchiostro, dati cronotopici dell'atto di copia), nella sezione _description_ è possibile fornire una descrizione più approfondita, fino al livello dei singoli segni. 
-
-      Una _instance_ andrà collegata necessariamente a una _description_. 
-      È possibile comunque riferirsi ad un'unica _description_ per più _instances_, quando queste non presentino evidenti divergenze formali (o quando la _description_ sia abbastanza generica da comprenderle tutte).
-
-!!!
-Se una stessa mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.
-     
+  
 ### Instances
-Permette di indicare la localizzazione sul manoscritto dei singoli interventi scrittori e di offrirne una descrizione generale. 
+La sezione permette di indicare la localizzazione sul manoscritto di singoli interventi scrittori e di offrirne una descrizione generale. 
 
-L'elemento è replicabile per ogni singolo intervento scrittorio. La compilazione è obbligatoria: ogni mano deve essere espressa da almeno una _instance_.
+Se una stessa mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.
+
+> Ogni _instance_ rappresenta un distinto intervento scrittorio riconducibile a una stessa mano.
+> Non è stabilito un criterio univoco per l'individuazione di _instances_ distinte
+> Una sezione di codice trascritta da un unico copista che non presenti sostanziali differenze di scrittura può essere espressa come un'unica _instance_.
+> Se invece in una porzione di codice trascritta da una stessa mano sono individuabili differenze formali nella scrittura (ad es. mutamento di tipologia grafica), o sono ricostruibili fasi di copia distinte cronologicamente e logicamente (come l'apposizione, da parte del copista stesso, di elementi paratestuali come rubriche, postille, commenti), queste sono espresse come _instances_ differenti.
+> In ogni caso, la creazione di _instances_ rimane a discrezione del compilatore, dipendendo, da un lato, dalla presenza di elementi che permettono di distinguere i singoli atti scrittori, dall'altro dal grado di approfondimento con cui si vuole descrivere la mano.
+
+Ad ogni _instance_ corrisponde almeno una **_description_**. Se nella sezione _instances_ si precisa la localizzazione sul codice dell'intervento scrittorio e si presentano alcune informazioni di carattere generale (tipologia grafica, tipo di intervento scrittorio, colore dell'inchiostro, dati cronotopici dell'atto di copia), nella sezione _description_ è possibile fornire una descrizione più approfondita, fino al livello dei singoli segni.  
+È perciò consigliabile compilare la sezione _instance_ prima della sezione _description_.  (NB: ma dopo aver creato description bisogna riaprire instance per inserire key)
+Una _instance_ è collegata alla _description_ ad essa relativa attraverso il campo _description key_.
+È possibile comunque riferirsi ad un'unica _description_ per più _instances_, quando queste non presentino evidenti divergenze formali (o quando la _description_ sia abbastanza generica da comprenderle tutte).
+
+
+La sezione _instance_ è replicabile per ogni singolo intervento scrittorio. La compilazione è obbligatoria: ogni mano deve essere espressa da almeno una _instance_.
 
 ⚠️ Per ogni elemento _instance_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
@@ -88,7 +79,8 @@ Permette di indicare la localizzazione sul codice dell'intervento sul codice, se
 La compilazione del campo è obbligatoria.
 
 #### Description key
-Permette di attribuire una chiave alla _instance_ che permette il collegamento con una _description_. Per collegare una _instance_ a una _description_ è necessario compilare il campo _key_ della sezione _description_ con la stessa chiave attribuita alla _instance_.
+Permette di collegare la _instance_ a una _description_ richiamando la _key_ corrispondente.  
+⚠️  Questo campo compare solo dopo la creazione di almeno un elemento _description_. Quando è creata una _description_ è possibile attribuirle un'etichetta attraverso il campo _key_. Questa _key_ può essere richiamata nel campo _description key_ di _instance_ per collegare quest'ultima alla descrizione corrispondente: cliccando sul campo comparirà la lista delle _descriptionKeys_ relative alle _descriptions_ precedentemente create.
 
 #### Typologies
 Permette di indicare la tipologia dell'intervento scrittorio. Selezionare uno o più valori tra:
@@ -120,12 +112,13 @@ La compilazione del campo è 🚧 obbligatoria.
 
 #### Chronotopes
 Permette di indicare i dati cronologici relativi all'intervento scrittorio, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
-Se la datazione è deriva da una sottoscrizione (registrata nella sezione _subscriptions_), nel _tag_ relativo a _place_ e/o a _date_ si indica "sottoscrizione".
+Se la datazione è derivata da una sottoscrizione (registrata nella sezione _subscriptions_), nel _tag_ relativo a _place_ e/o a _date_ si indica "sottoscrizione".
 
 La compilazione del campo è 🚧 obbligatoria (anche solo indicando una data al secolo).
 
 ### Images
 Per inserire immagini di una o più carte del codice che trasmettono l'intervento scrittorio, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+
 
 ### Descriptions
 Ospita la descrizione dettagliata di uno o più interventi scrittori.
@@ -135,19 +128,20 @@ L'elemento è replicabile. La sua compilazione è !facoltativa!.
 ⚠️ Per ogni elemento _description_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 #### Key
-Permette di indicare la _instance_ a cui la descrizione si riferisce. Cliccando sul campo comparirà la lista delle _descriptionKeys_ inserite nelle _instances_ precedentemente create. Attraverso una selezione multipla, è possibile riferire la descrizione a più _instances_.
+Permette di attribuire alla descrizione un'etichetta che ne permetta il collegamento con uno più elementi _instance_, attraverso il campo _description key_ [LINK INTRATESTUALE].
 
 La compilazione del campo è 🚧 obbligatoria.
 
 #### Description
-Permette di inserire, in forma di stringa di testo libero, una descrizione discorsiva delle caratteristiche della mano (limitatamente agli interventi scrittori indicati nel campo _key_).
+Permette di inserire, in forma di stringa di testo libero, una descrizione discorsiva delle caratteristiche della mano o degli interventi scrittori che si riferiscono alla descrizione.
+
+> Si descrivono l’aspetto generale della scrittura e lettere ed elementi grafici caratterizzanti; si segnala la presenza di note in margine di mano del copista [già indicato in instances: typologies]; si segnala l’eventuale uso di scritture diverse rispetto a quelle del testo ad uso distintivo. Si segnalano segni di paragrafatura o segni di attenzione (maniculae, schemi, ecc.), appartenenti a tutti gli effetti del progetto di copia, specificando (se ritenuto opportuno) in quali punti del testo si trovano e che funzione hanno.
 
 La compilazione del campo è obbligatoria.
 
-🚧 Si descrivono l’aspetto generale della scrittura e lettere ed elementi grafici caratterizzanti; si segnala la presenza di note in margine di mano del copista [già indicato in instances: typologies]; si segnala l’eventuale uso di scritture diverse rispetto a quelle del testo ad uso distintivo. Si segnalano segni di paragrafatura o segni di attenzione (maniculae, schemi, ecc.), appartenenti a tutti gli effetti del progetto di copia, specificando (se ritenuto opportuno) in quali punti del testo si trovano e che funzione hanno.
 
 #### Notes
-Permette di selezionare dal menù a tendina la tipologia di intervento da descrivere, scegliendo tra iniziali, correzioni, interpunzione, abbreviazioni e compilando il relativo campo libero:
+Permette di selezionare dal menù a tendina la tipologia di intervento da descrivere, scegliendo tra iniziali, correzioni, interpunzione, abbreviazioni e compilando il relativo campo a testo libero:
 
 * _initials_: si specifica l’eventuale uso di iniziali al tratto con funzione significativa, con eventuali esempi ritenuti particolarmente caratterizzanti
 * _corrections_: si descrive la tipologia del sistema correttivo, con eventuali esempi ritenuti particolarmente caratterizzanti.
@@ -188,9 +182,10 @@ La compilazione del campo è facoltativa.
 
 
 ### Subscriptions
-Permette di elencare e descrivere le eventuali sottoscrizioni della mano in oggetto. L'appartenenza della sottoscrizione a una determinata _instances_ è stabilita automaticamente attraverso l'incrocio dei dati relativi a _CodLocation_.
+Permette di elencare e descrivere le eventuali sottoscrizioni del copista cui appartiene la mano in oggetto.  
+La pertinenza della sottoscrizione a una determinata _instances_ (utile, ad esempio, per stabilire le datazioni relative di più interventi scrittori della stessa mano) è stabilita automaticamente attraverso l'incrocio dei dati relativi a _CodLocation_.
 
-L'elemento è replicabile per ogni singola sottoscrizione. 
+L'elemento è replicabile per ogni singola sottoscrizione. La sua compilazione è obbligatoria in presenza di sottoscrizione.
 
 ⚠️ Per ogni elemento _subscription_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
@@ -223,12 +218,11 @@ La compilazione del campo è facoltativa.
 ### References
 Permette di registrare l'eventuale bibliografia relativa alla mano in oggetto.   
 
-L'elemento è replicabile per ogni voce bibliografica. 
+L'elemento è replicabile per ogni voce bibliografica. La sua compilazione è facoltativa.
 
 ⚠️ Per ogni elemento _reference_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 La sezione è compilata secondo le norme definite per [[bibliography|bibliography]].
-
 
 
 ## Save ⚠️ 
