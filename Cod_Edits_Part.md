@@ -6,15 +6,15 @@ La descrizione del modello è disponibile su [[Github|https://github.com/vedph/c
 Per aggiungere la parte, selezionare **_edits_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
 ## Edit
-Per ogni testo collegato è creato un elemento _edit_ mediante un [[editor|Editor_Brick]].
+Per ogni intervento scrittorio è creato un elemento _edit_ mediante un [[editor|Editor_Brick]].
 
 ⚠️ Per ogni elemento _edit_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 ### EID
 Permette di attribuire un identificativo arbitrario all'intervento scrittorio. Questo potrà essere utilizzato per collegare l'intervento a un evento relativo alla storia del manoscritto.
    
-     Se sul codice è presente una nota di possesso che permette di stabilire che il codice è stato posseduto da un personaggio noto, procedo in questo modo:
-     Nella parte Edits registro, trascrivo e descrivo la nota di possesso. A questa sarà attribuito un EID. Quando compilo la parte Historical Events creerò un evento "possesso" che avrà come Related Entities il possessore del codice (type: posseduto da) e l'EID dell'Edit in questione (type: testimoniato da).
+🚧      Se sul codice è presente una nota di possesso che permette di stabilire che il codice è stato posseduto da un personaggio noto, procedo in questo modo:
+     Nella parte Edits registro, trascrivo e descrivo la nota di possesso. A questa sarà attribuito un EID. Quando compilo la parte Historical Events creerò un evento "possesso" che avrà come Related Entities il possessore del codice (type: posseduto da) e l'EID dell'Edit in questione (type: testimoniato da). 🚧 
 
 ### Type
 Permette di indicare la tipologia dell'intervento scrittorio. Selezionare uno o più valori tra:
