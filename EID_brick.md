@@ -3,7 +3,7 @@
 inter-parte:
 * person (autori, corrispondenti, copisti, etc.)
 * opere (Text Item, Contents)
-* mansocritti (Ms Item, Witnesses)
+* mansocritti (Ms Item, Witnesses) ma non solo anche HANDS [problema univocità senza utilizzo authority file per Hands]
 Mettere link ad authority file di persone opere ms
 
 
