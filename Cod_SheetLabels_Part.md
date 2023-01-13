@@ -6,11 +6,11 @@ La descrizione del modello è disponibile su [[Github|https://github.com/vedph/c
 Per aggiungere la parte, selezionare **_sheet labels_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
 ## Labels 
-La sezione permette di descrivere e rappresentare su una tabella le carte del codice e i relativi sistemi di numerazione e segnatura, nonché la loro struttura fascicolare.
+La sezione permette di descrivere e rappresentare su una tabella le carte del codice e i relativi sistemi di numerazione e segnatura, nonché la struttura fascicolare.
 
 L'interfaccia presenta due operatori: _action_ e _adder_. Questi operatori permettono di creare e modificare una tabella. Nella tabella le righe rappresentano le carte reali del manoscritto; le colonne rappresentano i sistemi di etichettatura delle carte reali (numerazione e segnature) e la loro struttura fascicolare.
 
-Nei due capitoli seguenti sono descritte le modalità di funzionamento degli operatori; nel terzo capitolo è illustrata la procedura da seguire per la compilazione della tabella e per la descrizione di numerazione, fascicolatura, richiami, segnature.
+Nei capitoli 'Adder' e 'Action' sono descritte le modalità di funzionamento degli operatori; nel capitolo 'Procedura' è illustrata la procedura da seguire per la compilazione della tabella e per la descrizione di numerazione, fascicolazione, richiami, segnature.
 
 ### Adder
 Permette di aggiungere righe e colonne alla tabella. 
@@ -30,14 +30,14 @@ Il campo _type_ permette di selezionare il tipo di elemento da aggiungere. Gli e
 #### Rows
 Inserendo un elemento di tipo _rows_ si aggiungono righe alla tabella. Il campo _count_ permette di indicare il numero di righe da aggiungere per ogni elemento
 
-* _body_: permette di inserire le carte reali del manoscritto. Selezionando il _type_ _body_ e inserendo in _count_ il numero complessivo delle carte, ogni facciata delle carte inserite sarà rappresentata come una riga nella tabella. La tabella sarà dunque costituita da un numero di righe doppio rispetto al numero inserito in _count_.
-* _front endleaf_ e _back endleaf_: permettono di inserire le carte di guardia rispettivamente anteriori e posteriori. Selezionando il _type_ _front endleaf_ o _back endleaf_, e inserendo in _count_ il numero complessivo delle carte di guardia anteriori o posteriori, ogni facciata delle carte inserite sarà rappresentata come una riga nella tabella. Le righe relative alle carte di guardia anteriori saranno inserite prima della prima carta del corpo del codice; le righe relative alle carte di guardia posteriori saranno inserite dopo l'ultima carta del corpo del codice. Ulteriori informazioni relative alle carte di guardia potranno essere inserite nella sezione [[Endleaves|Cod_SheetLabels_Part##Endleaves]] .
+* _body_: permette di inserire le carte reali del manoscritto. Selezionando il _type_ _body_ e inserendo in _count_ il numero complessivo delle carte, ogni facciata (recto e verso) delle carte inserite sarà rappresentata come una riga nella tabella.  
+* _front endleaf_ e _back endleaf_: permettono di inserire le carte di guardia rispettivamente anteriori e posteriori. Selezionando il _type_ _front endleaf_ o _back endleaf_, e inserendo in _count_ il numero complessivo delle carte di guardia anteriori o posteriori, ogni facciata (recto e verso) delle carte inserite sarà rappresentata come una riga nella tabella. Le righe relative alle carte di guardia anteriori saranno inserite prima della prima carta del corpo del codice; le righe relative alle carte di guardia posteriori saranno inserite dopo l'ultima carta del corpo del codice. Ulteriori informazioni relative alle carte di guardia potranno essere inserite nella sezione [[Endleaves|Cod_SheetLabels_Part##Endleaves]] .
 
 #### Columns
 Inserendo un elemento di tipo _columns_ si aggiungono colonne alla tabella. Per ogni elemento si aggiunge una sola colonna alla volta, corrispondente al tipo prescelto:
 
 * creando un elemento _quire_ nella tabella sarà aggiunta una colonna identificata dalla sigla _q_. È possibile creare un solo elemento del tipo _quire_. Il campo _name_ viene lasciato vuoto.
-* creando un elemento _numbering_ nella tabella sarà aggiunta una colonna identificata dalla sigla _n_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _numbering_. Per la numerazione principale il campo _name_ è lasciato vuoto; tale numerazione sarà utilizzata come riferimento ogni volta che nello stesso _item_ è compilata una [[Cod Location|Cod_LocationRange_Brick]]. Per le numerazioni secondarie la compilazione del campo _name_ permette di aggiungere un'etichetta convenzionale.
+* creando un elemento _numbering_ nella tabella sarà aggiunta una colonna identificata dalla sigla _n_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _numbering_. Per la numerazione principale il campo _name_ è lasciato vuoto; tale numerazione sarà utilizzata come riferimento ogni volta che nello stesso _item_ saranno indicate le carte, compilando una [[Cod Location|Cod_LocationRange_Brick]]. Per le numerazioni secondarie la compilazione del campo _name_ permette di aggiungere un'etichetta convenzionale.
 * creando un elemento _catchword_ nella tabella sarà aggiunta una colonna identificata dalla sigla _c_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _catchword_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
 * creando un elemento _signature_ nella tabella sarà aggiunta una colonna identificata dalla sigla _s_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _signature_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
 * creando un elemento _register_ nella tabella sarà aggiunta una colonna identificata dalla sigla _r_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _register_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
@@ -50,16 +50,17 @@ Permette, selezionando una colonna, sia di inserire/modificare le etichette attr
 
 * _column_: permette di selezionare la colonna su cui si vuole intervenire; 
 * _edit the selected column definition_: apre un editor che permette di fornire una descrizione dell'elemento prescelto. L'editor è utilizzabile per i soli elementi di tipo _numbering_, _catchword_, _signature_, _register_;
-* _action_: è deputato all'inserimento di una **formula** che consente la compilazione rapida delle celle della colonna. L'editor è utilizzabile per i soli elementi di tipo _quire_, _numbering_, _signature_, _register_. Alternativamente, è possibile modificare direttamente il valore di una cella cliccando sul bottone _edit value_. Per ogni casella  è possibile anche aggiungere una nota cliccando sul bottone _edit note_.
+* _action_: è deputato all'inserimento di una **formula** che consente la compilazione rapida delle celle della colonna. L'editor è utilizzabile per i soli elementi di tipo _quire_, _numbering_, _signature_, _register_. Alternativamente, è possibile modificare direttamente il valore di ogni cella cliccando sul bottone _edit value_. Per ogni cella è possibile anche aggiungere una nota cliccando sul bottone _edit note_.
 
-Il funzionamento della **formula** è dettagliato nei capitoli dedicati alla compilazione di _numbering_ e _quires_.
+Il funzionamento della **formula** è dettagliato nei capitoli dedicati alla compilazione di _numbering_ e _quires_.  
 La sintassi della formula si articola in questo modo
 
+!!!
      numero di carta x numero di etichette = valore dell'etichetta
      -con il numero di carta si indica la carta reale da cui si intende cominciare l'attribuzione delle etichette;
      -con il numero di etichette si indica quante volte deve essere ripetuto il sistema di etichettatura specificato come valore dell'etichetta;
      -con il valore dell'etichetta si indica quale tipo di etichettatura si desidera assegnare alle celle.
-
+!!!
 
 ### Procedura
 Per la creazione e la compilazione della tabella è auspicabile seguire una procedura standardizzata, verificando ad ogni passaggio la correttezza delle informazioni inserite. 
@@ -147,7 +148,7 @@ L'editor prevede i seguenti campi:
 ⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.
 
 
-#### Catchword
+#### Catchwords
 
 a) La colonna relativa ai richiami è creata attraverso l'aggiunta di un elemento _catchword_ attraverso l' _adder_, secondo le modalità descritte sopra. È possibile assegnare, attraverso il campo _name_, un nome arbitario, che sarà aggiunto come suffisso al nome della colonna.
 
@@ -162,6 +163,8 @@ L'editor prevede i seguenti campi:
 * _vertical_: spuntare se i richiami sono verticali (il sistema seleziona automaticamente l’opzione più comune, ovvero la disposizione orizzontale);
 * _decoration_: descrizione di eventuali motivi decorativi relativi ai richiam;
 * _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali irregolarità nell'uso dei richiami.
+
+COSA NUOVA
 
 ⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.
 
