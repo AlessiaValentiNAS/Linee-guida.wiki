@@ -8,9 +8,10 @@ Per aggiungere la parte, selezionare **_sheet labels_** dal menu a tendina, quin
 ## Labels 
 La sezione permette di descrivere e rappresentare su una tabella le carte del codice e i relativi sistemi di numerazione e segnatura, nonché la struttura fascicolare.
 
-L'interfaccia presenta due operatori: _action_ e _adder_. Questi operatori permettono di creare e modificare una tabella. Nella tabella le righe rappresentano le carte reali del manoscritto; le colonne rappresentano i sistemi di etichettatura delle carte reali (numerazione e segnature) e la loro struttura fascicolare.
+L'interfaccia presenta due operatori: _action_ e _adder_. Questi operatori permettono di creare e modificare una tabella. Nella tabella le righe rappresentano le carte reali del manoscritto; le colonne rappresentano la fascicolazione e i sistemi di numerazione e segnatura.  
 
-Nei capitoli 'Adder' e 'Action' sono descritte le modalità di funzionamento degli operatori; nel capitolo 'Procedura' è illustrata la procedura da seguire per la compilazione della tabella e per la descrizione di numerazione, fascicolazione, richiami, segnature.
+Nei capitoli 'Adder' e 'Action' sono descritte le modalità teoriche di funzionamento degli operatori; nel capitolo 'Procedura' sono illustrati i passaggi da seguire per la compilazione della tabella e per la descrizione di numerazione, fascicolazione, richiami, segnature.  
+Le istruzioni fondamentali per la compilazione della parte sono quindi consultabili al capitolo **'Procedura' [link]**, al quale si può passare direttamente.  
 
 ### Adder
 Permette di aggiungere righe e colonne alla tabella. 
@@ -26,21 +27,6 @@ Il campo _type_ permette di selezionare il tipo di elemento da aggiungere. Gli e
    * catchword
    * signature
    * register
-
-#### Rows
-Inserendo un elemento di tipo _rows_ si aggiungono righe alla tabella. Il campo _count_ permette di indicare il numero di righe da aggiungere per ogni elemento
-
-* _body_: permette di inserire le carte reali del manoscritto. Selezionando il _type_ _body_ e inserendo in _count_ il numero complessivo delle carte, ogni facciata (recto e verso) delle carte inserite sarà rappresentata come una riga nella tabella.  
-* _front endleaf_ e _back endleaf_: permettono di inserire le carte di guardia rispettivamente anteriori e posteriori. Selezionando il _type_ _front endleaf_ o _back endleaf_, e inserendo in _count_ il numero complessivo delle carte di guardia anteriori o posteriori, ogni facciata (recto e verso) delle carte inserite sarà rappresentata come una riga nella tabella. Le righe relative alle carte di guardia anteriori saranno inserite prima della prima carta del corpo del codice; le righe relative alle carte di guardia posteriori saranno inserite dopo l'ultima carta del corpo del codice. Ulteriori informazioni relative alle carte di guardia potranno essere inserite nella sezione [[Endleaves|Cod_SheetLabels_Part##Endleaves]] .
-
-#### Columns
-Inserendo un elemento di tipo _columns_ si aggiungono colonne alla tabella. Per ogni elemento si aggiunge una sola colonna alla volta, corrispondente al tipo prescelto:
-
-* creando un elemento _quire_ nella tabella sarà aggiunta una colonna identificata dalla sigla _q_. È possibile creare un solo elemento del tipo _quire_. Il campo _name_ viene lasciato vuoto.
-* creando un elemento _numbering_ nella tabella sarà aggiunta una colonna identificata dalla sigla _n_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _numbering_. Per la numerazione principale il campo _name_ è lasciato vuoto; tale numerazione sarà utilizzata come riferimento ogni volta che nello stesso _item_ saranno indicate le carte, compilando una [[Cod Location|Cod_LocationRange_Brick]]. Per le numerazioni secondarie la compilazione del campo _name_ permette di aggiungere un'etichetta convenzionale.
-* creando un elemento _catchword_ nella tabella sarà aggiunta una colonna identificata dalla sigla _c_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _catchword_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
-* creando un elemento _signature_ nella tabella sarà aggiunta una colonna identificata dalla sigla _s_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _signature_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
-* creando un elemento _register_ nella tabella sarà aggiunta una colonna identificata dalla sigla _r_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _register_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
 
 
 ### Action
@@ -61,6 +47,55 @@ La sintassi della formula si articola in questo modo
      -con il numero di etichette si indica quante volte deve essere ripetuto il sistema di etichettatura specificato come valore dell'etichetta;
      -con il valore dell'etichetta si indica quale tipo di etichettatura si desidera assegnare alle celle.
 !!!
+
+### Rows
+Per aggiungere righe alla tabella, selezionare un elemento di tipo _rows_.  
+Il campo _count_ permette di indicare il numero di righe da aggiungere per l'elemento selezionato.
+
+* _body_: permette di inserire le carte che compongono il corpo del manoscritto.  
+Nel campo _type_ selezionare _body_; nel campo _count_ inserire il numero complessivo delle carte del corpo del manoscritto; cliccare il comando _+ add_.  
+In questo modo viene creato un numero di righe pari al numero delle facciate (recto o verso) delle carte del corpo del manoscritto.  
+Ad ogni riga è attribuita automaticamente un'etichetta costituita da un numero arabo progressivo seguito dall'indicazione r/v: 1r, 1v, 2r, 2v, etc..
+
+* _front endleaf_: permette di inserire le carte di guardia anteriori.  
+Nel campo _type_ selezionare _front endleaf_; nel campo _count_ inserire il numero complessivo delle carte di guardia anteriori; cliccare il comando _+ add_.  
+In questo modo viene creato un numero di righe pari al numero delle facciate (recto o verso) delle carte di guardia anteriori.  
+Ad ogni riga è attribuita automaticamente un'etichetta costituita da un numero arabo progressivo seguito dall'indicazione r/v, tra parentesi tonde: (1r), (1v), (2r), (2v), etc.  
+Ulteriori informazioni relative alle carte di guardia potranno essere inserite nella sezione [[Endleaves|Cod_SheetLabels_Part##Endleaves]] .
+
+* _back endleaf_: permette di inserire le carte di guardia posteriori.  
+Nel campo _type_ selezionare _back endleaf_; nel campo _count_ inserire il numero complessivo delle carte di guardia posteriori; cliccare il comando _+ add_.  
+In questo modo viene creato un numero di righe pari al numero delle facciate (recto o verso) delle carte di guardia posteriori.  
+Ad ogni riga è attribuita automaticamente un'etichetta costituita da un numero arabo progressivo preceduto da /, seguito dall'indicazione r/v, tra parentesi tonde: (/1r), (/1v), (/2r), (/2v), etc.  
+Ulteriori informazioni relative alle carte di guardia potranno essere inserite nella sezione [[Endleaves|Cod_SheetLabels_Part##Endleaves]] .
+
+### Columns
+Per aggiungere colonne alla tabella, selezionare un elemento di tipo _columns_.  
+Il campo _name_ permette di attribuire un'etichetta all'elemento selezionato.
+
+* _quire_: permette di inserire una colonna relativa alla fascicolazione del manoscritto.  
+Nel campo _type_ selezionare quire_; il campo _name_ non deve essere compilato; cliccare il comando _+ add_.  
+In questo modo viene creata una colonna etichettata "q", in cui è possibile esprimere la struttura fascicolare del manoscritto
+.  
+Formula
+
+Editor: 
+
+Ad ogni riga è attribuita automaticamente un'etichetta costituita da un numero arabo progressivo seguito dall'indicazione r/v: 1r, 1v, 2r, 2v, etc..
+
+
+Per ogni elemento si aggiunge una sola colonna alla volta, corrispondente al tipo prescelto:
+
+* creando un elemento _quire_ nella tabella sarà aggiunta una colonna identificata dalla sigla _q_. È possibile creare un solo elemento del tipo _quire_. Il campo _name_ viene lasciato vuoto.
+
+
+* creando un elemento _numbering_ nella tabella sarà aggiunta una colonna identificata dalla sigla _n_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _numbering_. Per la numerazione principale il campo _name_ è lasciato vuoto; tale numerazione sarà utilizzata come riferimento ogni volta che nello stesso _item_ saranno indicate le carte, compilando una [[Cod Location|Cod_LocationRange_Brick]]. Per le numerazioni secondarie la compilazione del campo _name_ permette di aggiungere un'etichetta convenzionale.
+* creando un elemento _catchword_ nella tabella sarà aggiunta una colonna identificata dalla sigla _c_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _catchword_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
+* creando un elemento _signature_ nella tabella sarà aggiunta una colonna identificata dalla sigla _s_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _signature_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
+* creando un elemento _register_ nella tabella sarà aggiunta una colonna identificata dalla sigla _r_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _register_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
+
+
+
 
 ### Procedura
 Per la creazione e la compilazione della tabella è auspicabile seguire una procedura standardizzata, verificando ad ogni passaggio la correttezza delle informazioni inserite. 
