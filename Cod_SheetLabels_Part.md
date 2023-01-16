@@ -87,26 +87,26 @@ Il campo _action_ permette, attraverso una specifica formula, di attribuire dei 
 Permette di creare e compilare una colonna relativa alla fascicolazione del manoscritto.  
 È possibile creare un solo elemento del tipo _quire_.  
 
-Per creare la colonna utilizzare i comandi del riquadro _adder_.
-Nel campo _type_ selezionare quire_; il campo _name_ non deve essere compilato.  
+Per creare la colonna utilizzare i comandi del riquadro **_adder_**.
+Nel campo _type_ selezionare _quire_; il campo _name_ non deve essere compilato.  
 Cliccando il comando _+ add_, viene creata una colonna identificata dal titolo "q", deputata alla descrizione della struttura fascicolare del manoscritto.  
 
-Per compilare la colonna utilizzare i comandi del riquadro _action_.
+Per compilare la colonna utilizzare i comandi del riquadro **_action_**.
 Nel campo _column_ selezionare "q".  
-⚠️ [PROMEMORIA] Il campo _edit the selected column definition_ non è attivo per _quire_.  
+Il campo _edit the selected column definition_ non è attivo per _quire_.  
 Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata.  
 La formula consente di inserire in una sola volta fascicoli dello stesso tipo e consecutivi. Per serie di fascicoli di tipo diverso occorrerà ripetere l'operazione cambiando i relativi valori. Per serie molto irregolari o casi specifici, è possibile intervenire direttamente sulle singole celle (vedi oltre).
 
-La formula deve rispettare la seguente sintassi: 
+La **formula** deve rispettare la seguente sintassi: 
 n1 x n2 = q n3 / n4  
-* n1 = il numero della carta fisica (rappresentata sulla tabella nella colonna grigia di sinistra), senza indicazione di recto o verso, da cui parte la fascicolazione che si intende inserire.   
+* n1 = il numero della carta fisica, senza indicazione di recto o verso, da cui parte la fascicolazione che si intende inserire.   
 * n2 = la quantità di fascicoli dello stesso tipo e consecutivi che si intende inserire; 
 * q = operatore specifico per l'aggiunta dei fascicoli, da inserire sempre;
 * n3 = il numero di fascicolo iniziale della serie che si intende inserire;
 * n4 = il numero delle carte che compongono ogni fascicolo della serie che si intende inserire.  
 
-> es. 1x2=q1/4 permette la creazione di due fascicoli di 4 carte a partire da c. 1:
->           -"1": la fascicolazione partirà da carta 1;  
+> es. 1x2=q1/4 permette la creazione di due fascicoli di 4 carte a partire dalla prima carta fisica del corpo del codice:
+>           -"1": la fascicolazione partirà dalla carta contrassegnata "1r" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);  
 >           -"2": saranno creati due fascicoli dello stesso tipo;  
 >           -"q1": il primo fascicolo della serie inserita sarà il fascicolo n. 1;  
 >           -"/4": saranno creati fascicoli della consistenza di 4 carte.    
@@ -143,35 +143,78 @@ Ad esempio, se il primo fascicolo è un quaderno con perdita di una carta (cc. 1
 È possibile segnalare quale sia la carta caduta utilizzando il campo _edit note_ della cella della carta precedente (o della successiva se la caduta interessa la prima carta), che andrà compilato con il segno "-".  
 
 
+##### Numbering
+Permette di creare e compilare una o più colonne relative alla numerazione del manoscritto.  
+È possibile infatti creare un elemento del tipo _numbering_ per ogni differente numerazione presente sul codice.   
+
+Per creare la colonna utilizzare i comandi del riquadro **_adder_**.
+Nel campo _type_ selezionare _numbering_.  
+Il campo _name_ non deve essere compilato per la numerazione di riferimento.  
+Cliccando il comando _+ add_, viene creata una colonna identificata dal titolo "n", deputata alla descrizione della numerazione di riferimento.  
+⚠️ Tale numerazione sarà utilizzata ogni volta che nell' _item_ sarà compilato il campo [[Cod Location|Cod_LocationRange_Brick]]).  
+
+Per tutte le altre numerazioni compilare il campo _name_ con un'etichetta convenzionale (es. "num2", "num.moderna").  
+Cliccando il comando _+ add_, viene creata una colonna identificata dal titolo "n." seguito dall'etichetta scelta.  
+
+Per compilare la colonna utilizzare i comandi del riquadro **_action_**.
+Nel campo _column_ selezionare "n" (o "n.etichetta" per le numerazioni secondarie).  
+
+Il campo _edit the selected column definition_ apre un **editor** che permette di descrivere alcune caratteristiche della numerazione attraverso i seguenti campi:
+* _rank_: non compilare;
+* _pagination_: spuntare nel caso di paginazione (e non di cartulazione);
+* _system_: selezionare un valore tra: arabo; romano; arabo+romano (nel caso di valori espressi con uso di cifre arabiche e numeri romani: es. C20 per 120), misto (nel caso di numerazione che adotta su alcune carte il sistema arabo e su altre quello romano); altro;
+* _technique_: selezionare un valore tra: inchiostro; lapis; n. meccanico; altro;
+* _position_: selezionare un valore tra: marg. sup. est.; marg. sup. cen.; marg. sup. int.; marg. inf. est.; marg. inf. cen.; marg. inf. int.; intercol. sup.; intercol. inf.; altro;
+* _colors_: selezionare un valore tra: bruno scuro, bruno chiaro, rosso, altro;
+* _date_: permette di esprimere la datazione, secondo il modello [[Asserted Date|Asserted_Chronotope_Brick]];
+* _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, segnalando in particolare eventuali salti o errori nella numerazione.
+
+⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.  
+
+Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata.  
+La formula consente di compilare rapidamente la colonna relativa a una numerazione permettendo l'inserimento automatico di serie continue (cifre arabiche, numeri romani, segni alfabetici).  
+Per una numerazione regolare, senza interruzioni o errori, sarà sufficiente l'inserimento di un sola formula; per numerazioni irregolari sarà possibile ricorrere a inserimenti successivi e/o intervenire direttamente sulle singole celle.  
+
+La **formula** per l'inserimento di una **cartulazione** deve rispettare la seguente sintassi:  
+n1 * n2 = n3  
+* n1 = il numero della carta fisica, senza indicazione di recto o verso, da cui parte la cartulazione che si intende inserire.  
+* n2 = la quantità di carte consecutive interessate dalla cartulazione che si intende inserire.  
+* n3 = il valore iniziale della serie che si intende inserire (arabo, romano o alfabetico).  
+
+> es. 1*10=1 permette la creazione di una cartulazione 1-10 a partire dalla prima carta fisica del corpo del codice:
+>           -"1": la cartulazione partirà dalla carta contrassegnata "1r" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);
+>           -"10": la cartulazione interesserà 10 carte (20 caselle);  
+>           -"1": la cartulazione inizierà con il valore 1, e proseguirà automaticamente con le cifre arabiche successive.  
+  
 
 
 
 
-(E TRASFORMA DI SEGUITO IN CAPITOLI, AGGREGANDO I CAPITOLI SINGOLI SOTTO)
-* creando un elemento _numbering_ nella tabella sarà aggiunta una colonna identificata dalla sigla _n_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _numbering_. Per la numerazione principale il campo _name_ è lasciato vuoto; tale numerazione sarà utilizzata come riferimento ogni volta che nello stesso _item_ saranno indicate le carte, compilando una [[Cod Location|Cod_LocationRange_Brick]]. Per le numerazioni secondarie la compilazione del campo _name_ permette di aggiungere un'etichetta convenzionale.
-* creando un elemento _catchword_ nella tabella sarà aggiunta una colonna identificata dalla sigla _c_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _catchword_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
-* creando un elemento _signature_ nella tabella sarà aggiunta una colonna identificata dalla sigla _s_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _signature_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
-* creando un elemento _register_ nella tabella sarà aggiunta una colonna identificata dalla sigla _r_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _register_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
-#### Numbering
-Dopo quella della fascicolazione si inserisce la colonna dedicata alla numerazione. È possibile creare più colonne per descrivere numerazioni concorrenti che si trovano sul manoscritto. Si consiglia di creare sempre per prima la colonna relativa alla numerazione principale (di riferimento), e solo in seguito di aggiungere le colonne relative alle eventuali numerazioni secondarie.
-Dopo aver compilato la colonna della numerazione attraverso la formula o manualmente, è possibile descriverne gli aspetti materiali attraverso una sottoparte dedicata.
-
-a) La colonna relativa alla numerazione è creata attraverso l'aggiunta di un elemento _numbering_ attraverso l' _adder_, secondo le modalità descritte sopra. Per la numerazione principale non inserire nulla nel campo _name_; per le numerazioni secondarie è possibile assegnare, attraverso questo campo, un nome arbitario, che sarà aggiunto come suffisso al nome della colonna (es. "n.secondaria").
-
-b) Dopo aver creato la colonna dedicata a _numbering_ è possibile selezionarla nella casella _action_, utilizzando l'operatore _column_ e selezionando la sigla _n_ (o la sigla seguita da _name_).
-
-c) Una volta selezionata la colonna è possibile compilarla attraverso l'inserimento di una formula nel campo _column_. Per la numerazione la formula deve rispettare la seguente sintassi:
-
-     numero di carta x numero di etichette = valore dell'etichetta
-     -numero di carta: la carta reale da cui si intende cominciare l'inserimento della numerazione;
-     -numero di etichette: quante carte o pagine (l'operatore * permette di inserire cartulazione; % paginazione) devono essere inserite;
-     -valore dell'etichetta: il valore di partenza delle etichette da inserire (arabo, romano o alfabetico).
-
-     es. 1*10=1 permette l'inserimento di 10 carte a partire da c. 1:
-     -"1": l'assegnazione del numero di carta partirà da c. 1;
      -"*10": a partire dalla c. 1 sono inserite le etichette per 10 carte (20 caselle: le etichette _recto_ e _verso_ hanno lo stesso valore);
      -"1": le etichette inserite partiranno da 1, saranno in cifre arabiche;
      -saranno assegnate etichette alla colonna _n_ per le prime 10 carte: 1r e 1v saranno etichettate "1", 2r e 2v "2", etc.
+
+
+Dopo avere inserito la formula, cliccare il comando _Execute_.
+L'applicazione della formula assegna alle celle interessate della colonna _q_ delle etichette, così strutturate:  
+"n1.n2/n3"  
+* n1 = numero di fascicolo;
+* n2 = posizione della carta all'interno del fascicolo;
+* n3 = consistenza del fascicolo.  
+⚠️ Le etichette vengono ripetute identiche per il _recto_ e il _verso_ delle carte.  
+
+> La formula dell'esempio precedente assegna alle carte 1-8 delle etichette, così strutturate:
+> etichetta c. 1 = 1.1/4, ove:  
+>          -"1." indica che la carta fa parte del fascicolo 1;  
+>          -"1/" indica che c. 1 è la prima carta del fascicolo 1;  
+>          -"4" indica che il fascicolo 1 è di 4 carte.  
+> c. 2 sarà etichettata "1.2/4", c. 3 "1.3/4", c. 4 "1.4/4", c. 5 "2.1/4", c. 6 "2.2/4", etc.
+
+
+
+
+
+
 
      es. 11v%4=xi permette l'inserimento di 4 carte a partire da c. 11:
      -"11": l'assegnazione del numero di carta partirà da c. 11v;
@@ -181,18 +224,32 @@ c) Una volta selezionata la colonna è possibile compilarla attraverso l'inserim
 
 È sempre possibile editare manualmente il valore di una cella cliccando sul bottone _edit value_ all'interno della cella. Questo avviene sempre quando l'etichette usate dalla numerazione non coincidano con cifre standard dei sistemi di numerazione utilizzati (es. "12 bis").
 
-d) Il bottone _edit the selected column definition_ dà accesso a un editor che permette di fornire una descrizione della numerazione in oggetto.
-L'editor prevede i seguenti campi:
-* _rank_: lasciare vuoto;
-* _pagination_: spuntare nel caso in cui si abbia paginazione e non cartulazione.;
-* _system_: scegliere dal menù a tendina un sistema di numerazione tra: _arabo_, _romano_, _arabo+romano_ (nel caso di valori espressi con uso di cifre arabiche e numeri romani: es. C20 per 120), _misto_ (nel caso di numerazione che adotta su alcune carte il sistema arabo e su altre quello romano); _altro_.;
-* _techinque_: selezionare dal menù a tendina tra: _inchiostro_, _lapis_, _n. meccanico_, _altro_;
-* _position_: indicare la posizione della numerazione sulla carta, scegliendo dal menù a tendina tra: _marg. sup. est._, _marg. sup. cen._, _marg. sup. int._, _marg. inf. est._, _marg. inf. cen._, _marg. inf. int._, _intercol. sup._, _intercol. inf._, _altro_;
-* _colors_: selezionare dal menù a tendina tra: _bruno scuro_, _bruno chiaro_, _rosso_, _altro_;
-* _date_: permette di esprimere la datazione, secondo il modello Asserted Date;
-* _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali salti o errori nella numerazione.
 
-⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.
+
+!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+⚠️ Per rappresentare ... è necessario compilare manualmente l'etichetta della cella attraverso il suo campo _edit value_.  
+Ad esempio, ...  
+È possibile segnalare ... utilizzando il campo _edit note_ della relativa cella, che andrà compilato con il segno  
+
+⚠️ Per ... è necessario compilare manualmente l'etichetta della cella attraverso il suo campo _edit value_.  
+Ad esempio, ...  
+È possibile... utilizzando il campo _edit note_ della cella ..., che andrà compilato con il segno 
+
+
+
+
+
+(E TRASFORMA DI SEGUITO IN CAPITOLI, AGGREGANDO I CAPITOLI SINGOLI SOTTO)
+
+
+
+* creando un elemento _catchword_ nella tabella sarà aggiunta una colonna identificata dalla sigla _c_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _catchword_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
+* creando un elemento _signature_ nella tabella sarà aggiunta una colonna identificata dalla sigla _s_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _signature_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
+* creando un elemento _register_ nella tabella sarà aggiunta una colonna identificata dalla sigla _r_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _register_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
+
+
 
 
 #### Catchwords
