@@ -93,47 +93,58 @@ Cliccando il comando _+ add_, viene creata una colonna identificata dal titolo "
 
 Per compilare la colonna utilizzare i comandi del riquadro _action_.
 Nel campo _column_ selezionare "q".  
-[PROMEMORIA] Il campo _edit the selected column definition_ non è attivo per _quire_.
+⚠️ [PROMEMORIA] Il campo _edit the selected column definition_ non è attivo per _quire_.  
+Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata.  
+La formula consente di inserire in una sola volta fascicoli dello stesso tipo e consecutivi. Per serie di fascicoli di tipo diverso occorrerà ripetere l'operazione cambiando i relativi valori. Per serie molto irregolari o casi specifici, è possibile intervenire direttamente sulle singole celle (vedi oltre).
 
-!!!!
-SIAMO QUI
+La formula deve rispettare la seguente sintassi: 
+n1 x n2 = q n3 / n4  
+* n1 = il numero della carta fisica (rappresentata sulla tabella nella colonna grigia di sinistra), senza indicazione di recto o verso, da cui parte la fascicolazione che si intende inserire.   
+* n2 = la quantità di fascicoli dello stesso tipo e consecutivi che si intende inserire; 
+* q = operatore specifico per l'aggiunta dei fascicoli, da inserire sempre;
+* n3 = il numero di fascicolo iniziale della serie che si intende inserire;
+* n4 = il numero delle carte che compongono ogni fascicolo della serie che si intende inserire.  
 
-Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata. 
+> es. 1x2=q1/4 permette la creazione di due fascicoli di 4 carte a partire da c. 1:
+>           -"1": la fascicolazione partirà da carta 1;  
+>           -"2": saranno creati due fascicoli dello stesso tipo;  
+>           -"q1": il primo fascicolo della serie inserita sarà il fascicolo n. 1;  
+>           -"/4": saranno creati fascicoli della consistenza di 4 carte.    
+
+Dopo avere inserito la formula, cliccare il comando _Execute_.
+L'applicazione della formula assegna alle celle interessate della colonna _q_ delle etichette, così strutturate:  
+"n1.n2/n3"  
+* n1 = numero di fascicolo;
+* n2 = posizione della carta all'interno del fascicolo;
+* n3 = consistenza del fascicolo.  
+⚠️ Le etichette vengono ripetute identiche per il _recto_ e il _verso_ delle carte.  
+
+> La formula dell'esempio precedente assegna alle carte 1-8 delle etichette, così strutturate:
+> etichetta c. 1 = 1.1/4, ove:  
+>          -"1." indica che la carta fa parte del fascicolo 1;  
+>          -"1/" indica che c. 1 è la prima carta del fascicolo 1;  
+>          -"4" indica che il fascicolo 1 è di 4 carte.  
+> c. 2 sarà etichettata "1.2/4", c. 3 "1.3/4", c. 4 "1.4/4", c. 5 "2.1/4", c. 6 "2.2/4", etc.
+
+>     Ulteriori esempi:  
+>     es. 5x3=q2/8 permette la creazione di  trefascicoli di 8 carte a partire da c. 5
+>     -"5": la fascicolazione partirà da carta 5;  
+>     -"3": saranno creati tre fascicoli dello stesso tipo;  
+>     -"q2": il primo fascicolo della serie inserita sarà il fascicolo n. 2;    
+>     -"/8": saranno creati fascicoli della consistenza di 8 carte;  
+>     Questa formula assegna assegna alla colonna q delle carte 5-28 (24 carte totali) le seguenti etichette: c. 5 "2.1/8", c. 6 "2.2/8",..., c. 12 "2.8/8", c. 13 "3.1/8", ..., c. 20 "3.8/8", c. 21 "4.1/8", ..., c. 28 "4.8/8".  
+
+⚠️ Per rappresentare un fascicolo a cui è stata aggiunta una carta, è necessario compilare manualmente l'etichetta della cella attraverso il suo campo _edit value_.  
+Ad esempio, se il primo fascicolo è un quaderno con aggiunta di una carta (cc. 1-5), dopo aver inserito un quaderno regolare attraverso la formula (1x1=q1/4), occorrerà compilare il campo _edit value_ delle celle relative alle c. 5r e 5v con l'etichetta "1.5/4".  
+È possibile segnalare quale sia la carta aggiunta utilizzando il campo _edit note_ della relativa cella, che andrà compilato con il segno "+".  
+
+⚠️ Per rappresentare un fascicolo a cui è stata sottratta una carta, è necessario compilare manualmente l'etichetta della cella attraverso il suo campo _edit value_.  
+Ad esempio, se il primo fascicolo è un quaderno con perdita di una carta (cc. 1-3), dopo aver inserito un quaderno regolare attraverso la formula (1x1=q1/4), occorrerà, attraverso il campo _edit value_ delle celle relative alle c. 4r e 4v, cancellare l'etichetta ("1.4/4") generata automaticamente dalla formula. In questo modo il fascicolo terminerà a c. 3 con l'etichetta "1.3/4".  
+È possibile segnalare quale sia la carta caduta utilizzando il campo _edit note_ della cella della carta precedente (o della successiva se la caduta interessa la prima carta), che andrà compilato con il segno "-".  
 
 
-a) La colonna relativa alla fascicolazione è creata attraverso l'aggiunta di un elemento _quire_ attraverso l' _adder_, secondo le modalità descritte sopra. Non inserire nulla nel campo _name_ (la fascicolazione è una sola!).
 
-b) Dopo aver creato la colonna dedicata a _quire_ è possibile selezionarla nella casella _action_, utilizzando l'operatore _column_ e selezionando la sigla _q_.
 
-c) Una volta selezionata la colonna è possibile compilarla attraverso l'inserimento di una **formula** nel campo _column_. Per i fascicoli la formula deve rispettare la seguente sintassi:
-
-     numero di carta x numero di etichette = valore dell'etichetta
-     -numero di carta: la carta reale da cui si intende cominciare l'inserimento della fascicolazione;
-     -numero di etichette: quante volte deve essere ripetuto il sistema di fascicolazione specificato come valore dell'etichetta;
-     -valore dell'etichetta: il numero progressivo del fascicolo e la sua consistenza, preceduti da "q" e separati da "/";
-
-     es. 1x1=q1/4 permette la creazione di un fascicolo di 4 carte a partire da c. 1:
-     -"1": l'assegnazione del numero di fascicolo partirà dalla carta 1 (il valore _recto_ è impostato di default per la fascicolazione);
-     -"x1": il tipo di fascicolazione indicato sarà assegnato ad un solo fascicolo;
-     -"=q1/4": il fascicolo aggiunto è il fascicolo n.1, dalla consistenza di 4 carte
-     -saranno assegnate etichette alla colonna _q_ per le prime quattro carte: 1r sarà etichettata "1.1/4":
-          -"1." indica che siamo all'interno del fascicolo 1;
-          -"1/" indica che 1r è la prima carta del fascicolo;
-          -"4" indica che il fascicolo è di 4 carte.
-     -c. 2r sarà etichettata "1.2/4", c. 3r "1.3/4", c. 4r "1.4/4"; il _verso_ delle carte riceve la stessa etichetta del _recto_.
-
-     es. 5x2=q2/8 permette la creazione di due fascicoli di 8 carte a partire da c. 5
-     -"5": l'assegnazione del numero di fascicolo partirà dalla carta 5;
-     -"x2": il tipo di fascicolazione indicato sarà assegnato a due fascicoli;
-     -"=q2/8": il primo fascicolo aggiunto è il fasc. 2, dalla consistenza di 8 carte; sarà aggiunto anche il fasc. 3, sempre di 8 carte.
-     -saranno assegnate etichette alla colonna _q_ per un totale di 16 carte": c. 5r sarà etichettata "2.1/8", c. 6r "2.2/8",..., c. 12r "2.8/8", 
-      a c. 13r inizia il terzo fascicolo, dunque"3.1/8"
-
-È sempre possibile editare manualmente il valore di una cella cliccando sul bottone _edit value_ all'interno della cella. 
-
-🚧 Per i fascicoli irregolari si segnalano seguendo le norme della sintassi sopra definite: vedi IMPRESCINDIBILI
-
-⚠️ Il secondo passaggio consiste nella creazione e nella compilazione della colonna relativa ai fascicoli: il calcolo dei fascicoli permette infatti di controllare la correttezza del conteggio delle carte del corpo del testo.
 
 
 (E TRASFORMA DI SEGUITO IN CAPITOLI, AGGREGANDO I CAPITOLI SINGOLI SOTTO)
