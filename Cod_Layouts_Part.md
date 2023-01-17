@@ -10,7 +10,7 @@ Per aggiungere la parte, selezionare **_layouts_** dal menu a tendina, quindi cl
 Per ogni schema di impaginato è creato un elemento _layout_ mediante un [[editor|Editor_Brick]].
 
 ### Tag
-Permette di attribuire all'elemento un'etichetta utile ai fine della ricerca. 
+Permette di attribuire all'elemento un'etichetta utile ai fine della ricerca.  
 ⚠️ Se lo schema di impaginato include o coincide con la sezione dedicata ai _Rerum vulgarium fragmenta_ utilizzare il tag "RVF". Negli altri casi la compilazione del campo è facoltativa.
 
 ### Sample
@@ -24,7 +24,7 @@ Permette di indicare l'intervallo di carte che presentano lo schema di impaginat
 La compilazione del campo è obbligatoria.
 
 ### Ruling
-Permette di indicare la tecnica di rigatura utilizzata per tracciare lo schema di impaginato. Selezionare una voce dal thesaurus:
+Permette di indicare la tecnica di rigatura utilizzata per tracciare lo schema di impaginato. Selezionare un valore tra:
 * --- (non individuabile)
 * a secco
 * a colore
@@ -46,7 +46,8 @@ Permette di indicare, mediante una stringa di testo libero, la tecnica di foratu
 La compilazione del campo è facoltativa.
 
 ### Cols
-Permette di indicare il numero delle colonne.
+Permette di indicare il numero delle colonne.  
+⚠️ Se non è possibile identificare la distribuzione del testo su una o più colonne compilare il campo con il valore “0”.  
 
 La compilazione del campo è obbligatoria.
 
