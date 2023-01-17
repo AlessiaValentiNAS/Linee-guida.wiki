@@ -354,18 +354,20 @@ Si ricorre a questa modalità di compilazione nel caso in cui si vogliano regist
 
 
 ## Endleaves
-La sezione permette di elencare e descrivere le carte di guardia. Per descrivere le carte di guardia aggiungere un elemento _endleaf_ mediante [[editor|Editor_Brick]].
-Per ogni elemento _endleaf_ è possibile indicare:
-* _location_: la posizione, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]]; sarà possibile selezionare le carte di guardia inserite in tabella nella sezione _label_;
-* _material_: selezionare da thesaurus tra: "membr." e "cart."
-* _tag_: etichetta utile ai fine della ricerca;
-* _chronotope_: indicare data e luogo della carta secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
+La sezione permette di elencare e descrivere le carte di guardia.  
+Per descrivere le carte di guardia aggiungere un elemento _endleaf_ mediante [[editor|Editor_Brick]].  
+
+Per ogni elemento _endleaf_ è possibile compilare i seguenti campi:  
+* _location_: permette di indicare la carta di guardia da descrivere, selezionandola tra quelle precedentemente create (da menu a tendina);  
+* _material_: selezionare un valore tra: membr.; cart.
+* _tag_: permette di inserire un'etichetta utile ai fine della ricerca;
+* _chronotope_: indicare data e luogo della carta di guardia secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
 ⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.
 
 
 ## Help
-Offre una pagina di aiuto con le istruzioni per la compilazioni della sezione label.
+Offre una pagina di aiuto con le istruzioni per la compilazione della sezione label.
 
 
 ## Save ⚠️ 
