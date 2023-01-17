@@ -21,7 +21,9 @@ Il rank è l'indice numerico di affidabilità associato al dato inserito. Va da 
 
 In caso di più ipotesi equivalenti, è possibile tuttavia inserire più dati con rank=2 o rank=3.
 
-**Se non compilato**, il rank è sempre uguale a 0.
+**Se non compilato**, il rank è sempre uguale a 0. [🚧 ⚠️⚠️⚠️ Per noi equiparato a dato certo] 
+
+🚧 valuta utilizzo 1=doc.arch.; 2=ipotesi certa; 3=ipotesi incerta; 4=ipotesi improbabile
 
 ##  Note  
 
