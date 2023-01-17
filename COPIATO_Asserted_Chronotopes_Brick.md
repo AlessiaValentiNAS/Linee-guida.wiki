@@ -46,4 +46,9 @@ I flag non solo esclusivi: è possibile sceglierne più di uno. L’inserimento 
 
 Dopo aver inserito una datazione attraverso il visual editor **è necessario salvare** cliccando sul **bottone di spunta blu** nel box dell'editor.
 
-🚧 ⚠️ Per specifici aspetti relativi ai manoscritti corrispondenza etichette generiche secoli
+🚧 ⚠️ Per tutti i casi in cui sia prassi indicare i dati cronologici con formulazioni di massima tipo "moderna", "recente", è opportuno indicare l'intervallo cronologico facendo riferimento alla seguente tavola di corrispondenza:
+* coeva: indicare il secolo di datazione dell'oggetto;  
+* antica: entro il sec. XVI;  🏃 
+* moderna: entro il sec. XIX;  🏃 
+* recente: secc. XX-XXI.  🏃 
+🚧 
