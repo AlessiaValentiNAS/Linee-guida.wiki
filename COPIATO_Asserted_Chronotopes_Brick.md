@@ -38,3 +38,5 @@ se si stratta di una datazione approssimativa (flag about), dubbia (flag dubious
 I flag non solo esclusivi: è possibile sceglierne più di uno. L’inserimento di *value* è obbligatorio: se non è conosciuto, inserire il secolo di riferimento (per esempio XIV sec per la datazione di una lettera di Petrarca) o un'intervallo di secoli.
 
 Dopo aver inserito una datazione attraverso il visual editor **è necessario salvare** cliccando sul **bottone di spunta blu** nel box dell'editor.
+
+🚧 ⚠️ Per specifici aspetti relativi ai manoscritti corrispondenza etichette generiche secoli
