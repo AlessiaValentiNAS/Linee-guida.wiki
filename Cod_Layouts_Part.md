@@ -51,21 +51,18 @@ Permette di indicare il numero delle colonne.
 La compilazione del campo è obbligatoria.
 
 ### Count
-!!!!MODELLO MODIFICATO: ORA RIGHE e LINEE SU ID
-
 Permette di inserire il numero di linee e di righe della pagina. 
 
 Per creare un nuovo elemento cliccare _+add count_. Ogni _count_ è provvisto di: 
-* _ID_: compilare con "rr." per le righe o "ll." per le linee;
+* _ID_: selezionare "righe" o "linee";
 * _value_: indicare il valore misurato; 
-* _tag_: selezionare "righe" o "linee";
-* _note_: eventuali precisazioni (🚧 ad es. per linee variabili: allegare foto con esempi).
+* _tag_: permette di inserire un'etichetta utile ai fini della ricerca;
+* _note_: permette di aggiungere eventuali annotazioni.  
 
-🚧
+
 Si registrano di norma i valori riscontrati sulla carta _sample_.  
-Se tali valori non sono rappresentativi della prassi osservata dal copista nel _range_ di carte del _layout_ in oggetto (perché ad esempio le righe finali sono lasciate vuote dopo la fine di un testo), è necessario creare ulteriori elementi _count_ con _ID_ "rr.range" o "ll.range" per esprimere il numero di righe o di linee generalmente utilizzate per quel _layout_.  
-Valutare se per sezioni fortemente irregolari, aggiungere ala notazione "ll." derivante dal sample, la notazione del minimo e del massimo di linee utilizzate (chiamandole "ll.range.min" o "ll.range.max") oppure (soluzione preferibile per semplicità) limitarsi a una segnalazione dell'irregolarità nel campo _note_ relativo a "ll.".
-🚧
+Se tali valori non sono rappresentativi della prassi osservata dal copista nel _range_ di carte del _layout_ in oggetto (perché ad esempio le righe finali della carta _sample_ sono lasciate vuote dopo la fine di un testo), è necessario creare ulteriori elementi _count_ con _ID_ "righe" o "linee" per esprimere il numero di righe o di linee generalmente utilizzate per quel _layout_, aggiungendo a questi valori il _tag_ "prevalente".  
+Per layout fortemente irregolari è possibile inserire, oltre ai valori riscontrati sulla carta _sample_, i valori corrispondenti al numero di linee e righe minimo e massimo, aggiungendovi i tag "max" o "min"; è altresì possibile, per semplicità, segnalare l'irregolarità nel campo _note_ dei singoli valori.  
 
 La compilazione del campo è facoltativa, ma fortemente raccomandata.
 
