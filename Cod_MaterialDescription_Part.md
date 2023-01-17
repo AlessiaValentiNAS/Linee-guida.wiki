@@ -72,7 +72,7 @@ Permette di indicare la data e il luogo di produzione del manoscritto o dell'uni
 
 La compilazione del campo è obbligatoria.  
  
-Per il luogo, compilare il campo con un unico valore, corrispondente all'indicazione geografica più precisa tra città/regione/area/stato.  
+Per il luogo, compilare il campo _place_ con un unico valore, corrispondente all'indicazione geografica più precisa tra città/regione/area/stato.  
 Solo nel caso in cui sia possibile fornire un'indicazione topografica più precisa rispetto alla città (ad es. un edificio, una via, un quartiere, etc.), si indica il nome della città seguito da tale indicazione, separate da virgola.
 
 > place= "Venezia"  
