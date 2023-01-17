@@ -14,6 +14,13 @@ Lasciare il campo vuoto.
 
 ## Rank 
 
+⚠️ 
+NOOOOOOOOOO
+[Daniele] “0 non vuol dire massima affidabilita’ ma NON DEFINITO. 1 vuol dire massima affidabilita’. Lasciare 0 e’ come non pronunciarsi sul rank, il che equivale in pratica a non compilarlo, anche se nell’UI appare un valore comunque perche’ questo e’ quello che viene memorizzato (un numero)”.
+L’idea nostra è di usare rank solo per fatti incerti o in presenza di più alternative; quando c’è un solo un dato certo, si lascia non compilato, poi in query potremo trattare 0 e 1 come equivalenti.
+In caso di un solo dato, non certo, si useranno 2 e 3.
+⚠️ 
+
 Il rank è l'indice numerico di affidabilità associato al dato inserito. Va da un massimo (0) ad un minimo (2) di certezza:
 * il rank è pari a **0** quando il dato inserito è certo.  
 * il rank è pari a **1** quando il dato inserito non è certo, ma è il più sicuro, probabile o verosimile tra quelli a disposizione.  
