@@ -274,7 +274,7 @@ Si ricorre a questa modalità di compilazione nel caso in cui si voglia registra
 
 #### Signature
 
-Permette di creare e compilare una o più colonne relative al sistema di segnatura fascicolare.  
+Permette di creare e compilare una o più colonne relative alla segnatura fascicolare.  
 È possibile infatti creare un elemento del tipo _signature_ per ogni differente tipologia di segnatura fascicolare.  
 
 Per creare la colonna utilizzare i comandi del riquadro **_adder_**.
@@ -294,47 +294,63 @@ Il campo _edit the selected column definition_ apre un **editor** che permette d
 ⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.  
 
 Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata.  
-La formula consente di compilare rapidamente la colonna relativa alla segnatura fascicolare permettendo l'inserimento di un valore convenzionale ('S') per segnalare su quali carte è presente la segnatura fascicolare.  
+La formula consente di compilare rapidamente la colonna relativa alla segnatura fascicolare permettendo l'inserimento di un valore convenzionale ('SF') per segnalare su quali carte è presente.  
 
 La **formula** per l'inserimento della segnatura fasciolare deve rispettare la seguente sintassi:  
-range := SR  
+range := SF  
 * range = la carta fisica o l'intervallo, anche discontinuo, di carte fisiche sulle quali sono presenti i richiami.  
 * \: = comando preposto all'inserimento di un valore convenzionale fisso.  
-* SR = valore convenzionale per segnalare la presenza di segnatura fascicolare.  
+* SF = valore convenzionale per segnalare la presenza di segnatura fascicolare.  
 
-> es. 1r 9r 17r:=SR permette di segnalare la presenza di segnatura fascicolare alle carte 1r 9r 17r:  
+> es. 1r 9r 17r:=SF permette di segnalare la presenza di segnatura fascicolare alle carte 1r 9r 17r:  
 >           -1r 9r 17r: carte fisiche sulle quali è segnalata la presenza di segnatura fascicolare;
->           -SR: valore convenzionale con cui è compilato automaticamente il campo _edit value_ delle celle.  
+>           -SF: valore convenzionale con cui è compilato automaticamente il campo _edit value_ delle celle.  
+  
+Dopo avere inserito la formula, cliccare il comando _Execute_.
+L'applicazione della formula assegna alle celle interessate l'etichetta 'SF'.  
+
+È sempre possibile editare manualmente il valore di una cella cliccando sul suo campo _edit value_.  
+Si ricorre a questa modalità di compilazione nel caso in cui si vogliano registrare i valori esatti con cui è espressa la segnatura fascicolare.  
+
+
+#### Register
+
+Permette di creare e compilare una o più colonne relative alla segnatura a registro.  
+È possibile infatti creare un elemento del tipo _register_ per ogni differente tipologia di segnatura a registro.   
+
+Per creare la colonna utilizzare i comandi del riquadro **_adder_**.
+Nel campo _type_ selezionare _register_.  
+Il campo _name_ può essere compilato con un'etichetta convenzionale (es. "reg-1", "reg-mano2").
+Cliccando il comando _+ add_, viene creata una colonna identificata dal titolo "r" (eventualmente seguito dall'etichetta scelta), deputata alla descrizione della segnatura a registro.  
+
+Per compilare la colonna utilizzare i comandi del riquadro **_action_**.
+Nel campo _column_ selezionare "r" (o "r.etichetta").  
+
+Il campo _edit the selected column definition_ apre un **editor** che permette di descrivere alcune caratteristiche della numerazione attraverso i seguenti campi:
+* _rank_: non compilare;
+* _position_: selezionare un valore tra: marg. sup. est., marg. sup. cen., marg. sup. int., marg. inf. est., marg. inf. cen., marg. inf. int., altro;  
+* _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali irregolarità nella segnatura a registro.
+
+⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.  
+
+Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata.  
+La formula consente di compilare rapidamente la colonna relativa alla segnatura a registro permettendo l'inserimento di un valore convenzionale ('SR') per segnalare su quali carte è presente.  
+
+La **formula** per l'inserimento della segnatura a registro deve rispettare la seguente sintassi:  
+range := SR  
+* range = la carta fisica o l'intervallo, anche discontinuo, di carte fisiche sulle quali è presente la segnatura a registro.  
+* \: = comando preposto all'inserimento di un valore convenzionale fisso.  
+* SR = valore convenzionale per segnalare la presenza di segnatura a registro.  
+
+> es. 1r 2r 3r 4r 9r 10r 11r 12r :=SR permette di segnalare la presenza di segnatura fascicolare alle carte 1r 2r 3r 4r 9r 10r 11r 12r:  
+>           -1r 2r 3r 4r 9r 10r 11r 12r: carte fisiche sulle quali è segnalata la presenza di segnatura fascicolare;  
+>           -SR: valore convenzionale con cui sarà compilato automaticamente il campo _edit value_ delle celle.  
   
 Dopo avere inserito la formula, cliccare il comando _Execute_.
 L'applicazione della formula assegna alle celle interessate l'etichetta 'SR'.  
 
 È sempre possibile editare manualmente il valore di una cella cliccando sul suo campo _edit value_.  
-Si ricorre a questa modalità di compilazione nel caso in cui si vogliano registrare i numeri o le lettere con cui è espressa la segnatura fascicolare.  
-
-
-
-c) La localizzazione della segnatura sul codice potrà essere espressa o attraverso la formula, secondo le stesse modalità adottate per _numbering_, oppure compilando la tabella manualmente in corrispondenza delle carte interessate (attraverso il tasto _edit value_).
-
-
-
-#### Register
-* creando un elemento _register_ nella tabella sarà aggiunta una colonna identificata dalla sigla _r_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _register_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
-
-a) La colonna relativa alle segnature a registro è creata attraverso l'aggiunta di un elemento _register_ attraverso l' _adder_, secondo le modalità descritte sopra. È possibile assegnare, attraverso il campo _name_, un nome arbitario, che sarà aggiunto come suffisso al nome della colonna.
-
-b) Dopo aver creato la colonna dedicata a _register_ è possibile selezionarla nella casella _action_, utilizzando l'operatore _column_ e selezionando la sigla _r_ (o la sigla seguita da _name_).
-
-c) La localizzazione della segnatura sul codice potrà essere espressa o attraverso la formula, secondo le stesse modalità adottate per _numbering_, oppure compilando la tabella manualmente in corrispondenza delle carte interessate (attraverso il tasto _edit value_).
-
-d) Il bottone _edit the selected column definition_, in _adder_, dà accesso a un editor che permette di fornire una descrizione della segnatura a registro in oggetto.
-L'editor prevede i seguenti campi:
-* _rank_: lasciare vuoto;
-* _position_: indicare la posizione della segnatura sulla carta, scegliendo dal menù a tendina tra: _marg. sup. est._, _marg. sup. cen._, _marg. sup. int._, _marg. inf. est._, _marg. inf. cen._, _marg. inf. int._, _altro_
-* _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali irregolarità nella segnatura a registro.
-
-⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.
-
+Si ricorre a questa modalità di compilazione nel caso in cui si vogliano registrare i valori esatti (es. a1, a2,..., b1, b2, etc.) con cui è espressa la segnatura a registro. 
 
 
 ## Endleaves
