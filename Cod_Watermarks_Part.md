@@ -45,7 +45,7 @@ Per ogni riscontro è possibile creare un elemento _ID_ mediante un [[editor|Edi
 > -**_Tag_**:  
 > -**_Assertion_**  
 >     - _Tag_:   
->     - _Rank_: 0  
+>     - _Rank_: 1  
 >      - _Note_:   
 >      - _Assertion References_:  
 
