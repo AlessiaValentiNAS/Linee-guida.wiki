@@ -30,9 +30,10 @@ Per gli **Item Manuscript** è possibile indicare la modalità di esame e la tip
 ### Modalità di esame del manoscritto
 
 * **type**: selezionare **modalità di esame ms**
-* **name**:  compilare sempre con **un trattino** (**-**).
-* **value**: compilare il campo con una delle seguenti opzioni _autoptica_; _da riproduzione_; _da catalogo_; _da RDP_; _da LIO_.
+* **name**:  compilare con **un trattino** (**-**); 
+* **value**: compilare il campo con una delle seguenti opzioni _autoptica_; _da riproduzione_; _da catalogo_; _da banca dati_.
 
+⚠️ Nel caso in cui la scheda sia _da catalogo_ o _da banca dati_, compilare il campo _name_ con la _key_ bibliografica relativa alla fonte. [🚧 ma forse è più sensato invertire qui e per gli altri item name/value: valutare se ci sono controindicazioni 🚧]
 
 ### Tipologia manoscritto
 * **type**: selezionare **tipologia ms**
