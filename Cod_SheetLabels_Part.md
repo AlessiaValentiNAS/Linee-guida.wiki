@@ -27,6 +27,9 @@ Per ogni elemento è possibile, attraverso il campo _count_, indicare il numero 
 Gli elementi di tipo _columns_ sono: _quire_, _numbering_, _catchword_, _signature_, _register_.   
 Per ogni elemento è possibile, attraverso il campo _name_, attribuire un titolo alla rispetttiva colonna.
 
+⚠️ Il comando _Trim table rows_ cancella le righe non compilate.  
+⚠️ Il comando _Trim table rows and columns cancella righe e colonne non compilate.  
+
 #### Action
 Permette di selezionare una delle colonne create e di attribuire dei valori alle celle che la costituiscono; inoltre, permette di fornire una descrizione dell'elemento rappresentato dalla colonna.
 
@@ -34,7 +37,9 @@ Permette di selezionare una delle colonne create e di attribuire dei valori alle
 
 * _column_: permette di selezionare la colonna su cui si vuole intervenire; 
 * _edit the selected column definition_: apre un editor che permette di fornire una descrizione dell'elemento prescelto;
-* _action_: permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna. 
+* _action_: permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna.  
+
+⚠️ Il comando _delete the selected column_ permette di eliminare l'intera colonna selezionata.
 
 #### Celle
 In ogni cella sono presenti due campi:
