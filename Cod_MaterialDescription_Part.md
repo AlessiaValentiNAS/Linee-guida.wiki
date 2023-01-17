@@ -23,7 +23,7 @@ Permette di inserire un'etichetta descrittiva utile ai fini della ricerca.
 La compilazione del campo è facoltativa.
 
 ### Material
-Permette di indicare la materia scrittoria del manoscritto o dell'unità codicologica. Selezionare una voce dal thesaurus:
+Permette di indicare la materia scrittoria del manoscritto o dell'unità codicologica. Selezionare un valore tra:
 * membr. (per manoscritti membranacei/unità codicologiche membranacee)
 * cart. (per manoscritti cartacei/unità codicologiche cartacee)
 * misto (per manoscritti/unità codicologiche con fogli cartacei e membranacei)
@@ -36,7 +36,7 @@ Il flag viene spuntato nel caso in cui la regola di Gregory non sia rispettata.
 La compilazione del campo è riservata ai manoscritti membranacei.
 
 ### Format
-Permette di indicare il formato del manoscritto o dell'unità codicologica, qualora siano cartacei. Selezionare una voce dal thesaurus:
+Permette di indicare il formato del manoscritto o dell'unità codicologica, qualora siano cartacei. Selezionare un valore tra:
 * --- (per i manoscritti membranacei)
 * in-folio
 * in-4°
@@ -47,7 +47,7 @@ Permette di indicare il formato del manoscritto o dell'unità codicologica, qual
 La compilazione del campo è obbligatoria.
 
 ### State
-Permette di indicare lo stato di conservazione del manoscritto o dell'unità codicologica. Selezionare una voce dal thesaurus:
+Permette di indicare lo stato di conservazione del manoscritto o dell'unità codicologica. Selezionare un valore tra:
 * ottimo
 * buono
 * discreto
@@ -66,13 +66,21 @@ La compilazione del campo è obbligatoria.
 ### Chronotopes
 Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
 
-⚠️ Per manoscritti datati indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella [[sezione Subscriptions di Cod Hands Part|Cod_Hands_Part###Subscriptions]].
-
-🚧 Per specifiche sul luogo vedi vecchie LG; per tassonomia localizzazioni decidi e intervieni direttamente in capitolo dedicato a Asserted Chronotope
+⚠️ Per manoscritti datati indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella [[sezione Subscriptions di Cod Hands Part|Cod_Hands_Part###Subscriptions]].  
+⚠️ In presenza di più sottoscrizioni datate, è possibile, a discrezione del compilatore, esprimere i dati cronologici creando differenti elementi Asserted Chronotope.  
+⚠️ In presenza di differenti datazioni della critica che si ritengano ugualmente probabili, è possibile esprimere le ipotesi creando differenti elementi Asserted Chronotope, precisandone l'attendibilità attraverso il campo _rank_ di [[Assertion|Assertion_Brick]].
 
 La compilazione del campo è obbligatoria.  
-🚧 Per il luogo vedi postilla sopra.  
-Per la data, in mancanza di indicazione cronologica più specifica, utilizzare datazioni al secolo.
+ 
+Per il luogo, compilare il campo con un unico valore, corrispondente all'indicazione geografica più precisa tra città/regione/area/stato.  
+Solo nel caso in cui sia possibile fornire un'indicazione topografica più precisa rispetto alla città (ad es. un edificio, una via, un quartiere, etc.), si indica il nome della città seguito da tale indicazione, separate da virgola.
+
+> place= "Venezia"  
+> place= "Lazio"  
+> place= "Italia meridionale"  
+> place= "Firenze, carcere delle Stinche"  
+ 
+Per la data, se non è possibile offrire un'indicazione cronologica più specifica, utilizzare datazioni al secolo.  
 
 ### Note
 Si raccolgono qui dati e informazioni che non è possibile inserire ricorrendo ai modelli. In questo campo è possibile segnalare l’eventuale presenza di carte danneggiate (con indicazione della posizione e della tipologia del danneggiamento) e di eventuali carte sciolte.
