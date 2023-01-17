@@ -68,8 +68,8 @@ Permette di indicare la tipologia grafica della _instance_. Selezionare un valor
 La compilazione del campo è obbligatoria.
 
 #### Rank
-Permette di esprimere il grado di attendibilità con cui la _instance_ è riferibile alla mano in oggetto. Nei casi dubbi il rank sarà maggiore di 0.  
-La compilazione del campo è facoltativa. Se non è indicato nessun _rank_ questo sarà interpretato come "0", ovvero "massima affidabilità".
+Permette di esprimere il grado di attendibilità con cui la _instance_ è riferibile alla mano in oggetto.  
+Compilare solo nei casi dubbi, con il valore "2" per indicare che l'attribuzione ha un minimo grado di incertezza, o "3" per indicare che l'attribuzione è molto incerta.  
 
 #### Location
 Permette di indicare le carte interessate dalla _instance_, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
