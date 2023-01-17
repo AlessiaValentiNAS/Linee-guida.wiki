@@ -106,10 +106,10 @@ n1 x n2 = q n3 / n4
 * n4 = il numero delle carte che compongono ogni fascicolo della serie che si intende inserire.  
 
 > es. 1x2=q1/4 permette la creazione di due fascicoli di 4 carte a partire dalla prima carta fisica del corpo del codice:
->           -"1": la fascicolazione partirà dalla carta contrassegnata "1r" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);  
->           -"2": saranno creati due fascicoli dello stesso tipo;  
->           -"q1": il primo fascicolo della serie inserita sarà il fascicolo n. 1;  
->           -"/4": saranno creati fascicoli della consistenza di 4 carte.    
+>           -1: la fascicolazione parte dalla carta contrassegnata "1r" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);  
+>           -2: sono creati due fascicoli dello stesso tipo;  
+>           -q1: il primo fascicolo della serie inserita è il fascicolo n. 1;  
+>           -/4: sono creati fascicoli della consistenza di 4 carte.    
 
 Dopo avere inserito la formula, cliccare il comando _Execute_.
 L'applicazione della formula assegna alle celle interessate delle etichette, così strutturate:  
@@ -121,17 +121,17 @@ L'applicazione della formula assegna alle celle interessate delle etichette, cos
 
 > La formula dell'esempio precedente assegna alle carte 1-8 delle etichette, così strutturate:
 > etichetta c. 1 = 1.1/4, ove:  
->          -"1." indica che la carta fa parte del fascicolo 1;  
->          -"1/" indica che c. 1 è la prima carta del fascicolo 1;  
->          -"4" indica che il fascicolo 1 è di 4 carte.  
+>          -1.: indica che la carta fa parte del fascicolo 1;  
+>          -1/: indica che c. 1 è la prima carta del fascicolo 1;  
+>          -4: indica che il fascicolo 1 è di 4 carte.  
 > c. 2 sarà etichettata "1.2/4", c. 3 "1.3/4", c. 4 "1.4/4", c. 5 "2.1/4", c. 6 "2.2/4", etc.
 
 >     Ulteriori esempi:  
 >     es. 5x3=q2/8 permette la creazione di  trefascicoli di 8 carte a partire da c. 5
->     -"5": la fascicolazione partirà da carta 5;  
->     -"3": saranno creati tre fascicoli dello stesso tipo;  
->     -"q2": il primo fascicolo della serie inserita sarà il fascicolo n. 2;    
->     -"/8": saranno creati fascicoli della consistenza di 8 carte;  
+>     -5: la fascicolazione parte da carta 5;  
+>     -3: sono creati tre fascicoli dello stesso tipo;  
+>     -q2: il primo fascicolo della serie inserita è il fascicolo n. 2;    
+>     -/8: sono creati fascicoli della consistenza di 8 carte;  
 >     Questa formula assegna assegna alle celle delle carte 5-28 (24 carte totali) le seguenti etichette: c. 5 "2.1/8", c. 6 "2.2/8",..., c. 12 "2.8/8", c. 13 "3.1/8", ..., c. 20 "3.8/8", c. 21 "4.1/8", ..., c. 28 "4.8/8".  
 
 ⚠️ Per rappresentare un fascicolo a cui è stata aggiunta una carta, è necessario compilare manualmente l'etichetta della cella attraverso il suo campo _edit value_.  
@@ -183,9 +183,9 @@ n1 * n2 = n3
 * n3 = il valore iniziale della serie che si intende inserire (arabo, romano o alfabetico).  
 
 > es. 1*10=1 permette la creazione di una cartulazione 1-10 a partire dalla prima carta fisica del corpo del codice:
->           -"1": la cartulazione partirà dalla carta contrassegnata "1r" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);
->           -"10": la cartulazione interesserà 10 carte (20 caselle);  
->           -"1": la cartulazione inizierà con il valore 1, e proseguirà automaticamente con le cifre arabiche successive.  
+>           -1: la cartulazione parte dalla carta contrassegnata "1r" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);
+>           -10: la cartulazione interessa 10 carte (20 caselle);  
+>           -1: la cartulazione inizia con il valore "1", e prosegue automaticamente con le cifre arabiche successive.  
   
 Dopo avere inserito la formula, cliccare il comando _Execute_.
 L'applicazione della formula assegna alle celle interessate delle etichette corrispondenti alla cartulazione inserita, distinte automaticamente in _recto_ e _verso_.  
@@ -200,9 +200,9 @@ n1r/v % n2 = n3
 * n3 = il valore iniziale della serie che si intende inserire (arabo, romano o alfabetico).  
 
 > es. 11v%4=XI permette la creazione di una paginazione XI-XIV a partire dalla carta fisica 11v:
->           -"11v": la paginazione partirà dalla carta contrassegnata "11v" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);
->           -"4": la paginazione interesserà 4 facciate (4 caselle);  
->           -"XI": la cartulazione inizierà con il valore XI, e proseguirà automaticamente con i numeri romani successivi.  
+>           -11v: la paginazione parte dalla carta contrassegnata "11v" nella colonna relativa alla carte fisiche (colonna grigia a sinistra);
+>           -4: la paginazione interessa 4 facciate (4 caselle);  
+>           -XI: la cartulazione inizia con il valore "XI", e prosegue automaticamente con i numeri romani successivi.  
   
 Dopo avere inserito la formula, cliccare il comando _Execute_.
 L'applicazione della formula assegna alle celle interessate delle etichette corrispondenti alla paginazione inserita. 
@@ -230,46 +230,92 @@ Si ricorre a questa modalità di compilazione nel caso in cui:
 > * una numerazione antica copre tutto il codice ma su alcune carte è stata integrata da numerazione moderna perché non visibile (a causa di rifilatura, inchiostro evanido, dimenticanza, etc.). Se non lo si ritiene opportuno (ad es. se il numero degli interventi moderni è molto ridotto), è possibile creare una sola numerazione (quella antica) e segnalare il fenomeno di integrazione nel campo _note_ dell'editor o nel campo _edit note_ delle singole celle.  
 
 
-#### Catchwords
-* creando un elemento _catchword_ nella tabella sarà aggiunta una colonna identificata dalla sigla _c_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _catchword_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
+#### Catchword
 
+Permette di creare e compilare una o più colonne relative al sistema di richiami presente sul manoscritto.  
+È possibile infatti creare un elemento del tipo _chatchword_ per ogni differente tipologia di richiami presente sul codice.   
 
-a) La colonna relativa ai richiami è creata attraverso l'aggiunta di un elemento _catchword_ attraverso l' _adder_, secondo le modalità descritte sopra. È possibile assegnare, attraverso il campo _name_, un nome arbitario, che sarà aggiunto come suffisso al nome della colonna.
+Per creare la colonna utilizzare i comandi del riquadro **_adder_**.
+Nel campo _type_ selezionare _catchword_.  
+Il campo _name_ può essere compilato con un'etichetta convenzionale (es. "rich-1", "rich-mano2", "rich-vert").
+Cliccando il comando _+ add_, viene creata una colonna identificata dal titolo "c" (eventualmente seguito dall'etichetta scelta), deputata alla descrizione del sistema di richiami.  
 
-b) Dopo aver creato la colonna dedicata a _catchword_ è possibile selezionarla nella casella _action_, utilizzando l'operatore _column_ e selezionando la sigla _c_ (o la sigla seguita da _name_).
+Per compilare la colonna utilizzare i comandi del riquadro **_action_**.
+Nel campo _column_ selezionare "c" (o "c.etichetta").  
 
-c) La localizzazione dei richiami sul codice potrà essere espressa compilando la tabella manualmente in corrispondenza delle carte dove sono presenti i richiami (attraverso il tasto _edit value_).
-
-d) Il bottone _edit the selected column definition_, in _adder_, dà accesso a un editor che permette di fornire una descrizione della serie di richiami in oggetto.
-L'editor prevede i seguenti campi:
-* _rank_: lasciare vuoto;
-* _position_: posizione dei richiami sulla carta; selezionare un’opzione dal menu a tendina tra: _marg. inf. est, _marg. inf. cen._, _marg. inf. int_, _altro_;
-* _vertical_: spuntare se i richiami sono verticali (il sistema seleziona automaticamente l’opzione più comune, ovvero la disposizione orizzontale);
-* _decoration_: descrizione di eventuali motivi decorativi relativi ai richiam;
+Il campo _edit the selected column definition_ apre un **editor** che permette di descrivere alcune caratteristiche del sistema di richiami attraverso i seguenti campi:
+* _rank_: non compilare;
+* _position_: selezionare un valore tra: marg. inf. est.; marg. inf. cen.; marg. inf. int.; altro;  
+* _vertical_: spuntare nel caso di richiami sono verticali;  
+* _decoration_: descrizione di eventuali motivi decorativi relativi ai richiami (colore, presenza di cartiglio, presenza di disegni, etc.);
 * _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali irregolarità nell'uso dei richiami.
 
-COSA NUOVA
+⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.  
 
-⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.
+Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata.  
+La formula consente di compilare rapidamente la colonna relativa ai richiami permettendo l'inserimento di un valore convenzionale ('R') per segnalare su quali carte sono presenti i richiami.  
+
+La **formula** per l'inserimento dei richiami deve rispettare la seguente sintassi:  
+range := R  
+* range = la carta fisica o l'intervallo, anche discontinuo, di carte fisiche sulle quali sono presenti i richiami.  
+* \: = comando preposto all'inserimento di un valore convenzionale fisso.  
+* R = valore convenzionale per segnalare la presenza di richiami.  
+
+> es. 8v 16v 24v:=R permette l'inserimento di tre richiami alle carte 8v 16v 24v:  
+>           -8v 16v 24v: carte fisiche sulle quali sono inseriti i richiami;
+>           -R: valore convenzionale con cui viene compilato automaticamente il campo _edit value_ delle celle.  
+  
+Dopo avere inserito la formula, cliccare il comando _Execute_.
+L'applicazione della formula assegna alle celle interessate l'etichetta 'R'.  
+
+È sempre possibile editare manualmente il valore di una cella cliccando sul suo campo _edit value_.  
+Si ricorre a questa modalità di compilazione nel caso in cui si voglia registrare la parola-richiamo.  
 
 
 #### Signature
-* creando un elemento _signature_ nella tabella sarà aggiunta una colonna identificata dalla sigla _s_. È possibile, attraverso inserimenti successivi, creare più elementi del tipo _signature_. Il campo _name_ permette di aggiungere un'etichetta convenzionale.
 
-a) La colonna relativa alle segnature fascicolari è creata attraverso l'aggiunta di un elemento _signature_ attraverso l' _adder_, secondo le modalità descritte sopra. È possibile assegnare, attraverso il campo _name_, un nome arbitario, che sarà aggiunto come suffisso al nome della colonna.
+Permette di creare e compilare una o più colonne relative al sistema di segnatura fascicolare.  
+È possibile infatti creare un elemento del tipo _signature_ per ogni differente tipologia di segnatura fascicolare.  
 
-b) Dopo aver creato la colonna dedicata a _signature_ è possibile selezionarla nella casella _action_, utilizzando l'operatore _column_ e selezionando la sigla _s_ (o la sigla seguita da _name_).
+Per creare la colonna utilizzare i comandi del riquadro **_adder_**.
+Nel campo _type_ selezionare _signature_.  
+Il campo _name_ può essere compilato con un'etichetta convenzionale (es. "sign-alfab", "sign-rom").
+Cliccando il comando _+ add_, viene creata una colonna identificata dal titolo "s" (eventualmente seguito dall'etichetta scelta), deputata alla descrizione della segnatura fascicolare.  
+
+Per compilare la colonna utilizzare i comandi del riquadro **_action_**.
+Nel campo _column_ selezionare "s" (o "s.etichetta").  
+
+Il campo _edit the selected column definition_ apre un **editor** che permette di descrivere alcune caratteristiche della segnatura fascicolare attraverso i seguenti campi:
+* _rank_: non compilare;
+* _system_: selezionare un valore tra: arabo, romano, alfabetico, altro;
+* _position_: selezionare un valore tra: marg. sup. est., marg. sup. cen., marg. sup. int., marg. inf. est., marg. inf. cen., marg. inf. int., altro;  
+* _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali irregolarità nella segnatura fascicolare.
+
+⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.  
+
+Il campo _action_ permette, attraverso una specifica formula, di attribuire dei valori alle celle della colonna selezionata.  
+La formula consente di compilare rapidamente la colonna relativa alla segnatura fascicolare permettendo l'inserimento di un valore convenzionale ('S') per segnalare su quali carte è presente la segnatura fascicolare.  
+
+La **formula** per l'inserimento della segnatura fasciolare deve rispettare la seguente sintassi:  
+range := SR  
+* range = la carta fisica o l'intervallo, anche discontinuo, di carte fisiche sulle quali sono presenti i richiami.  
+* \: = comando preposto all'inserimento di un valore convenzionale fisso.  
+* SR = valore convenzionale per segnalare la presenza di segnatura fascicolare.  
+
+> es. 1r 9r 17r:=SR permette di segnalare la presenza di segnatura fascicolare alle carte 1r 9r 17r:  
+>           -1r 9r 17r: carte fisiche sulle quali è segnalata la presenza di segnatura fascicolare;
+>           -SR: valore convenzionale con cui è compilato automaticamente il campo _edit value_ delle celle.  
+  
+Dopo avere inserito la formula, cliccare il comando _Execute_.
+L'applicazione della formula assegna alle celle interessate l'etichetta 'SR'.  
+
+È sempre possibile editare manualmente il valore di una cella cliccando sul suo campo _edit value_.  
+Si ricorre a questa modalità di compilazione nel caso in cui si vogliano registrare i numeri o le lettere con cui è espressa la segnatura fascicolare.  
+
+
 
 c) La localizzazione della segnatura sul codice potrà essere espressa o attraverso la formula, secondo le stesse modalità adottate per _numbering_, oppure compilando la tabella manualmente in corrispondenza delle carte interessate (attraverso il tasto _edit value_).
 
-d) Il bottone _edit the selected column definition_, in _adder_, dà accesso a un editor che permette di fornire una descrizione della segnatura fascicolare in oggetto.
-L'editor prevede i seguenti campi:
-* _rank_: lasciare vuoto;
-* _system_: scegliere dal menù a tendina un sistema di numerazione tra: _arabo_, _romano_, _alfabetico_, _altro_;
-* _position_: indicare la posizione della segnatura sulla carta, scegliendo dal menù a tendina tra: _marg. sup. est._, _marg. sup. cen._, _marg. sup. int._, _marg. inf. est._, _marg. inf. cen._, _marg. inf. int._, _altro_
-* _note_: si raccolgono qui dati e informazioni che non è possibile inserire altrove, con particolare riferimento a eventuali irregolarità nella segnatura fascicolare.
-
-⚠️ Dopo aver compilato la sottoparte, salvarla cliccando sul tasto di spunta blu.
 
 
 #### Register
