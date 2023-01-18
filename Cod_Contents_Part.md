@@ -8,7 +8,7 @@ Per aggiungere la parte, selezionare **_contents_** dal menu a tendina, quindi c
 ## Content 
 Per ogni testo è creato un elemento _content_ mediante un [[editor|Editor_Brick]].
 
-⚠️  L'elemento _content_ è utilizzato anche per indicare le carte bianche presenti nel manoscritto. In questo caso nell'elemento sono compilati solo i campi obbligatori _range_, con l'indicazione della carta, e _title_, con il valore "-".
+⚠️  L'elemento _content_ è utilizzato anche per indicare le carte bianche presenti nel manoscritto. In questo caso nell'elemento sono compilati solo i campi obbligatori: _range_, con l'indicazione della carta; _title_, con il valore "-".
 
 ⚠️  Il contenuto di ampie miscellanee, in cui una chiara individuazione interna delle opere risulti troppo onerosa, è indicato da un titolo generale (nel campo _title_), ad es. "antologia poetica", "miscellanea religiosa". Ove sia possibile specificare determinate partizioni (es. sezioni d'autore in miscellanee poetiche), è possibile indicarle nella sezione _Annotations_.
 
