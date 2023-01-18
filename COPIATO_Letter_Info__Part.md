@@ -4,9 +4,13 @@
 In presenza dei dati relativi, la compilazione dei campi è sempre **obbligatoria**.
 
 ### subject
-Inserire un breve regesto del testo, chiaro e conciso. Omettere l'indicazione del destinatario, quando non necessaria alla sintesi del contenuto. Evitare le frasi nominali e le frasi troppo lunghe. Evitare di ripetere i dati già inseriti altrove nel modello: non è necessario, per esempio, riportare il nome delle persone citate, indicate in una parte apposita.
+Inserire un breve regesto del testo, chiaro e conciso. Omettere l'indicazione del destinatario, quando non necessaria alla sintesi del contenuto. Evitare le frasi nominali e le frasi troppo lunghe. Evitare di ripetere i dati già inseriti altrove nel modello: non è necessario, per esempio, riportare il nome delle persone citate, indicate in una parte apposita.  
 
-<sub>`Esempio` </sub>
+> Esempio
+
+Per lettere perdute di cui si può ricostruire il contenuto a partire dalle risposte, adottare la seguente convenzione: parentesi quadre; fonte; due punti; contenuto.  
+
+> Es. [fam. V 7: contenuto]  
 
 ### header
 Inserire l’intestazione della lettera, in latino, nella forma accertata dall’edizione critica o attestata nel manoscritto.
