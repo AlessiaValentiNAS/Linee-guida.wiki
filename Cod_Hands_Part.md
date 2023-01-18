@@ -28,7 +28,9 @@ Permette di attribuire un identificativo convenzionale alla mano.
 
 ⚠️ Se la mano è riconducibile ad un copista noto, questo dato è espresso in un [[Item Person||link]] relativo al copista. 
 Se il copista coincide con una persona già schedata come corrispondente nel database di Itinera (es. Giovanni Boccaccio), si utilizza l'item già esistente.  
-Se il copista non ha un item Person occorre crearlo ex novo. Questa procedura deve essere seguita anche nel caso di copista anonimo noto agli studi per la sua produzione (es. "copista principale del Dante dei Cento"). Ugualmente, deve essere creato un Item Person per qualsiasi copista la cui mano sia riconosciuta su almeno due manoscritti, e anche in tutti i casi ove sia possibile fornire qualche informazione biografica relativa al copista (es. notaio).  
+Se il copista non ha un item Person occorre crearlo ex novo. Questa procedura deve essere seguita anche nel caso di copista anonimo noto agli studi per la sua produzione (es. "copista principale del Dante dei Cento").  
+Ugualmente, deve essere creato un Item Person per qualsiasi copista la cui mano sia riconosciuta su almeno due manoscritti, e anche in tutti i casi ove sia possibile fornire qualche informazione biografica relativa al copista (es. notaio, copista di professione, etc.).  
+
 [🚧] Dall'Item Person, aprire la [[Events Part|link]] e creare un evento con _type_ "attività scrittoria" [🚧 da creare] e inserire nella sezione _related_ con _type_ "mano" [🚧 da creare] l'EID della mano.  
 
 La compilazione del campo è facoltativa.
