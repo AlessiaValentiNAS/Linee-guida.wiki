@@ -30,7 +30,7 @@ Permette di indicare il materiale di copertura. Selezionare una voce dal thesaur
 La compilazione del campo è obbligatoria.
 
 ### Board
-Permette di indicare il materiale del supporto. Selezionare una voce dal thesaurus::
+Permette di indicare il materiale del supporto. Selezionare una voce dal thesaurus:  
 * --- (per legatura assente)
 * legno
 * cartone
@@ -49,6 +49,8 @@ La compilazione del campo è facoltativa.
 Permette di fornire una sommaria descrizione della legatura. 
 
 È possibile: descrivere dettagliatamente la legatura, specificando numero di nervi, cucitura, supporti della cucitura, presenza capitelli, presenza di tagli rifilati, colorati o decorati; descrivere la decorazione; segnalare la presenza del titolo o di altre indicazioni (manoscritte o a stampa) presenti sul materiale di copertura; indicare il materiale ed eventualmente la datazione approssimativa delle controguardie; in caso di restauro, indicare in maniera generica la tipologia dell’intervento (es. legatura di restauro con reimpiego della coperta) e l’anno dello stesso (🚧 eventuale rimando a Events: restauro)
+
+⚠️ Se sulla legatura sono presenti elementi (stemmi, anagrammi, etichette, etc.) grazie ai quali è possibile è identificare un possessore del manoscritto, nella [EventsPart](link) dovrà essere creato un evento con type "possesso" che abbia due _related entities_: 1. il possessore del codice (type: "posseduto da"); 2. la dicitura "legatura" (type: "testimoniato da").  
 
 La compilazione del campo è facoltativa.
 
