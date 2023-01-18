@@ -46,7 +46,7 @@ La sezione permette di individuare e descrivere i singoli interventi scrittori. 
 > Ogni _instance_ rappresenta un distinto intervento scrittorio riconducibile a una stessa mano. Se una stessa mano è responsabile di più interventi scrittori distinti, questi sono tutti espressi all'interno di uno stesso elemento _hand_ come _instances_ distinte.    
 > Non è stabilito un criterio univoco per l'individuazione di _instances_ distinte.  
 > Una sezione di codice trascritta da un unico copista che non presenti sostanziali differenze di scrittura può essere espressa come un'unica _instance_.  
-> Se invece in una porzione di codice trascritta da una stessa mano sono individuabili differenze formali nella scrittura (ad es. mutamento di tipologia grafica), o sono ricostruibili fasi di copia distinte cronologicamente (ad es. grazie a sottoscrizioni) e logicamente (ad es. l'apposizione, da parte del copista stesso, di elementi paratestuali come rubriche, postille, commenti posteriori all'atto di copia), queste sono espresse come _instances_ differenti.  
+> Se invece in una porzione di codice trascritta da una stessa mano sono individuabili differenze formali nella scrittura (ad es. mutamento di tipologia grafica), o sono ricostruibili fasi di copia distinte cronologicamente (ad es. grazie a sottoscrizioni) e logicamente (ad es. l'apposizione, da parte del copista stesso, di elementi paratestuali come rubriche, postille, commenti posteriori all'atto di copia), queste possono essere espresse come _instances_ differenti.  
 > In ogni caso, la creazione di più _instances_ rimane a discrezione del compilatore, dipendendo, da un lato, dalla presenza di elementi che permettono di distinguere i singoli atti scrittori, dall'altro dal grado di approfondimento con cui si vuole descrivere la mano.  
 > Una descrizione più approfondita della mano può essere ospitata nella sezione _description_. È consigliabile compilare la sezione _instance_ prima della sezione _description_.  
 
@@ -86,7 +86,7 @@ Permette di indicare la tipologia della _instance_. Selezionare uno o più valor
 
 * testo
 * postille
-* commento
+* commento 
 * correzioni
 * integrazione
 * rubriche
@@ -112,7 +112,8 @@ La compilazione del campo è obbligatoria.
 #### Chronotopes
 Permette di indicare i dati cronologici relativi alla _instance_, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].   
 Se la datazione è derivata da una sottoscrizione (registrata nella sezione _subscriptions_), nel _tag_ relativo a _place_ e/o a _date_ si indica "sottoscrizione".  
-La compilazione del campo è obbligatoria (anche solo indicando una data al secolo).
+Nel caso sia stata individuata e creata una sola _instance_, la compilazione del campo _date_ è obbligatoria (in assenza di date certe, indicando una data al secolo).  
+Nel caso siano state individuate e create più _instances_, è obbligatorio compilare il campo _date_ di almeno una di esse (in assenza di date certe, indicando una data al secolo). Se una delle _instances_ risulta datata (da sottoscrizione), sarà sufficiente registrare tale indicazione cronologica; in presenza di più _instances_ datate occorrerà registrare l'indicazione cronologica di ognuna.
 
 #### Images
 Per inserire immagini di una o più carte del codice che trasmettono l'intervento scrittorio, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
