@@ -18,13 +18,9 @@ Per aggiungere un evento, una volta creata la parte, cliccare su **add event**.
 
 ***
 
-[IN ALLESTIMENTO IN ATTESA DELLA RISOLUZIONE DEI MACROBUG. IL THESAURUS NON FUNZIONA!!! E QUINDI NON SI PUò TESTARE]
-
 
 Spiegare thesauri quindi relazioni a seconda degli item.
 Spiegare impatto su grafo e quando usare grafo. 
-
-[IL GRAFO NON FUNZIONA!]
 
 
 ***
