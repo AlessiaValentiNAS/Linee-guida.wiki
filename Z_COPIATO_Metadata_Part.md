@@ -41,7 +41,7 @@ Permette di indicare l'autore della scheda.
 
 * _type_: selezionare il valore _autore_;
 * _name:_ compilare sempre con un trattino semplice (**-**).
-* _value_: compilare con il proprio nome e cognome.  
+* _value_: compilare con il nome e cognome del compilatore.  
 
 La compilazione del campo è obbligatoria.
 
@@ -72,3 +72,9 @@ La compilazione del campo è obbligatoria.
 * _value_: compilare il campo con una delle seguenti opzioni: _unitario_; _composito_; _fattizio_ (quando l'assemblaggio delle unità codicologiche non risale al progetto originario del manoscritto).
 
 La compilazione del campo è obbligatoria.
+
+## Save ⚠️ 
+
+Cliccare sul tasto **_save_** per salvare la parte.  
+La parte è correttamente salvata quando in fondo allo schermo compare la notifica **_Part saved_**.  
+Completato il salvataggio, cliccare sul tasto **_Close_** per tornare alla schermata di riepilogo dell'item.
