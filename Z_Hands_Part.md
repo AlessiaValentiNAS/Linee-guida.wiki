@@ -1,14 +1,14 @@
-# Cod Hands Part
+# Hands Part
 
 **Hands Part** permette di descrivere le mani responsabili della trascrizione del codice.
 
-La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codhandspart]].
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-codicology#codhandspart).
 
 Per aggiungere la parte, selezionare **_hands_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
 ## Hand
 
-Per ogni mano individuabile nel codice è creato un elemento _hand_ mediante un [[editor|Editor_Brick]].  
+Per ogni mano individuabile nel codice è creato un elemento _hand_ mediante un [editor](Editor_Brick.md).  
 
 ⚠️ Per ogni elemento _hand_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
@@ -24,14 +24,14 @@ Creando un elemento _hand_ si accede a una schermata introduttiva dove è possib
 ### EID 
 Permette di attribuire un identificativo convenzionale alla mano.
 
-⚠️  La scelta dell'identificativo deve tenere conto delle [[regole generali di composizione degli EID|EID_brick]].  
+⚠️  La scelta dell'identificativo deve tenere conto delle regole generali di composizione degli [identificativi](identifiers.md).  
 
-⚠️ Se la mano è riconducibile ad un copista noto, questo dato è espresso in un [[Item Person||link]] relativo al copista. 
+⚠️ Se la mano è riconducibile ad un copista noto, questo dato è espresso in un Item Person relativo al copista. 
 Se il copista coincide con una persona già schedata come corrispondente nel database di Itinera (es. Giovanni Boccaccio), si utilizza l'item già esistente.  
 Se il copista non ha un item Person occorre crearlo ex novo. Questa procedura deve essere seguita anche nel caso di copista anonimo noto agli studi per la sua produzione (es. "copista principale del Dante dei Cento").  
 Ugualmente, deve essere creato un Item Person per qualsiasi copista la cui mano sia riconosciuta su almeno due manoscritti, e anche in tutti i casi ove sia possibile fornire qualche informazione biografica relativa al copista (es. notaio, copista di professione, etc.).  
 
-[🚧] Dall'Item Person, aprire la [[Events Part|link]] e creare un evento con _type_ "attività scrittoria" [🚧 da creare] e inserire nella sezione _related_ con _type_ "mano" [🚧 da creare] l'EID della mano.  
+[🚧] Dall'Item Person, aprire [EventsPart](Events_Part.md) e creare un evento con _type_ "attività scrittoria" [🚧 da creare] e inserire nella sezione _related_ con _type_ "mano" [🚧 da creare] l'EID della mano.  
 
 La compilazione del campo è facoltativa.
 
@@ -74,7 +74,7 @@ Permette di esprimere il grado di attendibilità con cui la _instance_ è riferi
 Compilare solo nei casi dubbi, con il valore "2" per indicare che l'attribuzione ha un minimo grado di incertezza, o "3" per indicare che l'attribuzione è molto incerta.  
 
 #### Location
-Permette di indicare le carte interessate dalla _instance_, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare le carte interessate dalla _instance_, secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 #### Description key
@@ -112,13 +112,13 @@ Permette di indicare il colore dell'inchiostro utilizzato per la _instance_. Sel
 La compilazione del campo è obbligatoria.
 
 #### Chronotopes
-Permette di indicare i dati cronologici relativi alla _instance_, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].   
+Permette di indicare i dati cronologici relativi alla _instance_, secondo il modello [Asserted Chronotope](Asserted_Chronotope_Brick.md).   
 Se la datazione è derivata da una sottoscrizione (registrata nella sezione _subscriptions_), nel _tag_ relativo a _place_ e/o a _date_ si indica "sottoscrizione".  
 Nel caso sia stata individuata e creata una sola _instance_, la compilazione del campo _date_ è obbligatoria (in assenza di date certe, indicando una data al secolo).  
 Nel caso siano state individuate e create più _instances_, è obbligatorio compilare il campo _date_ di almeno una di esse (in assenza di date certe, indicando una data al secolo). Se una delle _instances_ risulta datata (da sottoscrizione), sarà sufficiente registrare tale indicazione cronologica; in presenza di più _instances_ datate occorrerà registrare l'indicazione cronologica di ognuna.
 
 #### Images
-Per inserire immagini di una o più carte del codice che trasmettono l'intervento scrittorio, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini di una o più carte del codice che trasmettono l'intervento scrittorio, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 
 ### Descriptions
@@ -185,7 +185,7 @@ Permette di attribuire al segno un identificativo convenzionale (es. per le lett
 La compilazione del campo è facoltativa.  
 
 ##### Location
-Permette di indicare la collocazione nel codice del segno descritto, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]], avendo cura di indicare anche la riga e la parola in cui è testimoniato il segno descritto.  
+Permette di indicare la collocazione nel codice del segno descritto, secondo il modello [Cod Location](Cod_Location_Brick.md), avendo cura di indicare anche la riga e la parola in cui è testimoniato il segno descritto.  
 La compilazione del campo è obbligatoria.
 
 ##### Description
@@ -201,7 +201,7 @@ La compilazione della sezione è obbligatoria in presenza di sottoscrizione.
 ⚠️ Per ogni elemento _subscription_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
 #### Range
-Permette di indicare le carte su cui è posta la sottoscrizione, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare le carte su cui è posta la sottoscrizione, secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 #### Language
@@ -229,7 +229,7 @@ La compilazione è facoltativa.
 
 ⚠️ Per ogni elemento _reference_ inserito è necessario salvare cliccando sul tasto di spunta blu.
 
-La sezione è compilata secondo le norme definite per [[bibliography|bibliography]].
+La sezione è compilata secondo le norme definite per [Bibliography Part](External_Bibliography_Part.md).
 
 
 ## Save ⚠️ 
