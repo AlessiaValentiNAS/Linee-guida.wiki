@@ -1,4 +1,4 @@
-# Loci Part [loci]
+# Loci Part
 **Loci Part** permette di registrare la lezione di alcuni _loci critici_ relativi alla tradizione dei _Rerum vulgarium fragmenta_ individuati da ITINERA. 
 Per ogni luogo critico sono registrati:
 * l'indicazione del numero d'ordine del componimento e il numero di verso;
@@ -6,7 +6,7 @@ Per ogni luogo critico sono registrati:
 * la trascrizione integrale della lezione;
 * l'eventuale riproduzione fotografica della carta corrispondente.
 
-La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-itinera#codlocipart]].
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-itinera#codlocipart).
 
 ***   
 Per aggiungere la **Loci Part**, selezionare **loci** dal menu a tendina della scheda di riepilogo dell'item, quindi cliccare sul tasto **add part**.
@@ -56,7 +56,7 @@ La compilazione del campo è obbligatoria.
 
 ### Location
 
-Permette di indicare la collocazione del _locus_ nel codice secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione del _locus_ nel codice secondo il modello [Cod Location](Cod_Location_Brick.md).  
 Occorre indicare carta, facciata, colonna (ove pertinente) e riga [🚧 verificare].
 
 La compilazione del campo è obbligatoria.
@@ -96,6 +96,6 @@ Permette di inserire la lezione del manoscritto relativa al luogo critico.
 La compilazione del campo è obbligatoria.
 
 ### Images
-Per inserire un'immagine della carta del codice che trasmette il _locus_, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire un'immagine della carta del codice che trasmette il _locus_, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 La compilazione del campo è facoltativa.
