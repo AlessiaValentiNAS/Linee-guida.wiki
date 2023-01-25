@@ -1,25 +1,25 @@
-# Cod Layouts Part
+# Layouts Part
 
 **Layouts Part** raccoglie le indicazioni relative alle dimensioni e allo schema di impaginato. Nel caso di manoscritti compositi o caratterizzati da più schemi di impaginato è possibile creare più elementi Layout.
 
-La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codlayoutspart]].
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-codicology#codlayoutspart).
 
 Per aggiungere la parte, selezionare **_layouts_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
 ## Layout
-Per ogni schema di impaginato è creato un elemento _layout_ mediante un [[editor|Editor_Brick]].
+Per ogni schema di impaginato è creato un elemento _layout_ mediante un [editor](Editor_Brick.md).
 
 ### Tag
 Permette di attribuire all'elemento un'etichetta utile ai fine della ricerca.  
 ⚠️ Se lo schema di impaginato include o coincide con la sezione dedicata ai _Rerum vulgarium fragmenta_ utilizzare il tag "RVF". Negli altri casi la compilazione del campo è facoltativa.
 
 ### Sample
-Permette di indicare la carta sulla quale è effettuata la rilevazione dello schema di impaginato, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]]. Di norma è preso a riferimento il recto della seconda carta del foglio centrale del secondo fascicolo.
+Permette di indicare la carta sulla quale è effettuata la rilevazione dello schema di impaginato, secondo il modello [Cod Location](Cod_Location_Brick.md). Di norma è preso a riferimento il recto della seconda carta del foglio centrale del secondo fascicolo.
 
 La compilazione del campo è obbligatoria.
 
 ### Ranges
-Permette di indicare l'intervallo di carte che presentano lo schema di impaginato descritto, secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
+Permette di indicare l'intervallo di carte che presentano lo schema di impaginato descritto, secondo il modello [Cod Location](Cod_Location_Brick.md).
 
 La compilazione del campo è obbligatoria.
 
