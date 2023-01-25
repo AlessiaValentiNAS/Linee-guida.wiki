@@ -1,12 +1,12 @@
 # Cod Decorations Part
 **Decorations Part** permette di descrivere la decorazione del manoscritto.  
 
-La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#coddecorationspart]].
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-codicology#coddecorationspart).
 
 Per aggiungere la parte, selezionare **_decorations_** dal menu a tendina, quindi cliccare sul comando **_add part_**. 
 
 ## Decoration 
-Per ogni apparato decorativo unitario è creato un elemento _decoration_ mediante un [[editor|Editor_Brick]].
+Per ogni apparato decorativo unitario è creato un elemento _decoration_ mediante [editor](Editor_Brick.md).
 
 > Con "apparato decorativo unitario" si intende una serie di elementi decorativi eseguiti nell'ambito di una campagna di decorazione che si suppone essere stata realizzata nello stesso luogo, tempo e secondo un progetto unitario.
 
@@ -42,7 +42,7 @@ Ulteriori precisazioni possono essere espresse nel campo _note_.
 
 
 ### Chronotopes
-Permette di indicare data e luogo di produzione dell'apparato decorativo, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
+Permette di indicare data e luogo di produzione dell'apparato decorativo, secondo il modello [Asserted Chronotope](Asserted_Chronotope_Brick.md).
 
 La compilazione del campo è obbligatoria.
 Per la data, in mancanza di indicazione cronologica più specifica, utilizzare datazioni al secolo. 
@@ -51,7 +51,7 @@ Per la data, in mancanza di indicazione cronologica più specifica, utilizzare d
 
 
 ### References
-Permette di registrare l'eventuale bibliografia relativa all'apparato decorativo, secondo le norme definite per [[bibliography|bibliography]].
+Permette di registrare l'eventuale bibliografia relativa all'apparato decorativo, secondo le norme definite per [External Bibliography](External_Bibliography_Part.md).
 
 La compilazione del campo è facoltativa.
 
@@ -88,7 +88,7 @@ Se l'artista non è noto, indicarlo mediante l'etichetta convenzionale "art" seg
 La compilazione del campo è obbligatoria.
 
 #### Ids
-Permette di collegare la scheda con eventuali risorse esterne dedicate all'artista (ad es. VIAF, DBI), secondo il modello [[External IDs|External_IDs_Part]].
+Permette di collegare la scheda con eventuali risorse esterne dedicate all'artista (ad es. VIAF, DBI), secondo il modello [IDs brick](Asserted_Ids_Brick.md).
 
 La compilazione del campo è facoltativa.
 
@@ -108,8 +108,8 @@ L'elemento è replicabile.
 Per ogni stile decorativo / scuola possono essere compilati i seguenti campi:
 
 * _Name_: inserire la denominazione convenzionalmente utilizzata negli studi.
-* _Chronotope_: permette di indicare l'epoca di attestazione dello stile, secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]]. 
-* _Assertion_: permette di esprimere, secondo il modello [[Assertion|Assertion_Brick]], il grado di probabilità relativo all'appartenenza dell'artista allo stile indicato, e permette eventualmente di citare fonti a sostegno di tale ipotesi.
+* _Chronotope_: permette di indicare l'epoca di attestazione dello stile, secondo il modello [Asserted Chronotope](Asserted_Chronotope_Brick.md). 
+* _Assertion_: permette di esprimere, secondo il modello [Assertion](Assertion_Brick.md), il grado di probabilità relativo all'appartenenza dell'artista allo stile indicato, e permette eventualmente di citare fonti a sostegno di tale ipotesi.
 
 ⚠️ Per ogni elemento _style_ inserito è necessario salvare cliccando sul comando di spunta blu.
 
@@ -162,7 +162,7 @@ Per la pagina incipitaria il campo è normalmente compilato con il valore "1", d
 La compilazione del campo è obbligatoria.
 
 ##### Location
-Permette di indicare la collocazione della pagina incipitaria secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione della pagina incipitaria secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -242,7 +242,7 @@ Permette di descrivere l'elemento decorativo nel suo complesso, attraverso un ca
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.  
@@ -263,7 +263,7 @@ Per l'illustrazione il campo è normalmente compilato con il valore "1", dal mom
 La compilazione del campo è obbligatoria.
 
 ##### Location
-Permette di indicare la collocazione dell'illustrazione secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione dell'illustrazione secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -367,7 +367,7 @@ Permette di descrivere l'illustrazione nel suo complesso, in un campo a testo li
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini dell'illustrazione, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini dell'illustrazione, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi all'illustrazione che non è possibile inserire altrove.  
@@ -387,7 +387,7 @@ Permette di indicare il numero di elementi di ornamentazione dello stesso tipo c
 La compilazione del campo è facoltativa.
 
 ##### Location
-Permette di indicare la collocazione dell'ornamentazione secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione dell'ornamentazione secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -475,7 +475,7 @@ Permette di descrivere l'ornamentazione nel suo complesso, in un campo a testo l
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi all'elemento decorativo che non è possibile inserire altrove.  
@@ -495,7 +495,7 @@ Permette di indicare il numero di iniziali dello stesso tipo che sono descritti 
 La compilazione del campo è facoltativa.
 
 ##### Location
-Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione delle iniziali secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -581,7 +581,7 @@ Permette di descrivere le iniziali nel loro complesso, attraverso un campo a tes
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibile inserire altrove.  
@@ -601,7 +601,7 @@ Permette di indicare il numero di iniziali dello stesso tipo che sono descritti 
 La compilazione del campo è facoltativa.
 
 ##### Location
-Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione delle iniziali secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -687,7 +687,7 @@ Permette di descrivere le iniziali nel loro complesso, attraverso un campo a tes
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibile inserire altrove.  
@@ -706,7 +706,7 @@ Permette di indicare il numero di iniziali dello stesso tipo che sono descritti 
 La compilazione del campo è facoltativa.
 
 ##### Location
-Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione delle iniziali secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -811,7 +811,7 @@ Permette di descrivere le iniziali nel loro complesso, attraverso un campo a tes
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibile inserire altrove.  
@@ -831,7 +831,7 @@ Permette di indicare il numero di iniziali dello stesso tipo che sono descritti 
 La compilazione del campo è facoltativa.
 
 ##### Location
-Permette di indicare la collocazione delle iniziali secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione delle iniziali secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -926,7 +926,7 @@ Permette di descrivere le iniziali nel loro complesso, attraverso un campo a tes
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini delle iniziali, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi alle iniziali che non è possibile inserire altrove.  
@@ -945,7 +945,7 @@ La compilazione del campo è obbligatoria.
 Non compilare il campo.
 
 ##### Location
-Permette di indicare la collocazione dei paragrafematici secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione dei paragrafematici secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Features
@@ -1032,7 +1032,7 @@ Permette di descrivere gli elementi paragrafematici nel loro complesso, attraver
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini degli elementi paragrafematici, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini degli elementi paragrafematici, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi agli elementi paragrafematici che non è possibile inserire altrove.  
@@ -1054,7 +1054,7 @@ Permette di indicare il numero di spazi bianchi descritti nell' _element_.
 La compilazione del campo è facoltativa.
 
 ##### Location
-Permette di indicare la collocazione degli spazi bianchi secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare la collocazione degli spazi bianchi secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ##### Key
@@ -1070,7 +1070,7 @@ Permette di fornire informazioni relative allo spazio bianco (dimensioni, posizi
 La compilazione del campo è facoltativa.
 
 ##### Image
-Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [[Image|Cod_Image_Brick]].
+Per inserire immagini dell'elemento decorativo, cliccare su **add image**. Per la compilazione vedi [Cod_Image](Cod_Image_Brick.md).
 
 ##### Note
 Si raccolgono qui dati e informazioni relativi all'elemento che non è possibile inserire altrove.  
