@@ -1,23 +1,23 @@
-# Cod Contents Part
+# Contents Part
 **Contents Part** permette di fornire la descrizione interna, elencando le opere nella successione attestata dal manoscritto. 
 
-La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codcontentspart]].
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-codicology#codcontentspart).
 
 Per aggiungere la parte, selezionare **_contents_** dal menu a tendina, quindi cliccare su **_add part_**. 
 
 ## Content 
-Per ogni testo è creato un elemento _content_ mediante un [[editor|Editor_Brick]].
+Per ogni testo è creato un elemento _content_ mediante un [editor](Editor_Brick.md).
 
 ⚠️  L'elemento _content_ è utilizzato anche per indicare le carte bianche presenti nel manoscritto. In questo caso nell'elemento sono compilati solo i campi obbligatori: _range_, con l'indicazione della carta; _title_, con il valore "-".
 
 ⚠️  Il contenuto di ampie miscellanee, in cui una chiara individuazione interna delle opere risulti troppo onerosa, è indicato da un titolo generale (nel campo _title_), ad es. "antologia poetica", "miscellanea religiosa". Ove sia possibile specificare determinate partizioni (es. sezioni d'autore in miscellanee poetiche), è possibile indicarle nella sezione _Annotations_.
 
 ### Eid
-Permette di attribuire o richiamare l'identificativo del testo, secondo le linee guida definite per gli [[identificativi|EID_brick]].  
+Permette di attribuire o richiamare l'identificativo del testo, secondo le linee guida definite per gli [identificativi](identifiers.md).  
 La compilazione del campo è obbligatoria nel caso in cui il testo corrisponda a un _Item Text_.
 
 ### Range
-Permette di indicare l'intervallo o gli intervalli di carte su cui è trascritto il testo secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare l'intervallo o gli intervalli di carte su cui è trascritto il testo secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 ### Tag
@@ -88,7 +88,7 @@ Se il contenuto descritto consiste in una silloge di poesie di uno o di più aut
 
 ⚠️ Per i Rvf si segnalano in questa sede eventuali indici o tavole dei contenuti attribuibili al progetto originale di confezione del codice. Se aggiunti successivamente, saranno menzionati nella sezione History.
 
-Per ogni partizione testuale è creato un elemento _annotation_ mediante un [[editor|Editor_Brick]].
+Per ogni partizione testuale è creato un elemento _annotation_ mediante un [editor](Editor_Brick.md).
 
 La compilazione della sezione è facoltativa. 
 
@@ -107,7 +107,7 @@ Permette di indicare la tipologia della partizione testuale. Selezionare un valo
 La compilazione del campo è obbligatoria.
 
 #### Range
-Permette di indicare l'intervallo di carte su cui è trascritto l'elemento secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].  
+Permette di indicare l'intervallo di carte su cui è trascritto l'elemento secondo il modello [Cod Location](Cod_Location_Brick.md).  
 La compilazione del campo è obbligatoria.
 
 #### Incipit
