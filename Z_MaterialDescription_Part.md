@@ -1,4 +1,4 @@
-# Cod Material Description Part
+# Material Description Part
 **Material Description Part** permette di inserire alcune informazioni relative agli aspetti materiali del manoscritto o, se composito o fattizio, delle singole unità codicologiche. La parte è deputata anche alla descrizione degli elementi palinsesti. 
 
 La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-codicology#codmaterialdscpart).
