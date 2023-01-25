@@ -1,1 +1,0 @@
-# Asserted Id Brick
