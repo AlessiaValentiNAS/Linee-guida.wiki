@@ -7,11 +7,9 @@
 
 La parte si articola in tre sezioni: ranges, layout, note.
 
-La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-itinera#codpoemrangespart]].
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-itinera#codpoemrangespart).
 
-***
-Per aggiungere la **Poem Ranges Part**, selezionare **poem ranges** dal menu a tendina della scheda di riepilogo dell'item, quindi cliccare sul comando **add part**.
-***
+Per aggiungere la parte selezionare **poem ranges** dal menu a tendina della scheda di riepilogo dell'item, quindi cliccare sul comando **add part**.
 
 ## Ranges
 
@@ -44,7 +42,7 @@ Al di sotto del campo comparirà l'elenco dei componimenti inseriti.
 
 Una volta inserita la sequenza, è possibile eventualmente aggiungere altri componimenti o intervalli di componimenti attraverso il campo _ranges_. Tali componimenti saranno aggiunti in coda alla sequenza già inserita.
 
-Dall'elenco dei componimenti inseriti è possibile, attraverso l' [[editor|Editor_Brick]], eliminare singoli componimenti o intervalli mediante il comando _delete_ [ICONA], oppure modificarne l'ordine relativo mediante i comandi _move up_/_move down_ [ICONE].
+Dall'elenco dei componimenti inseriti è possibile, attraverso l' [editor](Editor_Brick.md), eliminare singoli componimenti o intervalli mediante il comando _delete_ [ICONA], oppure modificarne l'ordine relativo mediante i comandi _move up_/_move down_ [ICONE].
 
 Qualora lo si ritenga preferibile, è possibile procedere inserendo i componimenti e gli intervalli uno per volta nel campo _ranges_, ripetendo ogni volta l'operazione di aggiunta mediante il comando _add_ [ICONA].
 
