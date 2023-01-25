@@ -1,13 +1,13 @@
 # Cod Material Description Part
 **Material Description Part** permette di inserire alcune informazioni relative agli aspetti materiali del manoscritto o, se composito o fattizio, delle singole unità codicologiche. La parte è deputata anche alla descrizione degli elementi palinsesti. 
 
-La descrizione del modello è disponibile su [[Github|https://github.com/vedph/cadmus-codicology#codmaterialdscpart]].
+La descrizione del modello è disponibile su [Github](https://github.com/vedph/cadmus-codicology#codmaterialdscpart).
 
 Per aggiungere la parte, selezionare **_material_** dal menu a tendina, quindi cliccare su **_add part_**.  
 
 
 ## Units
-Per ogni unità codicologica è creato un elemento _unit_ mediante [[editor|Editor_Brick]].
+Per ogni unità codicologica è creato un elemento _unit_ mediante [editor](Editor_Brick.md).
 Se il manoscritto è unitario, è creato un unico elemento _unit_.
 
 
@@ -57,18 +57,18 @@ Permette di indicare lo stato di conservazione del manoscritto o dell'unità cod
 La compilazione del campo è obbligatoria.
 
 ### Range
-Permette di indicare l'intervallo di carte di ciascuna unità codicologica secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
+Permette di indicare l'intervallo di carte di ciascuna unità codicologica secondo il modello [Cod Location](Cod_Location_Brick.md).
 
 Nel caso di manoscritto unitario si indicano la prima e l'ultima carta del codice (escluse le carte di guardia).
 
 La compilazione del campo è obbligatoria.
 
 ### Chronotopes
-Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
+Permette di indicare la data e il luogo di produzione del manoscritto o dell'unità codicologica secondo il modello [Asserted Chronotope](Asserted_Chronotope_Brick.md).
 
-⚠️ Per manoscritti datati indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella [[sezione Subscriptions di Cod Hands Part|Cod_Hands_Part###Subscriptions]].  
+⚠️ Per manoscritti datati indicare "datato" nel campo _tag_ di _date_. L'eventuale sottoscrizione del copista è descritta e riportata nella sezione Subscriptions di [Cod Hands Part](Hands_Part.md).  
 ⚠️ In presenza di più sottoscrizioni datate, è possibile, a discrezione del compilatore, esprimere i dati cronologici creando differenti elementi Asserted Chronotope.  
-⚠️ In presenza di differenti datazioni della critica che si ritengano ugualmente probabili, è possibile esprimere le ipotesi creando differenti elementi Asserted Chronotope, precisandone l'attendibilità attraverso il campo _rank_ di [[Assertion|Assertion_Brick]].
+⚠️ In presenza di differenti datazioni della critica che si ritengano ugualmente probabili, è possibile esprimere le ipotesi creando differenti elementi Asserted Chronotope, precisandone l'attendibilità attraverso il campo _rank_ di [Assertion](Assertion_Brick.md).
 
 La compilazione del campo è obbligatoria.  
  
@@ -92,15 +92,15 @@ Per ogni elemento _unit_ inserito è necessario salvare cliccando sul tasto di s
 
 
 ## Palimpsests
-Per ogni palinsesto o, eventualmente, per gruppi di carte palinseste (di comune provenienza) è creato un elemento _palimpsest_ mediante [[editor|Editor_Brick]].
+Per ogni palinsesto o, eventualmente, per gruppi di carte palinseste (di comune provenienza) è creato un elemento _palimpsest_ mediante [editor](Editor_Brick.md).
 
 ### Range
-Permette di indicare la collocazione della carta palinsesta o del gruppo di carte palinseste secondo il modello [[CodLocationRange|Cod_LocationRange_Brick]].
+Permette di indicare la collocazione della carta palinsesta o del gruppo di carte palinseste secondo il modello [Cod Location](Cod_Location_Brick.md).
 
 La compilazione del campo è obbligatoria.
 
 ### Chronotopes
-Permette di indicare i dati cronologici relativi alla _scriptio inferior_ secondo il modello [[Asserted Chronotope|Asserted_Chronotopes_Brick]].
+Permette di indicare i dati cronologici relativi alla _scriptio inferior_ secondo il modello [Asserted Chronotope](Asserted_Chronotope_Brick.md).
 
 La compilazione del campo è facoltativa.
 
